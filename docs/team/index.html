@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WishCo Team App</title>
+<meta name="apple-mobile-web-app-title" content="Team App">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#13203a">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>body{margin:0;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;font:600 16px system-ui;background:#fff;color:#13203a;padding:0 16px}img{width:112px;height:112px;margin-bottom:14px;border-radius:24px}a{margin-top:18px;color:#13203a}#how{max-width:320px;text-align:center;font-weight:500;line-height:1.5;color:#44506a}</style>
+</head><body>
+<img src="icon-192.png" alt="WishCo Team App">
+<div id="msg">WishCo Team App</div>
+<p id="how"></p>
+<a id="go" href="https://claude.ai/artifact/U4DBS4xhFSbJuTDjuSKVHF">Open the app</a>
+<script>
+/* Home-screen launcher with the WishCo Team App icon (29 Nov 2026). From the home-screen icon it opens the live Team App at once
+   (today: the Claude link; when the Apps Script link exists, the Control-sheet note says where, and this file's href is updated).
+   Opened in the browser it shows how to add the icon. */
+var go=document.getElementById('go'),u=go.href;
+var homeIcon=window.navigator.standalone||matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: fullscreen)').matches;
+if(homeIcon){document.getElementById('msg').textContent='Opening WishCo Team App…';location.replace(u)}
+else document.getElementById('how').innerHTML=/iPhone|iPad/.test(navigator.userAgent)
+ ?'To put the app on your home screen with this logo: tap <b>Share</b> (square with arrow) → <b>Add to Home Screen</b> → <b>Add</b>.'
+ :'To put the app on your home screen with this logo: tap <b>⋮</b> (top right) → <b>Add to Home screen</b> → <b>Install / Add</b>.';
+</script>
+</body></html>
