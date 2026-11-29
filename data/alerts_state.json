@@ -159,7 +159,7 @@
    "status": "upcoming"
   },
   "integrismedtech": {
-   "high": 0.0,
+   "high": 475.0,
    "status": "upcoming"
   }
  },
@@ -265,7 +265,8 @@
   "filing|https://nsearchives.nseindia.com/corporate/bdesai_28112026120424_Intimation_for_Filing_RHP_-_Shreyas_Fabtech_Limited.pdf": "2026-11-28",
   "new|integrismedtech": "2026-11-28",
   "price|encubeethicals": "2026-11-28",
-  "gmp|encubeethicals|2026-11-28|858": "2026-11-28"
+  "gmp|encubeethicals|2026-11-28|858": "2026-11-28",
+  "price|integrismedtech": "2026-11-29"
  },
  "gmp": {
   "monomarkengineering": 88.0,
@@ -280,7 +281,8 @@
   "milestonegears": 0.0,
   "encubeethicals": 858.0,
   "swarababyproducts": 111.0,
-  "vishwasrefoilsconsumer": 90.0
+  "vishwasrefoilsconsumer": 90.0,
+  "integrismedtech": 475.0
  },
  "seeded": true,
  "offset": 684628599,
