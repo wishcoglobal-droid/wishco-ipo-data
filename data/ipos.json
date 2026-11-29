@@ -1,6 +1,6 @@
 {
- "updated": "29 Nov 2026, 22:16 IST",
- "checked": "29 Nov 2026, 22:16 IST",
+ "updated": "29 Nov 2026, 23:00 IST",
+ "checked": "29 Nov 2026, 23:00 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
@@ -130,7 +130,7 @@
    "name": "Encube Ethicals Ltd. (Mainboard)",
    "board": "Mainboard",
    "exch": "TENTATIVE PRICE & LOT",
-   "gmp": 821.0,
+   "gmp": 820.0,
    "open": "2026-12-03",
    "close": "2026-12-07",
    "listing": "2026-12-10",
