@@ -1,6 +1,6 @@
 {
- "updated": "29 Nov 2026, 11:02 IST",
- "checked": "29 Nov 2026, 11:02 IST",
+ "updated": "29 Nov 2026, 11:58 IST",
+ "checked": "29 Nov 2026, 11:58 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
@@ -18,11 +18,32 @@
    "id": "1443",
    "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
    "det": {
+    "lot": 31,
     "issue_cr": 0.0,
     "allot": "2026-12-09",
-    "listing": "2026-12-11"
+    "listing": "2026-12-11",
+    "mins": {
+     "r": {
+      "lots": 1,
+      "shares": 31,
+      "amount": 14725.0,
+      "label": "Retail"
+     },
+     "s": {
+      "lots": 14,
+      "shares": 434,
+      "amount": 206150.0,
+      "label": "sHNI"
+     },
+     "b": {
+      "lots": 68,
+      "shares": 2108,
+      "amount": 1001300.0,
+      "label": "bHNI"
+     }
+    }
    },
-   "det_t": 1795930319
+   "det_t": 1795933701
   },
   {
    "name": "Milestone Gears Ltd (MAINBOARD)",
@@ -42,7 +63,7 @@
     "allot": "2026-12-09",
     "listing": "2026-12-11"
    },
-   "det_t": 1795930319
+   "det_t": 1795933701
   },
   {
    "name": "Travelstack Tech Ltd (Mainboard)",
@@ -62,13 +83,13 @@
     "allot": "2026-12-09",
     "listing": "2026-12-11"
    },
-   "det_t": 1795930319
+   "det_t": 1795933701
   },
   {
    "name": "Encube Ethicals Ltd. (Mainboard)",
    "board": "Mainboard",
-   "exch": "TENTATIVE DATE, PRICE & LOT",
-   "gmp": 838.0,
+   "exch": "TENTATIVE PRICE & LOT",
+   "gmp": 846.0,
    "open": "2026-12-03",
    "close": "2026-12-07",
    "listing": "2026-12-10",
@@ -103,7 +124,7 @@
      }
     }
    },
-   "det_t": 1795930319
+   "det_t": 1795933701
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -144,7 +165,7 @@
      }
     }
    },
-   "det_t": 1795930319
+   "det_t": 1795933701
   },
   {
    "name": "Swara Baby Products Ltd",
@@ -185,7 +206,7 @@
      }
     }
    },
-   "det_t": 1795930319
+   "det_t": 1795933701
   },
   {
    "name": "Monomark Engineering (India) Ltd",
@@ -226,7 +247,7 @@
      }
     }
    },
-   "det_t": 1795930319
+   "det_t": 1795933701
   },
   {
    "name": "Matangi Rubber Ltd",
@@ -267,7 +288,7 @@
      }
     }
    },
-   "det_t": 1795930319
+   "det_t": 1795933701
   },
   {
    "name": "A J Packaging Ltd.",
@@ -308,7 +329,7 @@
      }
     }
    },
-   "det_t": 1795930319
+   "det_t": 1795933701
   },
   {
    "name": "Airpro Technology India Ltd",
@@ -337,7 +358,7 @@
      }
     }
    },
-   "det_t": 1795930319
+   "det_t": 1795933701
   },
   {
    "name": "Foodlink F&B Holdings (India) Ltd",
@@ -378,7 +399,7 @@
      }
     }
    },
-   "det_t": 1795930319
+   "det_t": 1795933701
   },
   {
    "name": "Shree Siddhivinayak Greentech Industries Ltd",
