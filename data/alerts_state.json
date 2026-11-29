@@ -161,6 +161,10 @@
   "integrismedtech": {
    "high": 475.0,
    "status": "upcoming"
+  },
+  "shreyasfabtech": {
+   "high": 70.0,
+   "status": "upcoming"
   }
  },
  "sent": {
@@ -266,7 +270,8 @@
   "new|integrismedtech": "2026-11-28",
   "price|encubeethicals": "2026-11-28",
   "gmp|encubeethicals|2026-11-28|858": "2026-11-28",
-  "price|integrismedtech": "2026-11-29"
+  "price|integrismedtech": "2026-11-29",
+  "new|shreyasfabtech": "2026-11-29"
  },
  "gmp": {
   "monomarkengineering": 88.0,
@@ -282,7 +287,8 @@
   "encubeethicals": 858.0,
   "swarababyproducts": 111.0,
   "vishwasrefoilsconsumer": 90.0,
-  "integrismedtech": 475.0
+  "integrismedtech": 475.0,
+  "shreyasfabtech": 70.0
  },
  "seeded": true,
  "offset": 684628599,
