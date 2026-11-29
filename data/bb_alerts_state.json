@@ -1,7 +1,15 @@
 {
  "started": "2026-11-27 14:11",
- "wait": [],
+ "wait": [
+  {
+   "id": 256,
+   "lines": [
+    "Tender closes today"
+   ]
+  }
+ ],
  "sent": [
+  "close:256:2026-11-30",
   "new:241",
   "new:243",
   "new:252",
