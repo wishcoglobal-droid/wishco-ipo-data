@@ -1,6 +1,6 @@
 {
- "updated": "29 Nov 2026, 09:48 IST",
- "checked": "29 Nov 2026, 09:48 IST",
+ "updated": "29 Nov 2026, 11:02 IST",
+ "checked": "29 Nov 2026, 11:02 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
@@ -22,7 +22,7 @@
     "allot": "2026-12-09",
     "listing": "2026-12-11"
    },
-   "det_t": 1795925884
+   "det_t": 1795930319
   },
   {
    "name": "Milestone Gears Ltd (MAINBOARD)",
@@ -42,7 +42,7 @@
     "allot": "2026-12-09",
     "listing": "2026-12-11"
    },
-   "det_t": 1795925884
+   "det_t": 1795930319
   },
   {
    "name": "Travelstack Tech Ltd (Mainboard)",
@@ -62,7 +62,7 @@
     "allot": "2026-12-09",
     "listing": "2026-12-11"
    },
-   "det_t": 1795925884
+   "det_t": 1795930319
   },
   {
    "name": "Encube Ethicals Ltd. (Mainboard)",
@@ -79,6 +79,7 @@
    "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
    "det": {
     "lot": 22,
+    "issue_cr": 2830.0,
     "allot": "2026-12-08",
     "listing": "2026-12-10",
     "mins": {
@@ -102,7 +103,7 @@
      }
     }
    },
-   "det_t": 1795925884
+   "det_t": 1795930319
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -143,7 +144,7 @@
      }
     }
    },
-   "det_t": 1795925884
+   "det_t": 1795930319
   },
   {
    "name": "Swara Baby Products Ltd",
@@ -184,7 +185,7 @@
      }
     }
    },
-   "det_t": 1795925884
+   "det_t": 1795930319
   },
   {
    "name": "Monomark Engineering (India) Ltd",
@@ -225,7 +226,7 @@
      }
     }
    },
-   "det_t": 1795925884
+   "det_t": 1795930319
   },
   {
    "name": "Matangi Rubber Ltd",
@@ -266,7 +267,7 @@
      }
     }
    },
-   "det_t": 1795925884
+   "det_t": 1795930319
   },
   {
    "name": "A J Packaging Ltd.",
@@ -307,7 +308,7 @@
      }
     }
    },
-   "det_t": 1795925884
+   "det_t": 1795930319
   },
   {
    "name": "Airpro Technology India Ltd",
@@ -336,7 +337,7 @@
      }
     }
    },
-   "det_t": 1795925884
+   "det_t": 1795930319
   },
   {
    "name": "Foodlink F&B Holdings (India) Ltd",
@@ -377,7 +378,7 @@
      }
     }
    },
-   "det_t": 1795925884
+   "det_t": 1795930319
   },
   {
    "name": "Shree Siddhivinayak Greentech Industries Ltd",
