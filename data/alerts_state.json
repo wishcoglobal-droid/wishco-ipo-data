@@ -14,16 +14,7 @@
  "chats": [
   9149037975
  ],
- "queue": [
-  {
-   "t": "📈 Integris Medtech: GMP ₹475 → ₹573 · 121.1% of ₹473",
-   "e": "GMP ₹475 → ₹573",
-   "c": "integrismedtech",
-   "now": false,
-   "h": "2026-11-30 10",
-   "sub": null
-  }
- ],
+ "queue": [],
  "quiet": "22-8",
  "on": true,
  "snap": {
@@ -283,7 +274,8 @@
   "new|shreyasfabtech": "2026-11-29",
   "closeday|foodlinkfbholdings": "2026-11-30",
   "gmp|integrismedtech|2026-11-30|573": "2026-11-30",
-  "sub|foodlinkfbholdings|2026-11-30|10": "2026-11-30"
+  "sub|foodlinkfbholdings|2026-11-30|10": "2026-11-30",
+  "sub|foodlinkfbholdings|2026-11-30|11": "2026-11-30"
  },
  "gmp": {
   "monomarkengineering": 88.0,

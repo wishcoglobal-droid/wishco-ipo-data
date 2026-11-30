@@ -167,20 +167,20 @@
   }
  ],
  "gift": {
-  "price": 25897.5,
-  "prev": 25896.61,
+  "price": 25939.5,
+  "prev": 25938.45,
   "pct": 0.0,
-  "at": "30 Nov 2026, 10:24 IST",
+  "at": "30 Nov 2026, 11:45 IST",
   "src": "liveindex.org"
  },
  "fiidii": {
   "date": "27 Nov 2026",
   "fii": 1634.33,
   "dii": -556.42,
-  "at": "30 Nov 2026, 10:24 IST",
+  "at": "30 Nov 2026, 11:45 IST",
   "src": "groww.in"
  },
- "updated": "30 Nov 2026, 10:24 IST",
+ "updated": "30 Nov 2026, 11:45 IST",
  "log": [
   "MCX Gold: skipped (not found)",
   "MCX Silver: skipped (not found)",
