@@ -1,6 +1,6 @@
 {
- "updated": "30 Nov 2026, 09:10 IST",
- "checked": "30 Nov 2026, 09:10 IST",
+ "updated": "30 Nov 2026, 10:24 IST",
+ "checked": "30 Nov 2026, 10:24 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
@@ -43,13 +43,13 @@
      }
     }
    },
-   "det_t": 1796010005
+   "det_t": 1796014472
   },
   {
    "name": "Integris Medtech Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 473.0,
+   "gmp": 573.0,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "listing": "2026-12-11",
@@ -84,7 +84,7 @@
      }
     }
    },
-   "det_t": 1796010005
+   "det_t": 1796014472
   },
   {
    "name": "Milestone Gears Ltd (MAINBOARD)",
@@ -104,7 +104,7 @@
     "allot": "2026-12-09",
     "listing": "2026-12-11"
    },
-   "det_t": 1796010005
+   "det_t": 1796014472
   },
   {
    "name": "Travelstack Tech Ltd (Mainboard)",
@@ -124,13 +124,13 @@
     "allot": "2026-12-09",
     "listing": "2026-12-11"
    },
-   "det_t": 1796010005
+   "det_t": 1796014472
   },
   {
    "name": "Encube Ethicals Ltd.",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 819.0,
+   "gmp": 825.0,
    "open": "2026-12-03",
    "close": "2026-12-07",
    "listing": "2026-12-10",
@@ -165,7 +165,7 @@
      }
     }
    },
-   "det_t": 1796010005
+   "det_t": 1796014472
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -206,7 +206,7 @@
      }
     }
    },
-   "det_t": 1796010005
+   "det_t": 1796014472
   },
   {
    "name": "Swara Baby Products Ltd",
@@ -247,13 +247,13 @@
      }
     }
    },
-   "det_t": 1796010005
+   "det_t": 1796014472
   },
   {
    "name": "Monomark Engineering (India) Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 84.0,
+   "gmp": 83.0,
    "open": "2026-12-02",
    "close": "2026-12-04",
    "listing": "2026-12-09",
@@ -288,13 +288,13 @@
      }
     }
    },
-   "det_t": 1796010005
+   "det_t": 1796014472
   },
   {
    "name": "Matangi Rubber Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 202.0,
+   "gmp": 200.0,
    "open": "2026-12-01",
    "close": "2026-12-03",
    "listing": "2026-12-08",
@@ -329,13 +329,13 @@
      }
     }
    },
-   "det_t": 1796010005
+   "det_t": 1796014472
   },
   {
    "name": "A J Packaging Ltd.",
    "board": "SME",
    "exch": "NSE SME",
-   "gmp": 204.0,
+   "gmp": 200.0,
    "open": "2026-12-01",
    "close": "2026-12-03",
    "listing": "2026-12-08",
@@ -370,7 +370,7 @@
      }
     }
    },
-   "det_t": 1796010005
+   "det_t": 1796014472
   },
   {
    "name": "Airpro Technology India Ltd",
@@ -399,13 +399,13 @@
      }
     }
    },
-   "det_t": 1796010005
+   "det_t": 1796014472
   },
   {
    "name": "Foodlink F&B Holdings (India) Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 194.5,
+   "gmp": 194.0,
    "open": "2026-11-26",
    "close": "2026-11-30",
    "listing": "2026-12-03",
@@ -440,7 +440,7 @@
      }
     }
    },
-   "det_t": 1796010005
+   "det_t": 1796014472
   },
   {
    "name": "Shree Siddhivinayak Greentech Industries Ltd",
