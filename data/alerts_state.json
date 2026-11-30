@@ -14,7 +14,16 @@
  "chats": [
   9149037975
  ],
- "queue": [],
+ "queue": [
+  {
+   "t": "💰 Tmc Transformers (India): price ₹610–643 · lot 23 shares",
+   "e": "Price band announced · price ₹610–643",
+   "c": "tmctransformers",
+   "now": true,
+   "h": "2026-11-30 22",
+   "sub": null
+  }
+ ],
  "quiet": "22-8",
  "on": true,
  "snap": {
@@ -167,7 +176,7 @@
    "status": "upcoming"
   },
   "tmctransformers": {
-   "high": 0.0,
+   "high": 643.0,
    "status": "upcoming"
   }
  },
@@ -285,7 +294,8 @@
   "sub|foodlinkfbholdings|2026-11-30|15": "2026-11-30",
   "sub|foodlinkfbholdings|2026-11-30|16": "2026-11-30",
   "anchor|matangirubber": "2026-11-30",
-  "anchor|ajpackaging": "2026-11-30"
+  "anchor|ajpackaging": "2026-11-30",
+  "price|tmctransformers": "2026-11-30"
  },
  "gmp": {
   "monomarkengineering": 88.0,
@@ -302,7 +312,8 @@
   "swarababyproducts": 111.0,
   "vishwasrefoilsconsumer": 90.0,
   "integrismedtech": 573.0,
-  "shreyasfabtech": 70.0
+  "shreyasfabtech": 70.0,
+  "tmctransformers": 723.0
  },
  "seeded": true,
  "offset": 684628599,
