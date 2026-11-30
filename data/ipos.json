@@ -1,6 +1,6 @@
 {
- "updated": "30 Nov 2026, 23:38 IST",
- "checked": "30 Nov 2026, 23:38 IST",
+ "updated": "01 Dec 2026, 00:56 IST",
+ "checked": "01 Dec 2026, 00:56 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
@@ -43,7 +43,7 @@
      }
     }
    },
-   "det_t": 1796062106
+   "det_t": 1796066760
   },
   {
    "name": "Tmc Transformers (India) Ltd. (Mainboard)",
@@ -84,7 +84,7 @@
      }
     }
    },
-   "det_t": 1796062106
+   "det_t": 1796066760
   },
   {
    "name": "Integris Medtech Ltd",
@@ -125,7 +125,7 @@
      }
     }
    },
-   "det_t": 1796062106
+   "det_t": 1796066760
   },
   {
    "name": "Milestone Gears Ltd (MAINBOARD)",
@@ -145,7 +145,7 @@
     "allot": "2026-12-09",
     "listing": "2026-12-11"
    },
-   "det_t": 1796062106
+   "det_t": 1796066760
   },
   {
    "name": "Travelstack Tech Ltd",
@@ -165,7 +165,7 @@
     "allot": "2026-12-09",
     "listing": "2026-12-11"
    },
-   "det_t": 1796062106
+   "det_t": 1796066760
   },
   {
    "name": "Encube Ethicals Ltd.",
@@ -206,7 +206,7 @@
      }
     }
    },
-   "det_t": 1796062106
+   "det_t": 1796066760
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -247,7 +247,7 @@
      }
     }
    },
-   "det_t": 1796062106
+   "det_t": 1796066760
   },
   {
    "name": "Swara Baby Products Ltd",
@@ -288,7 +288,7 @@
      }
     }
    },
-   "det_t": 1796062106
+   "det_t": 1796066760
   },
   {
    "name": "Monomark Engineering (India) Ltd",
@@ -329,7 +329,7 @@
      }
     }
    },
-   "det_t": 1796062106
+   "det_t": 1796066760
   },
   {
    "name": "Matangi Rubber Ltd",
@@ -341,7 +341,7 @@
    "listing": "2026-12-08",
    "low": 163.0,
    "high": 172.0,
-   "status": "upcoming",
+   "status": "open",
    "id": "1454",
    "url": "https://www.ipopremium.in/view/ipo/1454/matangi-rubber-ltd",
    "det": {
@@ -370,7 +370,7 @@
      }
     }
    },
-   "det_t": 1796062106
+   "det_t": 1796066760
   },
   {
    "name": "A J Packaging Ltd.",
@@ -382,7 +382,7 @@
    "listing": "2026-12-08",
    "low": 175.0,
    "high": 180.0,
-   "status": "upcoming",
+   "status": "open",
    "id": "1435",
    "url": "https://www.ipopremium.in/view/ipo/1435/a-j-packaging-ltd",
    "det": {
@@ -411,7 +411,7 @@
      }
     }
    },
-   "det_t": 1796062106
+   "det_t": 1796066760
   },
   {
    "name": "Airpro Technology India Ltd",
@@ -440,7 +440,7 @@
      }
     }
    },
-   "det_t": 1796062106
+   "det_t": 1796066760
   },
   {
    "name": "Foodlink F&B Holdings (India) Ltd",
@@ -452,36 +452,9 @@
    "listing": "2026-12-03",
    "low": 181.0,
    "high": 191.0,
-   "status": "open",
+   "status": "closed",
    "id": "1440",
-   "url": "https://www.ipopremium.in/view/ipo/1440/foodlink-fb-holdings",
-   "det": {
-    "lot": 78,
-    "issue_cr": 360.76,
-    "allot": "2026-12-01",
-    "listing": "2026-12-03",
-    "mins": {
-     "r": {
-      "lots": 1,
-      "shares": 78,
-      "amount": 14898.0,
-      "label": "Retail"
-     },
-     "s": {
-      "lots": 14,
-      "shares": 1092,
-      "amount": 208572.0,
-      "label": "sHNI"
-     },
-     "b": {
-      "lots": 68,
-      "shares": 5304,
-      "amount": 1013064.0,
-      "label": "bHNI"
-     }
-    }
-   },
-   "det_t": 1796062106
+   "url": "https://www.ipopremium.in/view/ipo/1440/foodlink-fb-holdings"
   },
   {
    "name": "Shree Siddhivinayak Greentech Industries Ltd",

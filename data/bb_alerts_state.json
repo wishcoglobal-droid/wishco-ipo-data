@@ -1,8 +1,28 @@
 {
  "started": "2026-11-27 14:11",
- "wait": [],
+ "wait": [
+  {
+   "id": 264,
+   "lines": [
+    "Tender closes today"
+   ]
+  },
+  {
+   "id": 263,
+   "lines": [
+    "Tender opens today · closes 7 Dec"
+   ]
+  },
+  {
+   "id": 261,
+   "lines": [
+    "Money for accepted shares paid today"
+   ]
+  }
+ ],
  "sent": [
   "close:256:2026-11-30",
+  "close:264:2026-12-01",
   "new:241",
   "new:243",
   "new:252",
@@ -20,6 +40,7 @@
   "new:265",
   "new:266",
   "open:260:2026-11-27",
+  "open:263:2026-12-01",
   "ratioS:241",
   "ratioS:252",
   "ratioS:254",
@@ -34,6 +55,7 @@
   "record:260",
   "record:261",
   "record:263",
-  "record:264"
+  "record:264",
+  "settle:261:2026-12-01"
  ]
 }
