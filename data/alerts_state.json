@@ -173,6 +173,10 @@
   "shreebalajeetapespackaging": {
    "high": 114.0,
    "status": "upcoming"
+  },
+  "gujaratvictoryforging": {
+   "high": 0.0,
+   "status": "upcoming"
   }
  },
  "sent": {
@@ -297,7 +301,9 @@
   "sub|airprotechnology|2026-12-01|10": "2026-12-01",
   "gmp|integrismedtech|2026-12-01|498": "2026-12-01",
   "sub|airprotechnology|2026-12-01|13": "2026-12-01",
-  "sub|airprotechnology|2026-12-01|15": "2026-12-01"
+  "sub|airprotechnology|2026-12-01|15": "2026-12-01",
+  "new|gujaratvictoryforging": "2026-12-01",
+  "anchor|monomarkengineering": "2026-12-01"
  },
  "gmp": {
   "monomarkengineering": 88.0,
