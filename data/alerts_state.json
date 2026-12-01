@@ -14,16 +14,7 @@
  "chats": [
   9149037975
  ],
- "queue": [
-  {
-   "t": "📈 Integris Medtech: GMP ₹573 → ₹498 · 105.3% of ₹473",
-   "e": "GMP ₹573 → ₹498",
-   "c": "integrismedtech",
-   "now": false,
-   "h": "2026-12-01 13",
-   "sub": null
-  }
- ],
+ "queue": [],
  "quiet": "22-8",
  "on": true,
  "snap": {
@@ -305,7 +296,8 @@
   "new|shreebalajeetapespackaging": "2026-12-01",
   "sub|airprotechnology|2026-12-01|10": "2026-12-01",
   "gmp|integrismedtech|2026-12-01|498": "2026-12-01",
-  "sub|airprotechnology|2026-12-01|13": "2026-12-01"
+  "sub|airprotechnology|2026-12-01|13": "2026-12-01",
+  "sub|airprotechnology|2026-12-01|15": "2026-12-01"
  },
  "gmp": {
   "monomarkengineering": 88.0,
