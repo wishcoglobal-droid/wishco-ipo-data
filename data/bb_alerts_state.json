@@ -1,6 +1,13 @@
 {
  "started": "2026-11-27 14:11",
- "wait": [],
+ "wait": [
+  {
+   "id": 266,
+   "lines": [
+    "Company starts buying on the exchange today"
+   ]
+  }
+ ],
  "sent": [
   "close:256:2026-11-30",
   "close:264:2026-12-01",
@@ -24,6 +31,7 @@
   "new:266",
   "open:260:2026-11-27",
   "open:263:2026-12-01",
+  "open:266:2026-12-02",
   "ratioS:241",
   "ratioS:252",
   "ratioS:254",

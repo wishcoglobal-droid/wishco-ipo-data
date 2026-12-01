@@ -14,13 +14,22 @@
  "chats": [
   9149037975
  ],
- "queue": [],
+ "queue": [
+  {
+   "t": "⚓ Swara Baby Products: anchor book ₹239.62 Cr · 13 anchors · MF 89.58% · insurers 0% · 7 AMCs · 12 schemes",
+   "e": "Anchor book in · ₹239.62 Cr · 13 anchors · MF 89.58%",
+   "c": "swarababyproducts",
+   "now": true,
+   "h": "2026-12-02 00",
+   "sub": null
+  }
+ ],
  "quiet": "22-8",
  "on": true,
  "snap": {
   "monomarkengineering": {
    "high": 65.0,
-   "status": "upcoming"
+   "status": "open"
   },
   "matangirubber": {
    "high": 172.0,
@@ -36,7 +45,7 @@
   },
   "shreesiddhivinayakgreentechindustries": {
    "high": 142.0,
-   "status": "closed"
+   "status": "listed"
   },
   "watranarentals": {
    "high": 245.0,
@@ -136,7 +145,7 @@
   },
   "airprotechnology": {
    "high": 99.0,
-   "status": "open"
+   "status": "closed"
   },
   "milestonegears": {
    "high": 0.0,
@@ -148,7 +157,7 @@
   },
   "swarababyproducts": {
    "high": 111.0,
-   "status": "upcoming"
+   "status": "open"
   },
   "vishwasrefoilsconsumer": {
    "high": 90.0,
@@ -303,7 +312,8 @@
   "sub|airprotechnology|2026-12-01|13": "2026-12-01",
   "sub|airprotechnology|2026-12-01|15": "2026-12-01",
   "new|gujaratvictoryforging": "2026-12-01",
-  "anchor|monomarkengineering": "2026-12-01"
+  "anchor|monomarkengineering": "2026-12-01",
+  "anchor|swarababyproducts": "2026-12-02"
  },
  "gmp": {
   "monomarkengineering": 88.0,
