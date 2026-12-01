@@ -169,6 +169,10 @@
   "tmctransformers": {
    "high": 642.0,
    "status": "upcoming"
+  },
+  "shreebalajeetapespackaging": {
+   "high": 114.0,
+   "status": "upcoming"
   }
  },
  "sent": {
@@ -288,7 +292,9 @@
   "anchor|ajpackaging": "2026-11-30",
   "price|tmctransformers": "2026-11-30",
   "price|travelstacktech": "2026-12-01",
-  "closeday|airprotechnology": "2026-12-01"
+  "closeday|airprotechnology": "2026-12-01",
+  "new|shreebalajeetapespackaging": "2026-12-01",
+  "sub|airprotechnology|2026-12-01|10": "2026-12-01"
  },
  "gmp": {
   "monomarkengineering": 88.0,
@@ -307,7 +313,8 @@
   "integrismedtech": 573.0,
   "shreyasfabtech": 70.0,
   "tmctransformers": 723.0,
-  "travelstacktech": 175.0
+  "travelstacktech": 175.0,
+  "shreebalajeetapespackaging": 114.0
  },
  "seeded": true,
  "offset": 684628599,
