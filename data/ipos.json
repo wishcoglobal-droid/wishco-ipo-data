@@ -1,6 +1,6 @@
 {
- "updated": "01 Dec 2026, 04:41 IST",
- "checked": "01 Dec 2026, 04:41 IST",
+ "updated": "01 Dec 2026, 07:10 IST",
+ "checked": "01 Dec 2026, 07:10 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
@@ -43,7 +43,7 @@
      }
     }
    },
-   "det_t": 1796080305
+   "det_t": 1796089203
   },
   {
    "name": "Tmc Transformers (India) Ltd. (Mainboard)",
@@ -67,24 +67,24 @@
      "r": {
       "lots": 1,
       "shares": 23,
-      "amount": 14789.0,
+      "amount": 14766.0,
       "label": "Retail"
      },
      "s": {
       "lots": 14,
       "shares": 322,
-      "amount": 207046.0,
+      "amount": 206724.0,
       "label": "sHNI"
      },
      "b": {
       "lots": 68,
       "shares": 1564,
-      "amount": 1005652.0,
+      "amount": 1004088.0,
       "label": "bHNI"
      }
     }
    },
-   "det_t": 1796080305
+   "det_t": 1796089203
   },
   {
    "name": "Integris Medtech Ltd",
@@ -125,7 +125,7 @@
      }
     }
    },
-   "det_t": 1796080305
+   "det_t": 1796089203
   },
   {
    "name": "Milestone Gears Ltd (MAINBOARD)",
@@ -145,7 +145,7 @@
     "allot": "2026-12-09",
     "listing": "2026-12-11"
    },
-   "det_t": 1796080305
+   "det_t": 1796089203
   },
   {
    "name": "Travelstack Tech Ltd",
@@ -161,11 +161,32 @@
    "id": "1457",
    "url": "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd",
    "det": {
-    "issue_cr": 0.0,
+    "lot": 85,
+    "issue_cr": 662.65,
     "allot": "2026-12-09",
-    "listing": "2026-12-11"
+    "listing": "2026-12-11",
+    "mins": {
+     "r": {
+      "lots": 1,
+      "shares": 85,
+      "amount": 14875.0,
+      "label": "Retail"
+     },
+     "s": {
+      "lots": 14,
+      "shares": 1190,
+      "amount": 208250.0,
+      "label": "sHNI"
+     },
+     "b": {
+      "lots": 68,
+      "shares": 5780,
+      "amount": 1011500.0,
+      "label": "bHNI"
+     }
+    }
    },
-   "det_t": 1796080305
+   "det_t": 1796089203
   },
   {
    "name": "Encube Ethicals Ltd.",
@@ -206,7 +227,7 @@
      }
     }
    },
-   "det_t": 1796080305
+   "det_t": 1796089203
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -247,7 +268,7 @@
      }
     }
    },
-   "det_t": 1796080305
+   "det_t": 1796089203
   },
   {
    "name": "Swara Baby Products Ltd",
@@ -288,7 +309,7 @@
      }
     }
    },
-   "det_t": 1796080305
+   "det_t": 1796089203
   },
   {
    "name": "Monomark Engineering (India) Ltd",
@@ -329,7 +350,7 @@
      }
     }
    },
-   "det_t": 1796080305
+   "det_t": 1796089203
   },
   {
    "name": "Matangi Rubber Ltd",
@@ -370,7 +391,7 @@
      }
     }
    },
-   "det_t": 1796080305
+   "det_t": 1796089203
   },
   {
    "name": "A J Packaging Ltd.",
@@ -411,7 +432,7 @@
      }
     }
    },
-   "det_t": 1796080305
+   "det_t": 1796089203
   },
   {
    "name": "Airpro Technology India Ltd",
@@ -440,7 +461,7 @@
      }
     }
    },
-   "det_t": 1796080305
+   "det_t": 1796089203
   },
   {
    "name": "Foodlink F&B Holdings (India) Ltd",
