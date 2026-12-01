@@ -14,7 +14,16 @@
  "chats": [
   9149037975
  ],
- "queue": [],
+ "queue": [
+  {
+   "t": "📈 Integris Medtech: GMP ₹573 → ₹498 · 105.3% of ₹473",
+   "e": "GMP ₹573 → ₹498",
+   "c": "integrismedtech",
+   "now": false,
+   "h": "2026-12-01 13",
+   "sub": null
+  }
+ ],
  "quiet": "22-8",
  "on": true,
  "snap": {
@@ -294,7 +303,9 @@
   "price|travelstacktech": "2026-12-01",
   "closeday|airprotechnology": "2026-12-01",
   "new|shreebalajeetapespackaging": "2026-12-01",
-  "sub|airprotechnology|2026-12-01|10": "2026-12-01"
+  "sub|airprotechnology|2026-12-01|10": "2026-12-01",
+  "gmp|integrismedtech|2026-12-01|498": "2026-12-01",
+  "sub|airprotechnology|2026-12-01|13": "2026-12-01"
  },
  "gmp": {
   "monomarkengineering": 88.0,
@@ -310,7 +321,7 @@
   "encubeethicals": 858.0,
   "swarababyproducts": 111.0,
   "vishwasrefoilsconsumer": 90.0,
-  "integrismedtech": 573.0,
+  "integrismedtech": 498.0,
   "shreyasfabtech": 70.0,
   "tmctransformers": 723.0,
   "travelstacktech": 175.0,
