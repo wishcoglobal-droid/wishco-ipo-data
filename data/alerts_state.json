@@ -30,6 +30,14 @@
    "now": true,
    "h": "2026-12-02 22",
    "sub": null
+  },
+  {
+   "t": "⚓ Encube Ethicals: anchor book ₹846.60 Cr · 86 anchors · MF 48.07% · insurers 10.45% · 23 AMCs · 53 schemes",
+   "e": "Anchor book in · ₹846.60 Cr · 86 anchors · MF 48.07%",
+   "c": "encubeethicals",
+   "now": true,
+   "h": "2026-12-03 00",
+   "sub": null
   }
  ],
  "quiet": "22-8",
@@ -49,7 +57,7 @@
   },
   "foodlinkfbholdings": {
    "high": 191.0,
-   "status": "closed"
+   "status": "listed"
   },
   "shreesiddhivinayakgreentechindustries": {
    "high": 142.0,
@@ -161,7 +169,7 @@
   },
   "encubeethicals": {
    "high": 657.0,
-   "status": "upcoming"
+   "status": "open"
   },
   "swarababyproducts": {
    "high": 111.0,
@@ -169,7 +177,7 @@
   },
   "vishwasrefoilsconsumer": {
    "high": 90.0,
-   "status": "upcoming"
+   "status": "open"
   },
   "travelstacktech": {
    "high": 175.0,
@@ -342,7 +350,8 @@
   "new|mehtahitechindustries": "2026-12-02",
   "filing|https://nsearchives.nseindia.com/corporate/Registration_02122026191147_MSEDCLDRHP.pdf": "2026-12-02",
   "filing|https://nsearchives.nseindia.com/corporate/AD_IPO_8042_02122026215412.zip": "2026-12-02",
-  "anchor|vishwasrefoilsconsumer": "2026-12-02"
+  "anchor|vishwasrefoilsconsumer": "2026-12-02",
+  "anchor|encubeethicals": "2026-12-03"
  },
  "gmp": {
   "monomarkengineering": 88.0,

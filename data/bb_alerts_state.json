@@ -1,8 +1,22 @@
 {
  "started": "2026-11-27 14:11",
- "wait": [],
+ "wait": [
+  {
+   "id": 260,
+   "lines": [
+    "Tender closes today"
+   ]
+  },
+  {
+   "id": 259,
+   "lines": [
+    "Money for accepted shares paid today"
+   ]
+  }
+ ],
  "sent": [
   "close:256:2026-11-30",
+  "close:260:2026-12-03",
   "close:264:2026-12-01",
   "new:241",
   "new:243",
@@ -40,6 +54,7 @@
   "record:261",
   "record:263",
   "record:264",
+  "settle:259:2026-12-03",
   "settle:261:2026-12-01"
  ]
 }
