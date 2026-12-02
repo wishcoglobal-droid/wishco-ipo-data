@@ -1,8 +1,8 @@
 {
- "updated": "02 Dec 2026, 18:14 IST",
+ "updated": "02 Dec 2026, 20:32 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 1083,
+  "NSE announcements": 1219,
   "NSE offer documents": 17
  },
  "log": [],
@@ -13,6 +13,24 @@
    "text": "Foodlink F&B Holdings (India) Limited has filled PROSP for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/FP_INE0PJD01021_02DEC2026.pdf",
    "kind": "Prospectus",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-02 00:00",
+   "company": "Maharashtra State Electricity Distribution Company Limited",
+   "text": "Maharashtra State Electricity Distribution Company Limited has filled DP_DRHP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/Registration_02122026191147_MSEDCLDRHP.pdf",
+   "kind": "DRHP",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-02 00:00",
+   "company": "Foodlink F&B Holdings (India) Limited",
+   "text": "Foodlink F&B Holdings (India) Limited has filled ADV for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/ADV_INE0PJD01021_02DEC2026.pdf",
+   "kind": "Advertisement",
    "src": "NSE offer documents",
    "watch": false
   },
