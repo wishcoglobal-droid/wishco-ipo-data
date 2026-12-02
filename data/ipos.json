@@ -1,6 +1,6 @@
 {
- "updated": "03 Dec 2026, 02:34 IST",
- "checked": "03 Dec 2026, 02:34 IST",
+ "updated": "03 Dec 2026, 04:23 IST",
+ "checked": "03 Dec 2026, 04:23 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
@@ -22,7 +22,7 @@
     "allot": "2026-12-11",
     "listing": "2026-12-15"
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Mehta Hitech Industries Ltd",
@@ -38,11 +38,32 @@
    "id": "1463",
    "url": "https://www.ipopremium.in/view/ipo/1463/mehta-hitech-industries-ltd",
    "det": {
+    "lot": 60,
     "issue_cr": 0.0,
     "allot": "2026-12-11",
-    "listing": "2026-12-15"
+    "listing": "2026-12-15",
+    "mins": {
+     "r": {
+      "lots": 1,
+      "shares": 60,
+      "amount": 14400.0,
+      "label": "Retail"
+     },
+     "s": {
+      "lots": 14,
+      "shares": 840,
+      "amount": 201600.0,
+      "label": "sHNI"
+     },
+     "b": {
+      "lots": 70,
+      "shares": 4200,
+      "amount": 1008000.0,
+      "label": "bHNI"
+     }
+    }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Gujarat Victory Forging Ltd.",
@@ -83,7 +104,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Yogiraj Powertech Ltd",
@@ -112,7 +133,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Shreyas Fabtech Ltd",
@@ -153,7 +174,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Cloud Interiors Ltd",
@@ -194,7 +215,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Tmc Transformers (India) Ltd.",
@@ -235,7 +256,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Shree Balajee Tapes & Packaging Ltd",
@@ -264,7 +285,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Integris Medtech Ltd",
@@ -305,7 +326,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Travelstack Tech Ltd",
@@ -346,7 +367,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Encube Ethicals Ltd.",
@@ -387,7 +408,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -428,7 +449,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Monomark Engineering (India) Ltd",
@@ -469,7 +490,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Swara Baby Products Ltd",
@@ -510,7 +531,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Matangi Rubber Ltd",
@@ -551,7 +572,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "A J Packaging Ltd.",
@@ -592,7 +613,7 @@
      }
     }
    },
-   "det_t": 1796245488
+   "det_t": 1796252005
   },
   {
    "name": "Airpro Technology India Ltd",
