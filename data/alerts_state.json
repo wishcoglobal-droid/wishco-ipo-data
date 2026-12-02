@@ -14,7 +14,24 @@
  "chats": [
   9149037975
  ],
- "queue": [],
+ "queue": [
+  {
+   "t": "📄 DRHP filed: Maharashtra State Electricity Distribution Company — 2 Dec",
+   "e": "DRHP filed · 2 Dec",
+   "c": null,
+   "now": true,
+   "h": "2026-12-02 22",
+   "sub": null
+  },
+  {
+   "t": "⚓ Vishwas Refoils & Consumer: anchor book ₹7.19 Cr · 3 anchors · MF 0% · insurers 0% · No mutual fund",
+   "e": "Anchor book in · ₹7.19 Cr · 3 anchors · MF 0%",
+   "c": "vishwasrefoilsconsumer",
+   "now": true,
+   "h": "2026-12-02 22",
+   "sub": null
+  }
+ ],
  "quiet": "22-8",
  "on": true,
  "snap": {
@@ -323,7 +340,9 @@
   "list|shreesiddhivinayakgreentechindustries": "2026-12-02",
   "filing|https://nsearchives.nseindia.com/corporate/FP_INE0PJD01021_02DEC2026.pdf": "2026-12-02",
   "new|mehtahitechindustries": "2026-12-02",
-  "filing|https://nsearchives.nseindia.com/corporate/Registration_02122026191147_MSEDCLDRHP.pdf": "2026-12-02"
+  "filing|https://nsearchives.nseindia.com/corporate/Registration_02122026191147_MSEDCLDRHP.pdf": "2026-12-02",
+  "filing|https://nsearchives.nseindia.com/corporate/AD_IPO_8042_02122026215412.zip": "2026-12-02",
+  "anchor|vishwasrefoilsconsumer": "2026-12-02"
  },
  "gmp": {
   "monomarkengineering": 88.0,
