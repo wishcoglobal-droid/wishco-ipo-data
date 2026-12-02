@@ -14,24 +14,7 @@
  "chats": [
   9149037975
  ],
- "queue": [
-  {
-   "t": "⚓ Swara Baby Products: anchor book ₹239.62 Cr · 13 anchors · MF 89.58% · insurers 0% · 7 AMCs · 12 schemes",
-   "e": "Anchor book in · ₹239.62 Cr · 13 anchors · MF 89.58%",
-   "c": "swarababyproducts",
-   "now": true,
-   "h": "2026-12-02 00",
-   "sub": null
-  },
-  {
-   "t": "💰 Gujarat Victory Forging: price ₹142–152 · lot 98 shares",
-   "e": "Price band announced · price ₹142–152",
-   "c": "gujaratvictoryforging",
-   "now": true,
-   "h": "2026-12-02 06",
-   "sub": null
-  }
- ],
+ "queue": [],
  "quiet": "22-8",
  "on": true,
  "snap": {
@@ -194,6 +177,14 @@
   "gujaratvictoryforging": {
    "high": 152.0,
    "status": "upcoming"
+  },
+  "yogirajpowertech": {
+   "high": 81.0,
+   "status": "upcoming"
+  },
+  "cloudinteriors": {
+   "high": 66.0,
+   "status": "upcoming"
   }
  },
  "sent": {
@@ -322,7 +313,10 @@
   "new|gujaratvictoryforging": "2026-12-01",
   "anchor|monomarkengineering": "2026-12-01",
   "anchor|swarababyproducts": "2026-12-02",
-  "price|gujaratvictoryforging": "2026-12-02"
+  "price|gujaratvictoryforging": "2026-12-02",
+  "new|yogirajpowertech": "2026-12-02",
+  "new|cloudinteriors": "2026-12-02",
+  "list|shreesiddhivinayakgreentechindustries": "2026-12-02"
  },
  "gmp": {
   "monomarkengineering": 88.0,
@@ -343,7 +337,9 @@
   "tmctransformers": 723.0,
   "travelstacktech": 175.0,
   "shreebalajeetapespackaging": 114.0,
-  "gujaratvictoryforging": 152.0
+  "gujaratvictoryforging": 152.0,
+  "yogirajpowertech": 81.0,
+  "cloudinteriors": 66.0
  },
  "seeded": true,
  "offset": 684628599,
