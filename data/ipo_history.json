@@ -588,6 +588,48 @@
     "b": null
    },
    "src": "IPO Premium at close 03 Dec 07:15"
+  },
+  {
+   "name": "A J Packaging",
+   "board": "SME",
+   "close": "2026-12-03",
+   "issue": 54.0,
+   "gp": 7.78,
+   "totx": 28.63,
+   "x": {
+    "q": 21.15,
+    "b": 19.73,
+    "s": 27.03,
+    "r": 27.86
+   },
+   "bid": 1035.63,
+   "forms": {
+    "r": 17605.0,
+    "s": 1622.0,
+    "b": 2368.0
+   },
+   "src": "IPO Premium at close 03 Dec 19:01"
+  },
+  {
+   "name": "Matangi Rubber",
+   "board": "Mainboard",
+   "close": "2026-12-03",
+   "issue": 125.16,
+   "gp": 23.26,
+   "totx": 218.26,
+   "x": {
+    "q": 166.19,
+    "b": 123.92,
+    "s": 373.89,
+    "r": 97.46
+   },
+   "bid": 19122.69,
+   "forms": {
+    "r": 2853170.0,
+    "s": 111792.0,
+    "b": 73979.0
+   },
+   "src": "IPO Premium at close 03 Dec 19:01"
   }
  ]
 }
