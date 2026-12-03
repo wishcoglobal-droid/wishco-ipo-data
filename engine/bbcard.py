@@ -359,6 +359,9 @@ def main():
         tg('setChatMenuButton', menu_button={'type': 'commands'})
         st['menu'] = 1
     r = tg('getUpdates', offset=st['offset'], timeout=0, allowed_updates=['message'])
+    me = tg('getMe')
+    print('bbcard: bot check', 'OK @' + me['result'].get('username', '') if me.get('ok') else 'FAILED ' + str(me.get('description')),
+          '· updates', len(r.get('result', [])) if r.get('ok') else 'FAILED ' + str(r.get('description')), '· owner', 'set' if st.get('owner') else 'not yet')
     for u in r.get('result', []) if r.get('ok') else []:
         st['offset'] = u['update_id'] + 1
         m = u.get('message') or {}
