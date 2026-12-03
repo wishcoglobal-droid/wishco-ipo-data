@@ -35,10 +35,6 @@
   9149037975
  ],
  "seeded": "2026-12-03T06:24:38.889574+05:30",
- "market_sample": true,
  "market_daily": true,
- "resend": [
-  "integris"
- ],
- "resend_label": "OFS and market value added"
+ "menu": 2
 }
