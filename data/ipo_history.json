@@ -548,27 +548,6 @@
    "src": "sheet IPO History"
   },
   {
-   "name": "Shree Siddhivinayak Greentech Industries",
-   "board": "SME",
-   "close": "2026-11-27",
-   "issue": null,
-   "gp": null,
-   "totx": 1.69,
-   "x": {
-    "q": 4.27,
-    "b": 0.15,
-    "s": 0.61,
-    "r": 2.35
-   },
-   "bid": 150.19,
-   "forms": {
-    "r": 3650.0,
-    "s": 210.0,
-    "b": 102.0
-   },
-   "src": "IPO Premium at close 03 Dec 07:15"
-  },
-  {
    "name": "Foodlink",
    "board": "Mainboard",
    "close": "2026-11-30",
@@ -588,27 +567,6 @@
     "b": 769
    },
    "src": "sheet IPO History"
-  },
-  {
-   "name": "Foodlink F&B Holdings (India)",
-   "board": "Mainboard",
-   "close": "2026-11-30",
-   "issue": null,
-   "gp": 0.52,
-   "totx": 3.11,
-   "x": {
-    "q": 1.77,
-    "b": 0.42,
-    "s": 3.07,
-    "r": 5.77
-   },
-   "bid": 616.11,
-   "forms": {
-    "r": 139681.0,
-    "s": 2656.0,
-    "b": 730.0
-   },
-   "src": "IPO Premium at close 03 Dec 07:15"
   },
   {
    "name": "Airpro Technology India",

@@ -28,12 +28,12 @@ def _pred(board, k, gp, issue):
 def record(ipos, now):
     import plancard as PC
     H = load(HIST, {'ipos': []})
-    have = {PC.A.key(h['name']) for h in H['ipos']}
+    have = {(PC.A.key(h['name'])[:8], h['close']) for h in H['ipos']}
     added = 0
     for i in ipos.get('ipos', []):
         c = PC.A.key(i['name'])
         C = PC.pdate(i.get('close'))
-        if not C or c in have or not i.get('url'):
+        if not C or (c[:8], C.isoformat()) in have or not i.get('url'):
             continue
         if not (C < now.date() or (C == now.date() and PC.tod(now) >= '17:45')):
             continue
@@ -52,7 +52,7 @@ def record(ipos, now):
                                 's': (apps.get('s') or (None, None, None))[2], 'r': (apps.get('r') or (None, None, None))[2]},
                           'bid': (det.get('bid') or (None, None, None))[1],
                           'forms': {k: (apps.get(k) or (None, None))[1] for k in 'rsb'}, 'src': 'IPO Premium at close ' + now.strftime('%d %b %H:%M')})
-        have.add(c)
+        have.add((c[:8], C.isoformat()))
         added += 1
     if added:
         H['ipos'].sort(key=lambda h: h['close'])
