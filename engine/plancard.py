@@ -26,6 +26,10 @@ STATE = os.path.join(D, 'plan_state.json')
 QUIET = (21, 8)
 CLOSE_SLOTS = ['10:00', '11:00', '12:00', '13:00', '14:00', '15:00', '16:00', '16:45']
 CATS = [('r', 'Retail', '#1D9E75'), ('s', 'S-HNI', '#7F77DD'), ('b', 'B-HNI', '#D85A30')]
+MENU = [('market', 'IPO market today (one card)'), ('open', 'Planning cards of all open IPOs'), ('closing', 'IPOs closing today'),
+        ('coming', 'Coming IPOs: dates, GMP, issue, OFS'), ('refunds', 'Refund calendar and money coming back'),
+        ('ipo', 'Card of one IPO: /ipo name'), ('plan', 'My plan: /plan bhni | shni | retail'), ('forms', 'Number of applications: /forms 28'),
+        ('rate', 'Bank interest % a year: /rate 9'), ('pause', 'Stop cards for now'), ('resume', 'Start cards again'), ('help', 'All commands and settings')]
 PLAN_KEY = {'retail': 'r', 'individual': 'r', 'shni': 's', 's-hni': 's', 'bhni': 'b', 'b-hni': 'b'}
 
 # allotment chance, mainboard (doc 03): ln(apps x) = a + b1*GMP% + b2*max(GMP%-5,0) + c*ln(issue cr), 74 IPOs
@@ -116,9 +120,15 @@ def parse_detail(url):
         if mode == 'sub' and low in lab_sub and len(r) >= 4 and '₹' not in html.unescape(' '.join(r)) and lab_sub[low] not in out['sub']:
             out['sub'][lab_sub[low]] = (num(r[1]), num(r[2]), num(r[3]))
             continue
-        if mode == 'demand' and low == 'total' and len(r) >= 4 and 'bid' not in out:
-            out['bid'] = (num(r[1]), num(r[2]), num(r[3]))
-            continue
+        if mode == 'demand' and len(r) >= 3:
+            dk = {'qibs': 'q', 'qib': 'q', 'hnis 10+': 'b', 'bhni': 'b', 'hnis 2+': 's', 'shni': 's', 'retail': 'r', 'individual': 'r', 'employees': 'e', 'total': 't'}.get(low)
+            if dk and dk not in out.setdefault('dem', {}):
+                out['dem'][dk] = (num(r[1]), num(r[2]))
+                if dk == 't' and 'bid' not in out:
+                    out['bid'] = (num(r[1]), num(r[2]), num(r[3]) if len(r) > 3 else None)
+                continue
+        if low.startswith('share holding post issue') and len(r) >= 2:
+            out['post'] = num(re.sub(r'[^\d,.].*$', '', html.unescape(r[1]).strip()))
         if mode == 'apps' and len(r) >= 4:
             for rx, k in lab_app:
                 if re.search(rx, low) and k not in out['apps']:
@@ -147,8 +157,8 @@ def parse_detail(url):
                     pass
     txt = re.sub(r'<[^>]+>', ' ', page)
     tot = re.search(r'Total Issue Size\s*\|?\s*[\d,]+ shares \(aggregating up to &#8377;\s*([\d.,]+)\s*Cr|Total Issue Size[^₹]*₹\s*([\d.,]+)\s*Cr', txt)
-    fr = re.search(r'Fresh Issue[^₹&]*(?:&#8377;|₹)\s*([\d.,]+)\s*Cr', txt)
-    of = re.search(r'Offer for Sale[^₹&]*(?:&#8377;|₹)\s*([\d.,]+)\s*Cr', txt)
+    fr = re.search(r'Fresh Issue.{0,160}?([\d][\d.,]*)\s*Cr', txt, re.S)
+    of = re.search(r'Offer for Sale.{0,160}?([\d][\d.,]*)\s*Cr', txt, re.S)
     fcr, ocr = (num(fr.group(1)) if fr else 0.0), (num(of.group(1)) if of else 0.0)
     if fcr or ocr:
         out['fresh'] = round(fcr / (fcr + ocr) * 100, 1)
@@ -277,7 +287,7 @@ CSS = """*{box-sizing:border-box}body{margin:0;background:#0e1621;font-family:'S
 .st{font-size:15px;font-weight:600;color:#0C447C;margin-bottom:6px;display:flex;align-items:center}
 .sn{display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;font-size:11px;font-weight:700;color:#fff;background:#185FA5;border-radius:50%;margin-right:6px}
 .pill{display:inline-block;font-size:13.5px;padding:2px 8px;border-radius:20px;margin:3px 4px 0 0;background:#EEF2FB;color:#0C447C}
-.red{background:#FCEBEB;color:#A32D2D;font-weight:600}
+.red{background:#E24B4A;color:#fff;font-weight:700}
 .dt{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
 .d{border-radius:7px;padding:4px 1px;text-align:center;background:#EEF2FB;color:#0C447C}
 .d small{display:block;font-size:12px;color:#185FA5}.d b{font-size:14px}
@@ -363,13 +373,19 @@ def card_page(i, w, det, hs, asc, st, now, event):
     lights = '<span class="pill" style="background:#F4F7FC">Hold <span style="color:%s">●</span> Anchor <span style="color:%s">●</span></span>' % (ring_col(hs, ofs100), ring_col(asc))
     ring = lambda s, o=False: '<div class="ring" style="border-color:%s;color:%s">%s</div>' % (ring_col(s, o), '#1d2433' if s is not None else '#888780', s if s is not None else '—')
     gm = ('GMP %s · %.2f%%' % (rs(w['gmp']), w['gp'])) if w['gmp'] is not None else 'GMP —'
+    fr = det.get('fresh')
+    ofs_pill = ('<span class="pill red">100% OFS</span>' if ofs100 else
+                '<span class="pill" style="background:#7F77DD;color:#fff;font-weight:700">Fresh %d%% · OFS %d%%</span>' % (round(fr), round(100 - fr)) if fr is not None else
+                '<span class="pill" style="background:#EEEDFE;color:#534AB7">OFS —</span>')
+    mc = (det.get('post') * w['P'] / 1e7) if (det.get('post') and w['P']) else None
+    mcap_pill = '<span class="pill" style="background:#378ADD;color:#fff;font-weight:700">Mkt value %s</span>' % (('₹%s Cr' % nn(round(mc))) if mc else '—')
     band = rs(i.get('low')) + ('–' + rs(i.get('high'))[1:] if i.get('low') and i.get('high') and i['low'] != i['high'] else '')
     return ('<!doctype html><html><head><meta charset="utf-8"><style>%s</style></head><body><div class="card"><div class="wm">WishCo</div>' % CSS +
             '<div class="hd"><div style="display:flex;align-items:center"><span class="sn" style="background:#FAC775;color:#412402">1</span><div>'
             '<div style="font-size:19px;font-weight:700">%s</div><div style="font-size:12.5px;color:#B5D4F4">%s · %d applications · data %s</div></div></div>'
             '<span class="est">ESTIMATE</span></div>' % (esc(name), esc(i.get('board') or ''), st['forms'], now.strftime('%d %b %H:%M')) +
             '<div class="sec" style="border-top:0;padding-top:6px"><span class="pill" style="background:#FAEEDA;color:#633806">%s</span>'
-            '<span class="pill">Price %s</span>%s%s</div>' % (gm, band, lights, '<span class="pill red">100% OFS</span>' if ofs100 else '') +
+            '<span class="pill">Price %s</span>%s%s%s</div>' % (gm, band, lights, ofs_pill, mcap_pill) +
             '<div class="sec"><div class="st"><span class="sn">2</span>Dates</div><div class="dt">%s</div></div>' % dates +
             '<div class="sec"><div class="st"><span class="sn">3</span>Application and money</div>%s</div>' % tbl +
             '<div class="sec"><div class="st"><span class="sn">4</span>Subscription so far</div><div class="sl">By shares</div><div class="row">%s</div>'
@@ -462,6 +478,38 @@ def commands(st, now, ipos, anchors):
         elif cmd == '/rate' and re.fullmatch(r'\d+(\.\d+)?', arg or '') and 0 < float(arg) < 40:
             st['rate'] = float(arg)
             A.send(chat, 'Bank interest for the borrowed-money rows is now %g%% a year.' % st['rate'])
+        elif cmd == '/market':
+            import marketcard
+            marketcard.send(st, now)
+        elif cmd in ('/open', '/closing'):
+            L = [i for i in ipos.get('ipos', []) if i.get('status') == 'open' and
+                 (cmd == '/open' or pdate(i.get('close')) == now.date())]
+            L.sort(key=lambda i: (i.get('close') or '', i.get('name')))
+            if not L:
+                A.send(chat, 'No IPO %s.' % ('open now' if cmd == '/open' else 'closing today'))
+            for i in L[:8]:
+                send_card(st, i, 'Open now' if cmd == '/open' else 'Closing today', now, anchors)
+        elif cmd in ('/coming', '/refunds'):
+            import marketcard
+            opn, com, _, _ = marketcard.gather(now)
+            if cmd == '/coming':
+                lines = ['<b>Coming IPOs · %d</b>' % len(com)]
+                for r in com:
+                    lines.append('<b>%s</b> (%s)\n🔵 Open %s · 🔴 Close %s · 🟢 Refund %s\n🟠 GMP %s · 🔷 Issue %s · 🟣 OFS %s · Mkt %s' % (
+                        esc(r['name']), 'SME' if r['sme'] else 'MB', dmy(r['open']), dmy(r['close']), dmy(r['refund']),
+                        '—' if r['gp'] is None else '%.1f%%' % r['gp'], marketcard.crs(r['issue']),
+                        '—' if r['ofs'] is None else '%d%%' % round(r['ofs']), marketcard.crs(r['mcap'])))
+            else:
+                days = {}
+                for r in opn + com:
+                    if r['refund']:
+                        days.setdefault(r['refund'], []).append(r)
+                lines = ['<b>Refund calendar</b>']
+                for d in sorted(days):
+                    back = sum(max(0.0, (r['bid'] or 0) - (r['off'] or 0)) for r in days[d] if r['bid'])
+                    lines.append('🟢 <b>%s %s</b> · %s%s' % (d.strftime('%a'), dmy(d), ', '.join(esc(r['name']) for r in days[d]),
+                                                       (' · ≈ %s back' % marketcard.crs(back)) if back else ''))
+            A.send(chat, '\n\n'.join(lines) if cmd == '/coming' else '\n'.join(lines), parse='HTML')
         elif cmd == '/pause':
             st['paused'] = True
             A.send(chat, '⏸ IPO planning cards paused. /resume to start again.')
@@ -477,8 +525,9 @@ def commands(st, now, ipos, anchors):
             for i in hits[:4]:
                 send_card(st, i, 'On request', now, anchors)
         else:
-            A.send(chat, 'WishCo IPO planning cards\n/forms 28 — number of applications\n/plan bhni | shni | retail — my plan (★)\n'
-                         '/rate 9 — bank interest %% a year\n/ipo name — card now\n/pause · /resume\nNow: %d forms · plan %s · %g%% · %s' % (
+            A.send(chat, 'WishCo IPO Desk bot\n/market — IPO market today\n/open — cards of all open IPOs\n/closing — IPOs closing today\n'
+                         '/coming — coming IPOs list\n/refunds — refund calendar\n/forms 28 — number of applications\n/plan bhni | shni | retail — my plan (★)\n'
+                         '/rate 9 — bank interest %% a year\n/ipo name — card now\n/market — IPO market today\n/pause · /resume\nNow: %d forms · plan %s · %g%% · %s' % (
                              st['forms'], dict((k, l) for k, l, _ in CATS)[st['plan']], st['rate'], 'paused' if st.get('paused') else 'on'))
 
 
@@ -528,6 +577,10 @@ def main():
         return
     ipos = load(os.path.join(D, 'ipos.json'), {})
     anchors = load(os.path.join(D, 'anchors.json'), {})
+    if st.get('menu') != 2:
+        A.tg('setMyCommands', commands=[{'command': c, 'description': d} for c, d in MENU])
+        A.tg('setChatMenuButton', menu_button={'type': 'commands'})
+        st['menu'] = 2
     commands(st, now, ipos, anchors)
     live = [i for i in ipos.get('ipos', []) if i.get('status') in ('open', 'upcoming')]
     live.sort(key=lambda i: (i.get('close') or '9999', i.get('name')))
@@ -561,9 +614,18 @@ def main():
                 for chat in st['chats']:
                     A.send(chat, '🧪 TEST · the Calculator and Change plan buttons on the next card open the TEST app straight on the Calculator with this IPO selected.')
                 send_card(st, i, 'TEST · Calculator button', now, anchors, ch='test')
+    if st.get('market_sample'):   # one-time sample of the market overview card
+        st.pop('market_sample')
+        import marketcard
+        marketcard.send(st, now, 'Sample · IPO market today')
     if st.get('paused') or quiet(now):
         save(STATE, st)
         return
+    mk = 'market|' + now.date().isoformat()
+    if st.get('market_daily') and tod(now) >= '09:00' and mk not in st['sent']:
+        import marketcard
+        marketcard.send(st, now)
+        st['sent'][mk] = now.isoformat()
     for i in live:
         c = A.key(i['name'])
         todo = [(k, e) for k, e in due(st, i, now, anchors) if k not in st['sent']]
