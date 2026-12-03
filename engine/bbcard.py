@@ -126,10 +126,10 @@ def history(sym):
         return []
 
 
-def price_check(h, today, record):
+def price_check(h, today, record, now_price=None):
     if not h:
         return None
-    last = h[-1][1]
+    last = now_price or h[-1][1]
     def back(days):
         d = today - datetime.timedelta(days=days)
         old = [x for x in h if x[0] <= d]
@@ -149,6 +149,15 @@ def price_check(h, today, record):
 # ---------------------------------------------------------------- acceptance model
 def mult_median(prem):
     return 2.0 if prem >= 25 else 3.0 if prem >= 10 else 5.0
+
+
+def exp_acc(ent, prem):
+    return min(100.0, ent * mult_median(prem) * math.exp(SIGMA ** 2 / 2))
+
+
+def buy_upto(P, pre, ent, prem):
+    a = exp_acc(ent, prem) / 100
+    return a * P + (1 - a) * pre
 
 
 def p_at_least(acc, ent, prem):
@@ -197,7 +206,7 @@ def build(b, st, today, prices, syms):
     lb, rec, op, cl, ac, se = (pd(b.get(k)) for k in ('lastBuy', 'record', 'open', 'close', 'accept', 'settle'))
     se = se or (ac + datetime.timedelta(days=3) if ac else None)
     sym = symbol(b['name'], syms)
-    pc = price_check(history(sym), today, rec) if sym else None
+    pc = price_check([x for x in history(sym) if x[0] <= today], today, rec, M) if sym else None
     if pc and pc.get('last'):
         M = pc['last'] if not b.get('mp') else M
     N, A = st['demat'], st['amount']
@@ -228,7 +237,7 @@ def build(b, st, today, prices, syms):
     size = ('<div class="g3"><div class="k">Bought back<b>%s</b>%s</div><div class="k">Small holders<b>%s</b>%s</div><div class="k">Sure ratio<b>%s</b>%s</div></div>' % (
         ('%.2f Cr sh' % (b['shares'] / 1e7)) if b.get('shares') else '—', ('%.2f%% of company' % b['pct']) if b.get('pct') else inr(b.get('amt') or 0) + ' Cr',
         ('%.2f Cr sh' % (b['sharesS'] / 1e7)) if b.get('sharesS') else '—', ('%d%% of buyback' % round(b['sharesS'] / b['shares'] * 100)) if (b.get('sharesS') and b.get('shares')) else 'after letter',
-        ('%d : %d' % tuple(rs)) if rs else '—', ('%.1f%% minimum' % ent) if ent else 'after letter of offer'))
+        (('≈ ' if b.get('ratioEst') else '') + '%d : %d' % tuple(rs) + (' est.' if b.get('ratioEst') else '')) if rs else '—', ('%.1f%% minimum' % ent) if ent else 'after letter of offer'))
     # price check
     def cc(v, lab):
         return '<div class="c %s"><small>%s</small><b>%s</b></div>' % ('na' if v is None else 'up' if v > 3 else 'dn', lab, '—' if v is None else '%+.1f%%' % v)
@@ -241,6 +250,18 @@ def build(b, st, today, prices, syms):
     else:
         g4, sig, fall = cc(None, '1 month') + cc(None, '1.5 months') + cc(None, '2 months') + cc(None, '3 months'), '', None
     risk_drop = max(fall or 0, 5.0)
+    bu = buy_upto(P, pc['pre'][1], ent, prem) if (ent and pc and pc.get('pre')) else None
+    can_buy = not rec or (lb and today <= lb)
+    if bu:
+        ok = M <= bu
+        bubox = ('<div style="margin-top:7px;border-radius:11px;padding:7px 10px;background:%s;color:#fff;display:flex;justify-content:space-between;align-items:center">'
+                 '<div><div style="font-size:12px">Buy up to</div><div style="font-size:24px;font-weight:700">%s</div></div>'
+                 '<div style="text-align:right;font-size:12.5px;line-height:1.4">%s<br>%s</div></div>') % (
+            ('#3B6D11' if ok else '#E24B4A') if can_buy else '#888780', inr(bu, 2),
+            ('Today %s · %s below ✓' % (inr(M, 2), inr(bu - M, 2))) if ok else ('Today %s · %s above ✗' % (inr(M, 2), inr(M - bu, 2))),
+            ('worth buying' if ok else 'wait for a dip') if can_buy else 'record date over · no new buying')
+    else:
+        bubox = ''
     # matrix
     rows, best = '', None
     if ent:
@@ -267,9 +288,9 @@ def build(b, st, today, prices, syms):
         mat = '<div style="font-size:12.5px;color:#5F5E5A">Ratio comes with the letter of offer · matrix appears then</div>'
     # verdict
     if lb and today <= lb and best:
-        good = best[2] > 0
+        good = (M <= bu) if bu else best[2] > 0
         vd = ('<div class="vd" style="background:%s;color:%s"><b>%s</b>Most likely: %s if price holds, %s if it falls %d%%.</div>' % (
-            '#EAF3DE' if good else '#FAEEDA', '#27500A' if good else '#633806', 'Worth buying before %s' % dm(lb) if good else 'Careful · gain depends on the price holding',
+            '#EAF3DE' if good else '#FAEEDA', '#27500A' if good else '#633806', ('Buy now · below %s · last day %s' % (inr(bu, 2), dm(lb))) if good else ('Wait · buy only at or below %s (last day %s)' % (inr(bu, 2) if bu else '—', dm(lb))),
             lakh(best[1]), lakh(best[2]), round(risk_drop)))
     elif best and op and cl and today <= cl:
         vd = '<div class="vd" style="background:#FCEBEB;color:#791F1F"><b>Don\'t buy new · record date over</b>Holding? Tender all by %s. Most likely: %s if price holds, %s if it falls %d%%.</div>' % (
@@ -282,23 +303,25 @@ def build(b, st, today, prices, syms):
             '<div class="hd"><div><div style="font-size:18px;font-weight:700">%s · Buyback</div><div style="font-size:12px;color:#E6F1FB">Tender offer · %d demat × %s · %s</div></div><span class="est">ESTIMATE</span></div>' % (
                 esc(re.sub(r'\s+(Ltd\.?|Limited)$', '', b['name'])), N, lakh(A), dm(today)) +
             '<div class="sec" style="border-top:0"><div class="t"><span class="n">1</span>What is on offer?</div><div class="now"><div class="big"><small>Today\'s price</small><b>%s</b><small>%s</small></div>'
-            '<div class="side"><div class="s" style="background:#378ADD"><small>Buyback price</small><b>%s</b></div><div class="s" style="background:#EF9F27"><small>Gap</small><b>%+.1f%%</b></div></div></div></div>' % (
-                inr(M, 2), 'price on ' + dm(pd(b.get('mpDate')) or today), inr(P), prem) +
+            '<div class="side"><div class="s" style="background:#378ADD"><small>Buyback price</small><b>%s</b></div><div class="s" style="background:#EF9F27"><small>Gap</small><b>%+.1f%%</b></div></div></div>%s</div>' % (
+                inr(M, 2), 'price on ' + dm(pd(b.get('mpDate')) or today), inr(P), prem, bubox) +
             '<div class="sec"><div class="t"><span class="n">2</span>Dates</div><div class="steps">%s</div><div class="do"><b>Do now:</b> %s</div></div>' % (steps, esc(do)) +
             '<div class="sec"><div class="t"><span class="n">3</span>How big is it?</div>%s</div>' % size +
             '<div class="sec"><div class="t"><span class="n">4</span>Has the price already run?</div><div class="g4">%s</div>%s</div>' % (g4, sig) +
             '<div class="sec"><div class="t"><span class="n">5</span>Chance, gain and risk · %s in %d demat</div>%s</div>' % (lakh(N * sh * M), N, mat) +
             '<div class="sec"><div class="t"><span class="n">6</span>Verdict</div>%s</div>' % vd +
             '<div class="ft">Small shareholder = up to ₹2 lakh on the record date · charges and tax not taken off · not investment advice</div></div></body></html>')
+    if bu and can_buy:
+        do = ('Buy up to %s · ' % inr(bu, 2)) + do
     cap = '<b>%s</b> · buyback %s vs %s (%+.1f%%) · %s' % (esc(b['name']), inr(P), inr(M, 2), prem, esc(do))
-    return page, cap
+    return page, cap, (bu if can_buy else None), M
 
 
 def card(st, b, today, prices, syms, label=''):
     r = build(b, st, today, prices, syms)
     if not r:
         return
-    page, cap = r
+    page, cap = r[0], r[1]
     png = os.path.join(tempfile.mkdtemp(), 'bb.png')
     if label:
         cap = '<b>%s</b>\n' % esc(label) + cap
@@ -408,6 +431,10 @@ def main():
                 due.append(('%s|open' % i, 'Tender window opens today'))
             if cl and today == cl - datetime.timedelta(days=1):
                 due.append(('%s|close' % i, 'Tender closes tomorrow'))
+        if lb and today <= lb and now.hour >= 10:
+            r = build(b, st, today, None, syms)
+            if r and r[2] and r[3] <= r[2]:
+                due.append(('%s|cheap' % i, 'Price below the buy-up-to level · buying window'))
         due = [(k, e) for k, e in due if k not in st['sent']]
         if not due:
             continue
