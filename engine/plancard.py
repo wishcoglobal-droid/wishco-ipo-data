@@ -269,43 +269,43 @@ def work(i, det, st, now):
 
 # ---------------------------------------------------------------- picture
 CSS = """*{box-sizing:border-box}body{margin:0;background:#0e1621;font-family:'Segoe UI',Roboto,'Noto Sans',Arial,sans-serif;padding:10px}
-.card{width:440px;background:#fff;border-radius:14px;overflow:hidden;color:#1d2433;position:relative}
+.card{width:400px;background:#fff;border-radius:14px;overflow:hidden;color:#1d2433;position:relative}
 .wm{position:absolute;left:0;right:0;top:44%;text-align:center;font-size:96px;font-weight:700;color:rgba(19,32,63,.045);transform:rotate(-24deg);pointer-events:none}
 .hd{background:#13203F;color:#fff;padding:10px 12px;display:flex;justify-content:space-between;align-items:center}
 .est{border:1px solid #F09595;color:#F7C1C1;font-size:11px;padding:1px 6px;border-radius:5px}
 .sec{padding:8px 10px;border-top:1px solid #e3e6ec}
-.st{font-size:13px;font-weight:600;color:#0C447C;margin-bottom:6px;display:flex;align-items:center}
+.st{font-size:15px;font-weight:600;color:#0C447C;margin-bottom:6px;display:flex;align-items:center}
 .sn{display:inline-flex;align-items:center;justify-content:center;width:19px;height:19px;font-size:11px;font-weight:700;color:#fff;background:#185FA5;border-radius:50%;margin-right:6px}
-.pill{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;margin:3px 4px 0 0;background:#EEF2FB;color:#0C447C}
+.pill{display:inline-block;font-size:13.5px;padding:2px 8px;border-radius:20px;margin:3px 4px 0 0;background:#EEF2FB;color:#0C447C}
 .red{background:#FCEBEB;color:#A32D2D;font-weight:600}
 .dt{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
 .d{border-radius:7px;padding:4px 1px;text-align:center;background:#EEF2FB;color:#0C447C}
-.d small{display:block;font-size:10.5px;color:#185FA5}.d b{font-size:12.5px}
+.d small{display:block;font-size:12px;color:#185FA5}.d b{font-size:14px}
 .d.cl{background:#E24B4A;color:#fff}.d.cl small{color:#FCEBEB}
-table{width:100%;border-collapse:collapse;font-size:12.5px;table-layout:fixed}
-th{font-weight:600;text-align:right;padding:5px 4px}
-td{text-align:right;padding:5px 4px;border-bottom:1px solid #eef0f3;white-space:nowrap}
-td:first-child,th:first-child{text-align:left;color:#5F6B7D;white-space:normal;font-size:11.5px}
+table{width:100%;border-collapse:collapse;font-size:14px;table-layout:fixed}
+th{font-weight:700;text-align:right;padding:5px 3px;font-size:14px}
+td{text-align:right;padding:5px 3px;border-bottom:1px solid #eef0f3;white-space:nowrap}
+td:first-child,th:first-child{text-align:left;color:#5F6B7D;white-space:normal;font-size:12.5px;line-height:1.2}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:3px}
 th.me{background:#FFF1DF}td.me{background:#FFF8EE}
-tr.gh td{background:#13203F;color:#fff;font-size:11px;font-weight:600;text-align:left;padding:3px 6px}
+tr.gh td{background:#13203F;color:#fff;font-size:12.5px;font-weight:600;text-align:left;padding:3px 6px}
 tr.own td{background:#EAF3DE;color:#27500A;font-weight:600}
 tr.int td{background:#EEF2FB;color:#A32D2D}
 tr.loan td{background:#EEF2FB;color:#0C447C;font-weight:600}
 .c{color:#A32D2D}
 .row{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
 .t{border-radius:8px;padding:4px 2px;text-align:center;background:#F1EFE8;color:#5F5E5A}
-.t .n{font-size:11px;font-weight:600}.t .s{font-size:13px;font-weight:700}.t .a{font-size:10px}
+.t .n{font-size:12px;font-weight:700}.t .s{font-size:14.5px;font-weight:700}.t .a{font-size:11px}
 .t.g{background:#EAF3DE;color:#27500A}.t.y{background:#FAEEDA;color:#633806}.t.r{background:#FCEBEB;color:#791F1F}
 .t.k{outline:2px solid #13203F;outline-offset:-2px}
-.sl{font-size:11px;color:#5F6B7D;margin:5px 0 3px}
-.bid{display:flex;justify-content:space-between;background:#EEF2FB;color:#0C447C;border-radius:8px;padding:5px 10px;margin-top:5px;font-size:12.5px}
+.sl{font-size:12.5px;color:#5F6B7D;margin:5px 0 3px}
+.bid{display:flex;justify-content:space-between;background:#EEF2FB;color:#0C447C;border-radius:8px;padding:6px 10px;margin-top:5px;font-size:14px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .sc{border-radius:10px;padding:8px;display:flex;gap:8px;align-items:center;background:#F4F7FC;border:1px solid #B5D4F4;color:#0C447C}
-.ring{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;border:5px solid;background:#fff}
-.sc .tt{font-size:13px;font-weight:600}.sc .v{font-size:11px;color:#185FA5}
+.ring{width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px;border:5px solid;background:#fff}
+.sc .tt{font-size:15px;font-weight:700}.sc .v{font-size:12.5px;color:#185FA5}
 .s6{background:#EAF3DE;border-top:2px solid #639922}.s6 .sn{background:#3B6D11}.s6 .st{color:#173404;margin:0}
-.ft{font-size:10.5px;color:#5F6B7D;padding:6px 10px;line-height:1.45;background:#F7F8FA;border-top:1px solid #e3e6ec}"""
+.ft{font-size:11.5px;color:#5F6B7D;padding:6px 10px;line-height:1.45;background:#F7F8FA;border-top:1px solid #e3e6ec}"""
 
 
 def xcls(x):
@@ -366,7 +366,7 @@ def card_page(i, w, det, hs, asc, st, now, event):
     band = rs(i.get('low')) + ('–' + rs(i.get('high'))[1:] if i.get('low') and i.get('high') and i['low'] != i['high'] else '')
     return ('<!doctype html><html><head><meta charset="utf-8"><style>%s</style></head><body><div class="card"><div class="wm">WishCo</div>' % CSS +
             '<div class="hd"><div style="display:flex;align-items:center"><span class="sn" style="background:#FAC775;color:#412402">1</span><div>'
-            '<div style="font-size:16px;font-weight:700">%s</div><div style="font-size:11px;color:#B5D4F4">%s · %d applications · data %s</div></div></div>'
+            '<div style="font-size:19px;font-weight:700">%s</div><div style="font-size:12.5px;color:#B5D4F4">%s · %d applications · data %s</div></div></div>'
             '<span class="est">ESTIMATE</span></div>' % (esc(name), esc(i.get('board') or ''), st['forms'], now.strftime('%d %b %H:%M')) +
             '<div class="sec" style="border-top:0;padding-top:6px"><span class="pill" style="background:#FAEEDA;color:#633806">%s</span>'
             '<span class="pill">Price %s</span>%s%s</div>' % (gm, band, lights, '<span class="pill red">100% OFS</span>' if ofs100 else '') +
@@ -551,9 +551,10 @@ def main():
         save(STATE, st)
         return
     if st.get('resend'):   # one-time corrected samples (financials were not read in the first samples)
+        lab = st.pop('resend_label', None) or 'Sample'
         for n in st.pop('resend'):
             for i in [x for x in live if n in A.key(x['name'])][:1]:
-                send_card(st, i, 'Corrected sample · Hold score added', now, anchors)
+                send_card(st, i, lab, now, anchors)
     if st.get('test_calc'):   # one-time TEST card: buttons open the TEST app (v3.11.19) Calculator
         for n in st.pop('test_calc'):
             for i in [x for x in live if n in A.key(x['name'])][:1]:

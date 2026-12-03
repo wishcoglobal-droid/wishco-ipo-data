@@ -209,8 +209,8 @@ def render(page, out_png):
     with open(src, 'w', encoding='utf-8') as f:
         f.write(page)
     raw = os.path.join(d, 'raw.png')
-    cmd = [exe, '--headless=new', '--no-sandbox', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=2',
-           '--window-size=480,1600', '--virtual-time-budget=4000', '--default-background-color=0e1621ff',
+    cmd = [exe, '--headless=new', '--no-sandbox', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=3',
+           '--window-size=440,1900', '--virtual-time-budget=4000', '--default-background-color=0e1621ff',
            '--screenshot=' + raw, 'file://' + src]
     try:
         subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=60)
@@ -231,7 +231,13 @@ def render(page, out_png):
             if not row_bg:
                 break
             bottom -= 1
-        im.crop((0, 0, w, min(h, bottom + 28))).save(out_png, optimize=True)
+        right = w - 1
+        while right > 50:
+            col_bg = all(sum(abs(a - b) for a, b in zip(px[right, y], bg)) < 12 for y in range(0, bottom, 8))
+            if not col_bg:
+                break
+            right -= 1
+        im.crop((0, 0, min(w, right + 28), min(h, bottom + 28))).save(out_png, optimize=True)
     except Exception as e:
         print('cards: crop skipped', e)
         shutil.copy(raw, out_png)
