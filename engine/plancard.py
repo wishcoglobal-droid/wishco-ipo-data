@@ -389,7 +389,7 @@ def card_page(i, w, det, hs, asc, st, now, event):
 
 
 # ---------------------------------------------------------------- Telegram
-CALC_LIVE = False   # True once the LIVE app has the p=calc link (app v3.11.19); until then LIVE cards open the nearest panels
+CALC_LIVE = True    # LIVE app v3.11.19 (3 Dec 2026 06:45) has the p=calc link
 
 
 def buttons(i, ch=None):
