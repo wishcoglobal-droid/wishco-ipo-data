@@ -1,6 +1,6 @@
 {
- "updated": "03 Dec 2026, 04:23 IST",
- "checked": "03 Dec 2026, 04:23 IST",
+ "updated": "03 Dec 2026, 05:36 IST",
+ "checked": "03 Dec 2026, 05:36 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
@@ -18,28 +18,49 @@
    "id": "1418",
    "url": "https://www.ipopremium.in/view/ipo/1418/milestone-gears-ltd",
    "det": {
+    "lot": 67,
     "issue_cr": 975.0,
     "allot": "2026-12-11",
-    "listing": "2026-12-15"
+    "listing": "2026-12-15",
+    "mins": {
+     "r": {
+      "lots": 1,
+      "shares": 67,
+      "amount": 14874.0,
+      "label": "Retail"
+     },
+     "s": {
+      "lots": 14,
+      "shares": 938,
+      "amount": 208236.0,
+      "label": "sHNI"
+     },
+     "b": {
+      "lots": 68,
+      "shares": 4556,
+      "amount": 1011432.0,
+      "label": "bHNI"
+     }
+    }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Mehta Hitech Industries Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": null,
+   "gmp": 264.0,
    "open": "2026-12-08",
    "close": "2026-12-10",
    "listing": "2026-12-15",
-   "low": 0.0,
-   "high": 0.0,
+   "low": 225.0,
+   "high": 240.0,
    "status": "upcoming",
    "id": "1463",
    "url": "https://www.ipopremium.in/view/ipo/1463/mehta-hitech-industries-ltd",
    "det": {
     "lot": 60,
-    "issue_cr": 0.0,
+    "issue_cr": 153.5,
     "allot": "2026-12-11",
     "listing": "2026-12-15",
     "mins": {
@@ -63,7 +84,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Gujarat Victory Forging Ltd.",
@@ -104,7 +125,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Yogiraj Powertech Ltd",
@@ -133,7 +154,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Shreyas Fabtech Ltd",
@@ -174,7 +195,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Cloud Interiors Ltd",
@@ -191,7 +212,7 @@
    "url": "https://www.ipopremium.in/view/ipo/1464/cloud-interiors-ltd",
    "det": {
     "lot": 2000,
-    "issue_cr": 43.06,
+    "issue_cr": 43.03,
     "allot": "2026-12-10",
     "listing": "2026-12-14",
     "mins": {
@@ -215,7 +236,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Tmc Transformers (India) Ltd.",
@@ -256,7 +277,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Shree Balajee Tapes & Packaging Ltd",
@@ -285,7 +306,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Integris Medtech Ltd",
@@ -326,7 +347,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Travelstack Tech Ltd",
@@ -367,7 +388,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Encube Ethicals Ltd.",
@@ -408,7 +429,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -449,7 +470,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Monomark Engineering (India) Ltd",
@@ -490,7 +511,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Swara Baby Products Ltd",
@@ -531,7 +552,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Matangi Rubber Ltd",
@@ -572,7 +593,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "A J Packaging Ltd.",
@@ -613,7 +634,7 @@
      }
     }
    },
-   "det_t": 1796252005
+   "det_t": 1796256410
   },
   {
    "name": "Airpro Technology India Ltd",
