@@ -132,7 +132,7 @@ def parse_detail(url):
             out['fin'][low] = dict(zip(fin_cols, [num(x) for x in r[1:]]))
         if low.endswith('kpi'):
             kpi_cols = r[1:]
-        elif kpi_cols and low == 'roe':
+        elif kpi_cols and low in ('roe', 'ronw', 'return on net worth'):
             out['kpi']['roe'] = dict(zip(kpi_cols, [num(x.rstrip('%')) for x in r[1:]]))
         elif low.startswith('p/e post'):
             out['kpi']['pe'] = num(r[1])
@@ -544,6 +544,10 @@ def main():
                     st['gmp'][A.key(smp['name'])] = {'g': w['gmp'], 't': now.isoformat()}
         save(STATE, st)
         return
+    if st.get('resend'):   # one-time corrected samples (financials were not read in the first samples)
+        for n in st.pop('resend'):
+            for i in [x for x in live if n in A.key(x['name'])][:1]:
+                send_card(st, i, 'Corrected sample · Hold score added', now, anchors)
     if st.get('paused') or quiet(now):
         save(STATE, st)
         return
