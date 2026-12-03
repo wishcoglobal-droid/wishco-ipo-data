@@ -1,0 +1,38 @@
+{
+ "forms": 28,
+ "plan": "b",
+ "rate": 9.0,
+ "sent": {
+  "ajpackaging|new": "2026-12-03T06:24:38.889574+05:30",
+  "matangirubber|new": "2026-12-03T06:24:38.889574+05:30",
+  "monomarkengineering|new": "2026-12-03T06:24:38.889574+05:30",
+  "swarababyproducts|new": "2026-12-03T06:24:38.889574+05:30",
+  "encubeethicals|new": "2026-12-03T06:24:38.889574+05:30",
+  "vishwasrefoilsconsumer|new": "2026-12-03T06:24:38.889574+05:30",
+  "integrismedtech|new": "2026-12-03T06:24:38.889574+05:30",
+  "shreebalajeetapespackaging|new": "2026-12-03T06:24:38.889574+05:30",
+  "tmctransformers|new": "2026-12-03T06:24:38.889574+05:30",
+  "travelstacktech|new": "2026-12-03T06:24:38.889574+05:30",
+  "cloudinteriors|new": "2026-12-03T06:24:38.889574+05:30",
+  "gujaratvictoryforging|new": "2026-12-03T06:24:38.889574+05:30",
+  "shreyasfabtech|new": "2026-12-03T06:24:38.889574+05:30",
+  "yogirajpowertech|new": "2026-12-03T06:24:38.889574+05:30",
+  "mehtahitechindustries|new": "2026-12-03T06:24:38.889574+05:30"
+ },
+ "gmp": {
+  "matangirubber": {
+   "g": 38.0,
+   "t": "2026-12-03T06:24:38.889574+05:30"
+  },
+  "integrismedtech": {
+   "g": 20.0,
+   "t": "2026-12-03T06:24:38.889574+05:30"
+  }
+ },
+ "offset": 684628599,
+ "owner": 9149037975,
+ "chats": [
+  9149037975
+ ],
+ "seeded": "2026-12-03T06:24:38.889574+05:30"
+}
