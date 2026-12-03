@@ -46,6 +46,10 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python engine/plancard.py || true
+      - name: Buyback Desk bot (separate bot)
+        env:
+          TELEGRAM_BUYBACK_TOKEN: ${{ secrets.TELEGRAM_BUYBACK_TOKEN }}
+        run: python engine/bbcard.py || true
       - name: Save
         run: |
           git config user.name "ipo-desk-bot"
