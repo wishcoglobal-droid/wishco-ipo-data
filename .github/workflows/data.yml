@@ -31,12 +31,15 @@ jobs:
       - name: Buybacks
         run: python engine/buyback.py || true
       - name: Picture tool for alert cards
+        if: false  # Telegram OFF on owner's order, 3 Dec 2026
         run: pip install -q pillow || true
       - name: Telegram alerts
+        if: false  # Telegram OFF on owner's order, 3 Dec 2026
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python engine/alerts.py || true
       - name: Buyback alerts
+        if: false  # Telegram OFF on owner's order, 3 Dec 2026
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python engine/bbalerts.py || true
