@@ -389,15 +389,21 @@ def card_page(i, w, det, hs, asc, st, now, event):
 
 
 # ---------------------------------------------------------------- Telegram
-def buttons(i):
-    base = A.APP[A.APP_CH]
+CALC_LIVE = False   # True once the LIVE app has the p=calc link (app v3.11.19); until then LIVE cards open the nearest panels
+
+
+def buttons(i, ch=None):
+    ch = ch or A.APP_CH
+    base = A.APP[ch]
     c = A.key(i['name'])
     u = lambda p: base + '&ipo=' + urllib.parse.quote(c) + '&p=' + p
+    calc = ch == 'test' or CALC_LIVE
     return [[{'text': '📊 Hold score', 'web_app': {'url': u('fh')}}, {'text': '⚓ Anchor book', 'web_app': {'url': u('an')}}],
-            [{'text': '🧮 Calculator', 'web_app': {'url': u('fr')}}, {'text': '✏️ Change plan', 'web_app': {'url': u('inv')}}]]
+            [{'text': '🧮 Calculator', 'web_app': {'url': u('calc' if calc else 'fr')}},
+             {'text': '✏️ Change plan', 'web_app': {'url': u('calc' if calc else 'inv')}}]]
 
 
-def send_card(st, i, event, now, anchors):
+def send_card(st, i, event, now, anchors, ch=None):
     det = parse_detail(i['url']) if i.get('url') else {'sub': {}, 'apps': {}, 'seats': {}, 'fin': {}, 'kpi': {}, 'fresh': None, 'refund': None, 'total_apps': None}
     w = work(i, det, st, now)
     if not w['cats']:
@@ -416,8 +422,8 @@ def send_card(st, i, event, now, anchors):
     cap = '<b>%s</b> · %s\nCloses <b>%s</b> · %s %d forms: net %s own money, %s after interest' % (
         esc(name), esc(event), dmy(w['dates']['close']), esc(me['lab']), st['forms'], rs(me['own']), rs(me['loan']))
     for chat in st['chats']:
-        if not (cards.render(page, png) and A.tg_photo(chat, png, cap, buttons(i))):
-            A.send(chat, cap, buttons(i), parse='HTML')
+        if not (cards.render(page, png) and A.tg_photo(chat, png, cap, buttons(i, ch))):
+            A.send(chat, cap, buttons(i, ch), parse='HTML')
     return w
 
 
@@ -548,6 +554,12 @@ def main():
         for n in st.pop('resend'):
             for i in [x for x in live if n in A.key(x['name'])][:1]:
                 send_card(st, i, 'Corrected sample · Hold score added', now, anchors)
+    if st.get('test_calc'):   # one-time TEST card: buttons open the TEST app (v3.11.19) Calculator
+        for n in st.pop('test_calc'):
+            for i in [x for x in live if n in A.key(x['name'])][:1]:
+                for chat in st['chats']:
+                    A.send(chat, '🧪 TEST · the Calculator and Change plan buttons on the next card open the TEST app straight on the Calculator with this IPO selected.')
+                send_card(st, i, 'TEST · Calculator button', now, anchors, ch='test')
     if st.get('paused') or quiet(now):
         save(STATE, st)
         return
