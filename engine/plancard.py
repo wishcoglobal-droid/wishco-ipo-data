@@ -230,6 +230,21 @@ def sme_x(gp, col):
     return SME[-1][1 + col]
 
 
+_TR = None
+
+
+def market_trend():
+    global _TR
+    if _TR is None:
+        try:
+            import history
+            _TR = history.trend()
+        except Exception as e:
+            print('plancard: trend failed', e)
+            _TR = {}
+    return _TR
+
+
 def work(i, det, st, now):
     """All card figures for one IPO."""
     P = i.get('high') or i.get('low')
@@ -258,6 +273,9 @@ def work(i, det, st, now):
         else:
             a, b1, b2, c = COEF[k]
             pred = math.exp(a + b1 * gp + b2 * max(gp - 5, 0) + c * math.log(issue)) if issue else None
+        adj = ((market_trend().get('SME' if sme else 'Mainboard') or {}).get('adj') or {}).get(k, 1.0)
+        if pred:
+            pred *= adj   # market adjustment: how the last 10 closed IPOs compared with the formula
         x = max([v for v in (pred, cur) if v]) if (pred or cur) else None
         ch = min(1.0, 1.0 / x) if x else None
         amt = m['amount'] or m['shares'] * P
@@ -273,7 +291,7 @@ def work(i, det, st, now):
         loan = own - intr if own is not None else None
         out['cats'].append({'k': k, 'lab': ('Individual' if (sme and k == 'r') else lab), 'col': col, 'sh': m['shares'], 'amt': amt,
                             'inv': inv, 'ea': ea, 'gross': gross, 'chg': chg, 'own': own, 'ann_own': own / capd * 365 * 100 if own is not None else None,
-                            'int': intr, 'loan': loan, 'ann_loan': loan / capd * 365 * 100 if loan is not None else None, 'me': k == st['plan']})
+                            'int': intr, 'loan': loan, 'ann_loan': loan / capd * 365 * 100 if loan is not None else None, 'me': k == st['plan'], 'adj': adj})
     return out
 
 
@@ -373,6 +391,9 @@ def card_page(i, w, det, hs, asc, st, now, event):
     lights = '<span class="pill" style="background:#F4F7FC">Hold <span style="color:%s">●</span> Anchor <span style="color:%s">●</span></span>' % (ring_col(hs, ofs100), ring_col(asc))
     ring = lambda s, o=False: '<div class="ring" style="border-color:%s;color:%s">%s</div>' % (ring_col(s, o), '#1d2433' if s is not None else '#888780', s if s is not None else '—')
     gm = ('GMP %s · %.2f%%' % (rs(w['gmp']), w['gp'])) if w['gmp'] is not None else 'GMP —'
+    me = next((c for c in cats if c['me']), None)
+    opp_pill = ('<span class="pill" style="background:#1D9E75;color:#fff;font-weight:700">Opportunity · forms %d%% below usual</span>' % round((1 - me['adj']) * 100)
+                if (me and me.get('adj', 1) <= 0.8 and w['gp'] >= 3) else '')
     fr = det.get('fresh')
     ofs_pill = ('<span class="pill red">100% OFS</span>' if ofs100 else
                 '<span class="pill" style="background:#7F77DD;color:#fff;font-weight:700">Fresh %d%% · OFS %d%%</span>' % (round(fr), round(100 - fr)) if fr is not None else
@@ -385,7 +406,7 @@ def card_page(i, w, det, hs, asc, st, now, event):
             '<div style="font-size:19px;font-weight:700">%s</div><div style="font-size:12.5px;color:#B5D4F4">%s · %d applications · data %s</div></div></div>'
             '<span class="est">ESTIMATE</span></div>' % (esc(name), esc(i.get('board') or ''), st['forms'], now.strftime('%d %b %H:%M')) +
             '<div class="sec" style="border-top:0;padding-top:6px"><span class="pill" style="background:#FAEEDA;color:#633806">%s</span>'
-            '<span class="pill">Price %s</span>%s%s%s</div>' % (gm, band, lights, ofs_pill, mcap_pill) +
+            '<span class="pill">Price %s</span>%s%s%s%s</div>' % (gm, band, lights, ofs_pill, mcap_pill, opp_pill) +
             '<div class="sec"><div class="st"><span class="sn">2</span>Dates</div><div class="dt">%s</div></div>' % dates +
             '<div class="sec"><div class="st"><span class="sn">3</span>Application and money</div>%s</div>' % tbl +
             '<div class="sec"><div class="st"><span class="sn">4</span>Subscription so far</div><div class="sl">By shares</div><div class="row">%s</div>'
@@ -399,9 +420,9 @@ def card_page(i, w, det, hs, asc, st, now, event):
                 ring(hs, ofs100), '<br>100% OFS' if ofs100 else ('' if hs is not None else '<br>not out yet'),
                 ring(asc), '' if asc is not None else '<br>not out yet') +
             '<div class="sec s6"><div class="st"><span class="sn">6</span>Buttons below · open inside Telegram</div></div>'
-            '<div class="ft">Chance from app formula%s · charges: brokerage ₹20, DP ₹15.93, STT 0.1%%, exchange, SEBI, GST 18%% · interest %g%% a year: '
+            '<div class="ft">Chance: app formula%s × market adjustment %s (last 10 closed IPOs) · charges: brokerage ₹20, DP ₹15.93, STT 0.1%%, exchange, SEBI, GST 18%% · interest %g%% a year: '
             'refund money %d days (close → refund), allotted money %d days (close → sale money back) · ★ my plan · not investment advice</div>'
-            '</div></body></html>' % (' (SME history)' if w['sme'] else '', st['rate'], w['d_ref'], w['d_all']))
+            '</div></body></html>' % (' (SME history)' if w['sme'] else '', ' '.join('%s %.2f' % (c['lab'], c['adj']) for c in cats), st['rate'], w['d_ref'], w['d_all']))
 
 
 # ---------------------------------------------------------------- Telegram
@@ -582,6 +603,13 @@ def main():
         A.tg('setChatMenuButton', menu_button={'type': 'commands'})
         st['menu'] = 2
     commands(st, now, ipos, anchors)
+    try:
+        import history
+        n = history.record(ipos, now)
+        if n:
+            print('history: %d closed IPO(s) added' % n)
+    except Exception as e:
+        print('history record failed', e)
     live = [i for i in ipos.get('ipos', []) if i.get('status') in ('open', 'upcoming')]
     live.sort(key=lambda i: (i.get('close') or '9999', i.get('name')))
     if not st.get('seeded'):

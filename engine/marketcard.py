@@ -83,6 +83,7 @@ CSS = """*{box-sizing:border-box}body{margin:0;background:#0e1621;font-family:'S
 .gm{background:#EF9F27!important;color:#fff!important}.gm0{background:#FAC775!important;color:#633806!important}
 .is{background:#378ADD!important;color:#fff!important}.of{background:#7F77DD!important;color:#fff!important}.of100{background:#E24B4A!important;color:#fff!important}
 .sb{background:#EAF3DE!important;color:#3B6D11!important}.sb0{background:#FCEBEB!important;color:#A32D2D!important}
+.trow{display:grid;grid-template-columns:38px 1fr 1fr .8fr 1.25fr;gap:4px;font-size:12px;padding:3px 0;border-bottom:1px solid #F1EFE8;align-items:center}.trow b{color:#185FA5}.trow.th{font-size:10.5px;color:#5F5E5A}
 .ft{font-size:11px;color:#5F5E5A;padding:6px 10px;background:#F7F9FC;line-height:1.45}"""
 
 
@@ -98,6 +99,31 @@ def row(r, coming):
     return ('<div class="r"><div class="r1"><span>%s<span class="tg">%s</span></span><span class="dts">%s</span></div><div class="ch">%s'
             '<div class="is"><small>Issue</small>%s</div>%s<div><small>Mkt value</small>%s</div>%s</div></div>') % (
         esc(re.sub(r'\s*\(India\)', '', r['name'])[:22].rstrip(' &(')), 'SME' if r['sme'] else 'MB', dts, gm, crs(r['issue']), of, crs(r['mcap']), last)
+
+
+def trend_html(T):
+    def cmp(a, b, money=False):
+        if a is None:
+            return '—'
+        v = crs(a) if money else (PC.nn(round(a)) if a >= 100 else '%.1fx' % a)
+        if not b:
+            return v
+        ch = (a / b - 1) * 100
+        col = '#3B6D11' if ch >= 0 else '#A32D2D'
+        return '%s <span style="color:%s;font-size:11px">%s%d%%</span>' % (v, col, '▲' if ch >= 0 else '▼', abs(round(ch)))
+    rows = ''
+    for b, lab in (('Mainboard', 'MB'), ('SME', 'SME')):
+        x = T.get(b)
+        if not x:
+            continue
+        a = x['adj']
+        rows += ('<div class="trow"><b>%s</b><span>%s</span><span>%s</span><span>%s</span><span>R %.2f · S %.2f · B %.2f</span></div>' % (
+            lab, cmp(x['money_now'], x['money_before'], True), cmp(x['forms_now'], x['forms_before']), cmp(x['x_now'], x['x_before']), a['r'], a['s'], a['b']))
+    if not rows:
+        return ''
+    return ('<div class="sec"><div class="t" style="color:#185FA5"><span>Market trend · last 10 closed vs earlier ones</span><span>median per IPO</span></div>'
+            '<div class="trow th"><b></b><span>₹ bid</span><span>Retail forms</span><span>Total x</span><span>Forms vs formula</span></div>%s'
+            '<div style="font-size:10.5px;color:#5F5E5A;margin-top:3px">Forms vs formula below 1 = fewer forms than usual → higher allotment chance; the cards use it already</div></div>' % rows)
 
 
 def page(now):
@@ -131,6 +157,7 @@ def page(now):
             '<div class="k" style="background:#FAEEDA;color:#633806"><small>DRHP filed · last 30 days</small><b>%d</b><i>RHP filed: %d</i></div>' % (drhp, rhp) +
             '<div class="k" style="background:#EEEDFE;color:#3C3489"><small>Money bid in open IPOs</small><b>%s</b><i>%d of %d counted</i></div></div>' % (crs(tot) if tot else '—', len(bid_known), len(opn)) +
             '<div class="sec"><div class="t" style="color:#3C3489"><span>Market money · open IPOs by category</span><span>₹ bid · forms</span></div>%s</div>' % mrows +
+            trend_html(PC.market_trend()) +
             '<div class="sec"><div class="t" style="color:#0F6E56"><span>Refund calendar · money coming back</span><span></span></div><div class="rcg">%s</div></div>' % cal +
             '<div class="sh"><span>Open now · %d</span><span style="font-weight:400">by close date</span></div>%s' % (len(opn), ''.join(row(r, False) for r in opn)) +
             '<div class="sh"><span>Coming · %d</span><span style="font-weight:400">by open date</span></div>%s' % (len(com), ''.join(row(r, True) for r in com)) +
