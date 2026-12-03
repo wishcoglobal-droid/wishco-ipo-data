@@ -17,7 +17,10 @@
   "gujaratvictoryforging|new": "2026-12-03T06:24:38.889574+05:30",
   "shreyasfabtech|new": "2026-12-03T06:24:38.889574+05:30",
   "yogirajpowertech|new": "2026-12-03T06:24:38.889574+05:30",
-  "mehtahitechindustries|new": "2026-12-03T06:24:38.889574+05:30"
+  "mehtahitechindustries|new": "2026-12-03T06:24:38.889574+05:30",
+  "milestonegears|new": "2026-12-03T08:12:32.589408+05:30",
+  "motheragrifood|new": "2026-12-03T08:12:32.589408+05:30",
+  "adityacreativeornaments|new": "2026-12-03T08:12:32.589408+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -27,6 +30,21 @@
   "integrismedtech": {
    "g": 20.0,
    "t": "2026-12-03T06:24:38.889574+05:30"
+  },
+  "milestonegears": {
+   "g": 0.0,
+   "neg": true,
+   "t": "2026-12-03T08:12:32.589408+05:30"
+  },
+  "motheragrifood": {
+   "g": 0.0,
+   "neg": true,
+   "t": "2026-12-03T08:12:32.589408+05:30"
+  },
+  "adityacreativeornaments": {
+   "g": 0.0,
+   "neg": true,
+   "t": "2026-12-03T08:12:32.589408+05:30"
   }
  },
  "offset": 684628604,
