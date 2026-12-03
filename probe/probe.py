@@ -4,7 +4,7 @@ import plancard as PC
 from common import now_ist
 ipos = json.load(open('data/ipos.json'))['ipos']
 st = {'forms': 28, 'plan': 'b', 'rate': 9.0}
-for n in ('matangi', 'integris', 'monomark', 'a j packaging'):
+for n in ('matangi', 'integris'):
     i = next(x for x in ipos if n in x['name'].lower())
     d = PC.parse_detail(i['url'])
     print('=====', i['name'], json.dumps({k: (str(v) if k == 'refund' else v) for k, v in d.items()})[:900])

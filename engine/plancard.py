@@ -113,7 +113,7 @@ def parse_detail(url):
                 out['total_apps'] = num(m.group(1))
             mode = 'demand'
             continue
-        if mode == 'sub' and low in lab_sub and len(r) >= 4 and lab_sub[low] not in out['sub']:
+        if mode == 'sub' and low in lab_sub and len(r) >= 4 and '₹' not in html.unescape(' '.join(r)) and lab_sub[low] not in out['sub']:
             out['sub'][lab_sub[low]] = (num(r[1]), num(r[2]), num(r[3]))
             continue
         if mode == 'demand' and low == 'total' and len(r) >= 4 and 'bid' not in out:
@@ -126,11 +126,11 @@ def parse_detail(url):
             continue
         if low in ('retail', 'individual', 'shni', 'bhni') and len(r) >= 5 and '₹' in html.unescape(r[3]):
             out['seats'][{'retail': 'r', 'individual': 'r', 'shni': 's', 'bhni': 'b'}[low]] = num(r[4])
-        if low == 'period ended':
+        if low.endswith('period ended'):
             fin_cols = r[1:]
         elif fin_cols and low in ('total income', 'profit after tax', 'ebitda', 'net worth', 'total borrowing'):
             out['fin'][low] = dict(zip(fin_cols, [num(x) for x in r[1:]]))
-        if low == 'kpi':
+        if low.endswith('kpi'):
             kpi_cols = r[1:]
         elif kpi_cols and low == 'roe':
             out['kpi']['roe'] = dict(zip(kpi_cols, [num(x.rstrip('%')) for x in r[1:]]))
