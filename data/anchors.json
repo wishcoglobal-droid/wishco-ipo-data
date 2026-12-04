@@ -1,11 +1,12 @@
 {
- "updated": "04 Dec 2026, 02:34 IST",
+ "updated": "04 Dec 2026, 15:15 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 21,
+ "reads": 30,
  "log": [
-  "TNA Solutions: totals do not match ({'rows': 2, 'shares': 434000, 'cr': 3.04, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "Vans Electroengineerings: totals do not match ({'rows': 2, 'shares': 633600, 'cr': 7.47, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "Acme India Industries: totals do not match ({'rows': 2, 'shares': 791400, 'cr': 15.51, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})"
+  "Vaibhav Vyapaar: totals do not match ({'rows': 2, 'shares': 1084000, 'cr': 5.85, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Shellz India: totals do not match ({'rows': 2, 'shares': 672000, 'cr': 12.03, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Ravita Engineering Services: totals do not match ({'rows': 2, 'shares': 892800, 'cr': 10.0, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "EverestIMS Technologies: totals do not match ({'rows': 2, 'shares': 1494400, 'cr': 12.71, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})"
  ],
  "ipos": {
   "3247": {
@@ -734,7 +735,7 @@
    "board": "SME",
    "key": "shreesiddhivinayakgreentechindustries",
    "url": "https://www.chittorgarh.com/ipo_subscription/shree-siddhivinayak-greentech-industries-ipo/3195/",
-   "t": 1796331881,
+   "t": 1796377499,
    "open": "2026-11-25",
    "close": "2026-11-27",
    "found": false
@@ -2305,11 +2306,11 @@
    "board": "Mainboard",
    "key": "matangirubber",
    "url": "https://www.chittorgarh.com/ipo_subscription/matangi-rubber-ipo/3136/",
-   "t": 1796313782,
+   "t": 1796377499,
    "found": true,
    "open": "2026-12-01",
    "close": "2026-12-03",
-   "read": "03 Dec 2026, 21:33 IST",
+   "read": "04 Dec 2026, 15:15 IST",
    "date": "30 Nov",
    "bid": "2026-11-30",
    "price": 172.0,
@@ -2621,11 +2622,11 @@
    "board": "SME",
    "key": "ajpackaging",
    "url": "https://www.chittorgarh.com/ipo_subscription/a-j-packaging-ipo/2978/",
-   "t": 1796313782,
+   "t": 1796377499,
    "open": "2026-12-01",
    "close": "2026-12-03",
    "found": true,
-   "read": "03 Dec 2026, 21:33 IST",
+   "read": "04 Dec 2026, 15:15 IST",
    "date": "30 Nov",
    "bid": "2026-11-30",
    "price": 180.0,
@@ -2731,11 +2732,11 @@
    "board": "Mainboard",
    "key": "monomarkengineering",
    "url": "https://www.chittorgarh.com/ipo_subscription/monomark-engineering-ipo/2972/",
-   "t": 1796313782,
+   "t": 1796377499,
    "open": "2026-12-02",
    "close": "2026-12-04",
    "found": true,
-   "read": "03 Dec 2026, 21:33 IST",
+   "read": "04 Dec 2026, 15:15 IST",
    "date": "1 Dec",
    "bid": "2026-12-01",
    "price": 65.0,
@@ -3131,11 +3132,11 @@
    "board": "Mainboard",
    "key": "integrismedtech",
    "url": "https://www.chittorgarh.com/ipo_subscription/integris-medtech-ipo/2774/",
-   "t": 1796331881,
+   "t": 1796377499,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "found": true,
-   "read": "04 Dec 2026, 02:34 IST",
+   "read": "04 Dec 2026, 15:15 IST",
    "date": "3 Dec",
    "bid": "2026-12-03",
    "price": 473.0,
@@ -3220,7 +3221,7 @@
      "AMUNDI"
     ],
     [
-     "AMUNDI FUNDS ASIA EQUITY FOCUS",
+     "AMUNDI FUNDS-ASIA EQUITY FOCUS",
      "f",
      17.4,
      367877,
@@ -3475,7 +3476,11 @@
     "ABAKKUS FLEXI EDGE FUND 1",
     "AMUNDI FUNDS NEW SILK ROAD"
    ],
-   "more": 29
+   "more": 29,
+   "lock": [
+    "8 Jan",
+    "9 Mar"
+   ]
   },
   "2761": {
    "slug": "ajwa-projects-ipo",
@@ -4034,11 +4039,11 @@
    "board": "Mainboard",
    "key": "foodlinkfbholdings",
    "url": "https://www.chittorgarh.com/ipo_subscription/foodlink-fb-ipo/2493/",
-   "t": 1796321725,
+   "t": 1796377499,
    "open": "2026-11-26",
    "close": "2026-11-30",
    "found": true,
-   "read": "03 Dec 2026, 23:45 IST",
+   "read": "04 Dec 2026, 15:15 IST",
    "date": "25 Nov",
    "bid": "2026-11-25",
    "price": 191.0,
@@ -4937,7 +4942,7 @@
    "board": "SME",
    "key": "airprotechnology",
    "url": "https://www.chittorgarh.com/ipo_subscription/airpro-technology-ipo/3161/",
-   "t": 1796331881,
+   "t": 1796377499,
    "open": "2026-11-27",
    "close": "2026-12-01",
    "found": false
@@ -4949,11 +4954,11 @@
    "board": "Mainboard",
    "key": "swarababyproducts",
    "url": "https://www.chittorgarh.com/ipo_subscription/swara-baby-products-ipo/3186/",
-   "t": 1796313782,
+   "t": 1796377499,
    "found": true,
    "open": "2026-12-02",
    "close": "2026-12-04",
-   "read": "03 Dec 2026, 21:33 IST",
+   "read": "04 Dec 2026, 15:15 IST",
    "date": "1 Dec",
    "bid": "2026-12-01",
    "price": 111.0,
@@ -5099,16 +5104,16 @@
    "board": "SME",
    "key": "vishwasrefoilsconsumer",
    "url": "https://www.chittorgarh.com/ipo_subscription/vishwas-refoils-consumer-ipo/3230/",
-   "t": 1796313782,
+   "t": 1796377499,
    "found": true,
    "open": "2026-12-03",
    "close": "2026-12-07",
-   "read": "03 Dec 2026, 21:33 IST",
+   "read": "04 Dec 2026, 15:15 IST",
    "date": "2 Dec",
    "bid": "2026-12-02",
    "price": 90.0,
-   "lock30_shares": null,
-   "lock90_shares": null,
+   "lock30_shares": 399200,
+   "lock90_shares": 399200,
    "ok": true,
    "check": {
     "rows": 3,
@@ -5172,11 +5177,11 @@
    "board": "Mainboard",
    "key": "encubeethicals",
    "url": "https://www.chittorgarh.com/ipo_subscription/encube-ethicals-ipo/3211/",
-   "t": 1796313782,
+   "t": 1796377499,
    "open": "2026-12-03",
    "close": "2026-12-07",
    "found": true,
-   "read": "03 Dec 2026, 21:33 IST",
+   "read": "04 Dec 2026, 15:15 IST",
    "date": "2 Dec",
    "bid": "2026-12-02",
    "price": 657.0,
@@ -5195,9 +5200,9 @@
    },
    "n": 86,
    "amt": 846.6,
-   "mf": 48.07,
-   "ins": 10.45,
-   "schemes": "23 AMCs · 53 schemes",
+   "mf": 48.11,
+   "ins": 10.41,
+   "schemes": "23 AMCs · 54 schemes",
    "tier": 41,
    "tierWhy": "41 large names: 23 mutual fund houses, 8 insurers / pension funds, 10 global names (BlackRock, ADIA, T. Rowe Price, Goldman Sachs, Ashoka, Schroders, Nomura, Allianz, Eastspring, Morgan Stanley)",
    "flags": 13,
@@ -5429,7 +5434,7 @@
      "VQ FASTERCAP"
     ],
     [
-     "LAKSHYA CAPITAL INVESTMENT TRUST-SCHEME 1",
+     "LAKSHYA CAPITAL INVESTMENT TRUST-SCHEME I",
      "f",
      14.0,
      213070,
@@ -5569,7 +5574,7 @@
      "HSBC MUTUAL FUND"
     ],
     [
-     "SUNDARAM MUTUAL FUND - SELECT EQUITY EX-TOP 100 LONG-SHORT FUND",
+     "SUNDARAM SELECT EQUITY EX-TOP 100 LONG-SHORT FUND",
      "m",
      5.06,
      77002,
@@ -5801,10 +5806,10 @@
     ],
     [
      "ICICI PRUDENTIAL LIFE CYCLE FUND 2036",
-     "i",
+     "m",
      0.32,
      4840,
-     "ICICI PRUDENTIAL LIFE INSURANCE"
+     "ICICI PRUDENTIAL MUTUAL FUND"
     ]
    ],
    "mfN": [
@@ -5837,11 +5842,11 @@
    "board": "Mainboard",
    "key": "tmctransformers",
    "url": "https://www.chittorgarh.com/ipo_subscription/tmc-transformers-india-ipo/3177/",
-   "t": 1796321725,
+   "t": 1796377499,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "found": true,
-   "read": "03 Dec 2026, 23:45 IST",
+   "read": "04 Dec 2026, 15:15 IST",
    "date": "3 Dec",
    "bid": "2026-12-03",
    "price": 642.0,
@@ -5860,21 +5865,21 @@
    },
    "n": 25,
    "amt": 246.6,
-   "mf": 46.07,
+   "mf": 58.23,
    "ins": 0.0,
-   "schemes": "6 AMCs · 16 schemes",
-   "tier": 7,
-   "tierWhy": "7 large names: 6 mutual fund houses, 1 global name (Société Générale)",
+   "schemes": "7 AMCs · 17 schemes",
+   "tier": 8,
+   "tierWhy": "8 large names: 7 mutual fund houses, 1 global name (Société Générale)",
    "flags": 10,
    "flagWhy": "5 small funds (Baring Private, India Sme Investments, LC Pharos, MNCL Capital, Negen Undiscovered) got ₹62.00 cr (25.14%); they may sell early. The rest are known names.",
    "weak_pct": 25.14,
    "rows": [
     [
      "CARNELIAN SMALL CAP FUND",
-     "f",
+     "m",
      30.0,
      467268,
-     "CARNELIAN"
+     "CARNELIAN MUTUAL FUND"
     ],
     [
      "KOTAK MANUFACTURE IN INDIA FUND",
@@ -5884,7 +5889,7 @@
      "KOTAK MAHINDRA MUTUAL FUND"
     ],
     [
-     "BARING PRIVATE EQUITY INDIA AIF",
+     "BARING PRIVATE EQUITY INDIA FUND",
      "f",
      22.0,
      342684,
@@ -5912,7 +5917,7 @@
      "MIRAE ASSET MUTUAL FUND"
     ],
     [
-     "INDIA SME INVESTMENTS AIF TRUST II",
+     "INDIA SME INVESTMENTS-FUND II",
      "f",
      15.0,
      233634,
@@ -6017,7 +6022,7 @@
      "SAMCO MUTUAL FUND"
     ],
     [
-     "BANK OF INDIA ARBITRAGE FUND",
+     "BANK OF INDIA VALUE FUND",
      "m",
      3.0,
      46713,
@@ -6046,23 +6051,27 @@
     ]
    ],
    "mfN": [
+    "CARNELIAN SMALL CAP FUND",
     "KOTAK MANUFACTURE IN INDIA FUND",
     "MIRAE ASSET BALANCED ADVANTAGE FUND",
     "BANK OF INDIA SMALL CAP FUND",
     "GROWW MULTICAP FUND",
     "MIRAE ASSET INFRASTRUCTURE FUND",
     "BANK OF INDIA MANUFACTURING & INFRASTRUCTURE FUND",
-    "GROWW SMALL CAP FUND",
-    "ITI BHARAT CONSUMPTION FUND"
+    "GROWW SMALL CAP FUND"
    ],
    "fo": [
-    "CARNELIAN SMALL CAP FUND",
-    "BARING PRIVATE EQUITY INDIA AIF",
+    "BARING PRIVATE EQUITY INDIA FUND",
     "MOTILAL OSWAL FINVEST LTD.",
     "BENGAL FINANCE & INVESTMENT PVT.LTD.",
-    "INDIA SME INVESTMENTS AIF TRUST II"
+    "INDIA SME INVESTMENTS-FUND II",
+    "LC PHAROS MULTI STRATEGY FUND VCC-LC PHAROS MULTI STRATEGY FUND SF1"
    ],
-   "more": 12
+   "more": 12,
+   "lock": [
+    "8 Jan",
+    "9 Mar"
+   ]
   },
   "2466": {
    "slug": "shreyas-fabtech-ipo",
@@ -6071,7 +6080,7 @@
    "board": "SME",
    "key": "shreyasfabtech",
    "url": "https://www.chittorgarh.com/ipo_subscription/shreyas-fabtech-ipo/2466/",
-   "t": 1796331881,
+   "t": 1796377499,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "found": false
@@ -6083,16 +6092,16 @@
    "board": "Mainboard",
    "key": "travelstacktech",
    "url": "https://www.chittorgarh.com/ipo_subscription/travelstack-tech-ipo/2811/",
-   "t": 1796321725,
+   "t": 1796377499,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "found": true,
-   "read": "03 Dec 2026, 23:45 IST",
+   "read": "04 Dec 2026, 15:15 IST",
    "date": "3 Dec",
    "bid": "2026-12-03",
    "price": 175.0,
-   "lock30_shares": null,
-   "lock90_shares": null,
+   "lock30_shares": 8519806,
+   "lock90_shares": 8519807,
    "ok": true,
    "check": {
     "rows": 18,
@@ -6259,7 +6268,11 @@
     "SOCIETE GENERALE-ODI",
     "GOLDMAN SACHS BANK EUROPE SE-ODI"
    ],
-   "more": 5
+   "more": 5,
+   "lock": [
+    "8 Jan",
+    "9 Mar"
+   ]
   },
   "3232": {
    "slug": "shree-balajee-tapes-packaging-ipo",
@@ -6268,7 +6281,7 @@
    "board": "SME",
    "key": "shreebalajeetapespackaging",
    "url": "https://www.chittorgarh.com/ipo_subscription/shree-balajee-tapes-packaging-ipo/3232/",
-   "t": 1796331881,
+   "t": 1796377499,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "found": false
@@ -6280,7 +6293,7 @@
    "board": "Mainboard",
    "key": "gujaratvictoryforging",
    "url": "https://www.chittorgarh.com/ipo_subscription/gujarat-victory-forging-ipo/2975/",
-   "t": 1796331881,
+   "t": 1796377499,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "found": false
@@ -6292,7 +6305,7 @@
    "board": "SME",
    "key": "cloudinteriors",
    "url": "https://www.chittorgarh.com/ipo_subscription/cloud-interiors-ipo/3146/",
-   "t": 1796331881,
+   "t": 1796377499,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "found": false
@@ -6304,7 +6317,7 @@
    "board": "SME",
    "key": "yogirajpowertech",
    "url": "https://www.chittorgarh.com/ipo_subscription/yogiraj-powertech-ipo/2996/",
-   "t": 1796331881,
+   "t": 1796377499,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "found": false
@@ -6316,7 +6329,7 @@
    "board": "Mainboard",
    "key": "mehtahitechindustries",
    "url": "https://www.chittorgarh.com/ipo_subscription/mehta-hitech-ipo/2833/",
-   "t": 1796331881,
+   "t": 1796377499,
    "open": "2026-12-08",
    "close": "2026-12-10",
    "found": false
@@ -6328,7 +6341,7 @@
    "board": "Mainboard",
    "key": "incredholdings",
    "url": "https://www.chittorgarh.com/ipo_subscription/incred-holdings-ipo/2797/",
-   "t": 1796331881,
+   "t": 1796377499,
    "found": false,
    "open": "2026-12-09",
    "close": "2026-12-11"
@@ -6340,7 +6353,7 @@
    "board": "SME",
    "key": "adityacreativeornaments",
    "url": "https://www.chittorgarh.com/ipo_subscription/aditya-creative-ornaments-ipo/3237/",
-   "t": 1796331881,
+   "t": 1796377499,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "found": false
@@ -6352,7 +6365,7 @@
    "board": "SME",
    "key": "motheragrifood",
    "url": "https://www.chittorgarh.com/ipo_subscription/mother-agri-food-ipo/2814/",
-   "t": 1796331881,
+   "t": 1796377499,
    "open": "2026-12-08",
    "close": "2026-12-10",
    "found": false
@@ -6364,33 +6377,45 @@
    "board": "Mainboard",
    "key": "milestonegears",
    "url": "https://www.chittorgarh.com/ipo_subscription/milestone-gears-ipo/2799/",
-   "t": 1796331881,
+   "t": 1796377499,
    "open": "2026-12-08",
    "close": "2026-12-10",
    "found": false
   },
-  "3216": {
-   "slug": "tna-solutions-ipo",
-   "id": "3216",
-   "name": "TNA Solutions",
+  "3194": {
+   "slug": "omara-ventures-india-ipo",
+   "id": "3194",
+   "name": "Omara Ventures India",
    "board": "SME",
-   "key": "tnasolutions",
-   "url": "https://www.chittorgarh.com/ipo_subscription/tna-solutions-ipo/3216/",
-   "t": 1796331881,
+   "key": "omaraventures",
+   "url": "https://www.chittorgarh.com/ipo_subscription/omara-ventures-india-ipo/3194/",
+   "t": 1796377499,
    "open": "2026-09-30",
-   "close": "2026-10-06",
+   "close": "2026-10-05",
+   "found": false
+  },
+  "3180": {
+   "slug": "vaibhav-vyapaar-ipo",
+   "id": "3180",
+   "name": "Vaibhav Vyapaar",
+   "board": "SME",
+   "key": "vaibhavvyapaar",
+   "url": "https://www.chittorgarh.com/ipo_subscription/vaibhav-vyapaar-ipo/3180/",
+   "t": 1796377499,
+   "open": "2026-10-13",
+   "close": "2026-10-15",
    "found": true,
-   "read": "04 Dec 2026, 02:34 IST",
-   "date": "29 Sep",
-   "bid": "2026-09-29",
-   "price": 70.0,
-   "lock30_shares": 768000,
-   "lock90_shares": 768000,
+   "read": "04 Dec 2026, 15:15 IST",
+   "date": "12 Oct",
+   "bid": "2026-10-12",
+   "price": 54.0,
+   "lock30_shares": 1100000,
+   "lock90_shares": 1100000,
    "ok": false,
    "check": {
     "rows": 2,
-    "shares": 434000,
-    "cr": 3.04,
+    "shares": 1084000,
+    "cr": 5.85,
     "total_shares": null,
     "total_cr": null,
     "shares_match": false,
@@ -6398,64 +6423,64 @@
     "rows_off": []
    },
    "n": 2,
-   "amt": 3.04,
+   "amt": 5.85,
    "mf": 0.0,
    "ins": 0.0,
    "schemes": "No mutual fund",
    "tier": 0,
    "tierWhy": "No large mutual fund, insurer or global fund",
    "flags": 6,
-   "flagWhy": "2 small funds (CP Capital, Generational Capital) got ₹3.04 cr (100.00%); they may sell early. The rest are known names.",
+   "flagWhy": "2 small funds (Getfive Opportunity, Tiger Strategies) got ₹5.85 cr (100.00%); they may sell early. The rest are known names.",
    "weak_pct": 100.0,
    "rows": [
     [
-     "CP CAPITAL LTD.",
+     "GETFIVE OPPORTUNITY FUND I",
      "f",
-     1.53,
-     218000,
-     "CP CAPITAL"
+     3.0,
+     556000,
+     "GETFIVE"
     ],
     [
-     "GENERATIONAL CAPITAL BREAKOUT TRUST",
+     "TIGER STRATEGIES FUND 1",
      "f",
-     1.51,
-     216000,
-     "GENERATIONAL"
+     2.85,
+     528000,
+     "TIGER STRATEGIES"
     ]
    ],
    "mfN": [],
    "fo": [
-    "CP CAPITAL LTD.",
-    "GENERATIONAL CAPITAL BREAKOUT TRUST"
+    "GETFIVE OPPORTUNITY FUND I",
+    "TIGER STRATEGIES FUND 1"
    ],
    "more": 0,
    "lock": [
-    "7 Nov",
-    "6 Jan"
+    "14 Nov",
+    "13 Jan"
    ]
   },
-  "3197": {
-   "slug": "vans-electroengineerings-ipo",
-   "id": "3197",
-   "name": "Vans Electroengineerings",
+  "2966": {
+   "slug": "shellz-india-ipo",
+   "id": "2966",
+   "name": "Shellz India",
    "board": "SME",
-   "key": "vanselectroengineerings",
-   "url": "https://www.chittorgarh.com/ipo_subscription/vans-electroengineerings-ipo/3197/",
-   "t": 1796331881,
-   "open": "2026-09-29",
-   "close": "2026-10-01",
+   "key": "shellz",
+   "url": "https://www.chittorgarh.com/ipo_subscription/shellz-india-ipo/2966/",
+   "t": 1796377499,
+   "open": "2026-10-15",
+   "close": "2026-10-19",
    "found": true,
-   "read": "04 Dec 2026, 02:34 IST",
-   "date": "28 Sep",
-   "bid": "2026-09-28",
-   "price": 118.0,
-   "lock30_shares": 402000,
-   "lock90_shares": 402000,
+   "read": "04 Dec 2026, 15:15 IST",
+   "date": "14 Oct",
+   "bid": "2026-10-14",
+   "price": 179.0,
+   "lock30_shares": 452400,
+   "lock90_shares": 452400,
    "ok": false,
    "check": {
     "rows": 2,
-    "shares": 633600,
-    "cr": 7.47,
+    "shares": 672000,
+    "cr": 12.03,
     "total_shares": null,
     "total_cr": null,
     "shares_match": false,
@@ -6463,100 +6488,64 @@
     "rows_off": []
    },
    "n": 2,
-   "amt": 7.47,
+   "amt": 12.03,
    "mf": 0.0,
    "ins": 0.0,
    "schemes": "No mutual fund",
    "tier": 0,
    "tierWhy": "No large mutual fund, insurer or global fund",
    "flags": 6,
-   "flagWhy": "2 small funds (Mint Focused, India Max Investment) got ₹7.47 cr (100.00%); they may sell early. The rest are known names.",
+   "flagWhy": "2 small funds (Sanshi, India Max Investment) got ₹12.03 cr (100.00%); they may sell early. The rest are known names.",
    "weak_pct": 100.0,
    "rows": [
     [
-     "MINT FOCUSED GROWTH FUND PCC-CELL 1",
+     "SANSHI FUND-I",
      "f",
-     4.47,
-     379200,
-     "MINT FOCUSED"
+     7.02,
+     392000,
+     "SANSHI"
     ],
     [
      "INDIA MAX INVESTMENT FUND LTD.",
      "f",
-     3.0,
-     254400,
+     5.01,
+     280000,
      "INDIA MAX INVESTMENT FUND"
     ]
    ],
    "mfN": [],
    "fo": [
-    "MINT FOCUSED GROWTH FUND PCC-CELL 1",
+    "SANSHI FUND-I",
     "INDIA MAX INVESTMENT FUND LTD."
    ],
    "more": 0,
    "lock": [
-    "3 Nov",
-    "2 Jan"
+    "19 Nov",
+    "18 Jan"
    ]
   },
-  "3138": {
-   "slug": "rkfashion-accessories-ipo",
-   "id": "3138",
-   "name": "R.K.Fashion Accessories",
+  "2959": {
+   "slug": "ravita-engineering-services-ipo",
+   "id": "2959",
+   "name": "Ravita Engineering Services",
    "board": "SME",
-   "key": "rkfashionaccessories",
-   "url": "https://www.chittorgarh.com/ipo_subscription/rkfashion-accessories-ipo/3138/",
-   "t": 1796331881,
-   "open": "2026-10-05",
-   "close": "2026-10-07",
-   "found": false
-  },
-  "3086": {
-   "slug": "sollfege-smart-electronics-ipo",
-   "id": "3086",
-   "name": "Sollfege Smart Electronics",
-   "board": "SME",
-   "key": "sollfegesmartelectronics",
-   "url": "https://www.chittorgarh.com/ipo_subscription/sollfege-smart-electronics-ipo/3086/",
-   "t": 1796331881,
-   "open": "2026-09-30",
-   "close": "2026-10-05",
-   "found": false
-  },
-  "3006": {
-   "slug": "eventions-ipo",
-   "id": "3006",
-   "name": "Eventions",
-   "board": "SME",
-   "key": "eventions",
-   "url": "https://www.chittorgarh.com/ipo_subscription/eventions-ipo/3006/",
-   "t": 1796331881,
-   "open": "2026-09-30",
-   "close": "2026-10-05",
-   "found": false
-  },
-  "2748": {
-   "slug": "acme-india-industries-ipo",
-   "id": "2748",
-   "name": "Acme India Industries",
-   "board": "SME",
-   "key": "acmeindustries",
-   "url": "https://www.chittorgarh.com/ipo_subscription/acme-india-industries-ipo/2748/",
-   "t": 1796331881,
-   "open": "2026-09-30",
-   "close": "2026-10-06",
+   "key": "ravitaengineeringservices",
+   "url": "https://www.chittorgarh.com/ipo_subscription/ravita-engineering-services-ipo/2959/",
+   "t": 1796377499,
+   "open": "2026-10-14",
+   "close": "2026-10-16",
    "found": true,
-   "read": "04 Dec 2026, 02:34 IST",
-   "date": "29 Sep",
-   "bid": "2026-09-29",
-   "price": 196.0,
-   "lock30_shares": 882900,
-   "lock90_shares": 882900,
+   "read": "04 Dec 2026, 15:15 IST",
+   "date": "13 Oct",
+   "bid": "2026-10-13",
+   "price": 112.0,
+   "lock30_shares": 1474200,
+   "lock90_shares": 1474200,
    "ok": false,
    "check": {
     "rows": 2,
-    "shares": 791400,
-    "cr": 15.51,
+    "shares": 892800,
+    "cr": 10.0,
     "total_shares": null,
     "total_cr": null,
     "shares_match": false,
@@ -6564,35 +6553,124 @@
     "rows_off": []
    },
    "n": 2,
-   "amt": 15.51,
+   "amt": 10.0,
    "mf": 0.0,
    "ins": 0.0,
    "schemes": "No mutual fund",
    "tier": 0,
    "tierWhy": "No large mutual fund, insurer or global fund",
    "flags": 6,
-   "flagWhy": "1 small fund (Sanshi) got ₹7.01 cr (45.20%); they may sell early. The rest are known names.",
-   "weak_pct": 45.2,
+   "flagWhy": "1 small fund (Finavenue Capital) got ₹5.00 cr (50.00%); they may sell early. The rest are known names.",
+   "weak_pct": 50.0,
    "rows": [
     [
-     "MOTILAL OSWAL FINVEST LTD.",
+     "360 ONE PRIME LTD.",
      "f",
-     8.5,
-     433800,
-     "MOTILAL OSWAL"
+     5.0,
+     446400,
+     "360 ONE PRIME"
     ],
     [
-     "SANSHI FUND-I",
+     "FINAVENUE CAPITAL TRUST-FINAVENUE GROWTH FUND",
      "f",
-     7.01,
-     357600,
-     "SANSHI"
+     5.0,
+     446400,
+     "FINAVENUE"
     ]
    ],
    "mfN": [],
    "fo": [
-    "MOTILAL OSWAL FINVEST LTD.",
-    "SANSHI FUND-I"
+    "360 ONE PRIME LTD.",
+    "FINAVENUE CAPITAL TRUST-FINAVENUE GROWTH FUND"
+   ],
+   "more": 0,
+   "lock": [
+    "17 Nov",
+    "16 Jan"
+   ]
+  },
+  "2717": {
+   "slug": "sobo-films-holdings-ipo",
+   "id": "2717",
+   "name": "Sobo Films Holdings",
+   "board": "SME",
+   "key": "sobofilmsholdings",
+   "url": "https://www.chittorgarh.com/ipo_subscription/sobo-films-holdings-ipo/2717/",
+   "t": 1796377499,
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "found": false
+  },
+  "2703": {
+   "slug": "sjp-ultrasonic-ipo",
+   "id": "2703",
+   "name": "SJP Ultrasonics",
+   "board": "SME",
+   "key": "sjpultrasonics",
+   "url": "https://www.chittorgarh.com/ipo_subscription/sjp-ultrasonic-ipo/2703/",
+   "t": 1796377499,
+   "open": "2026-09-30",
+   "close": "2026-10-05",
+   "found": false
+  },
+  "2063": {
+   "slug": "everestims-technologies-ipo",
+   "id": "2063",
+   "name": "EverestIMS Technologies",
+   "board": "SME",
+   "key": "everestimstechnologies",
+   "url": "https://www.chittorgarh.com/ipo_subscription/everestims-technologies-ipo/2063/",
+   "t": 1796377499,
+   "open": "2026-09-29",
+   "close": "2026-10-05",
+   "found": true,
+   "read": "04 Dec 2026, 15:15 IST",
+   "date": "28 Sep",
+   "bid": "2026-09-28",
+   "price": 85.0,
+   "lock30_shares": 806400,
+   "lock90_shares": 806400,
+   "ok": false,
+   "check": {
+    "rows": 2,
+    "shares": 1494400,
+    "cr": 12.71,
+    "total_shares": null,
+    "total_cr": null,
+    "shares_match": false,
+    "cr_match": false,
+    "rows_off": []
+   },
+   "n": 2,
+   "amt": 12.71,
+   "mf": 0.0,
+   "ins": 0.0,
+   "schemes": "No mutual fund",
+   "tier": 0,
+   "tierWhy": "No large mutual fund, insurer or global fund",
+   "flags": 6,
+   "flagWhy": "2 small funds (Nine Alps, Vira AIF) got ₹12.71 cr (100.00%); they may sell early. The rest are known names.",
+   "weak_pct": 100.0,
+   "rows": [
+    [
+     "NINE ALPS TRUST-NINE ALPS OPPORTUNITY FUND",
+     "f",
+     11.7,
+     1376000,
+     "NINE ALPS"
+    ],
+    [
+     "VIRA AIF TRUST-VIRA BHARAT OPPORTUNITIES FUND",
+     "f",
+     1.01,
+     118400,
+     "VIRA"
+    ]
+   ],
+   "mfN": [],
+   "fo": [
+    "NINE ALPS TRUST-NINE ALPS OPPORTUNITY FUND",
+    "VIRA AIF TRUST-VIRA BHARAT OPPORTUNITIES FUND"
    ],
    "more": 0,
    "lock": [
@@ -6600,28 +6678,16 @@
     "4 Jan"
    ]
   },
-  "2743": {
-   "slug": "paramount-syntex-ipo",
-   "id": "2743",
-   "name": "Paramount Syntex",
-   "board": "SME",
-   "key": "paramountsyntex",
-   "url": "https://www.chittorgarh.com/ipo_subscription/paramount-syntex-ipo/2743/",
-   "t": 1796331881,
-   "open": "2026-09-30",
-   "close": "2026-10-06",
-   "found": false
-  },
-  "2424": {
-   "slug": "dove-soft-ipo",
-   "id": "2424",
-   "name": "Dove Soft",
-   "board": "SME",
-   "key": "dovesoft",
-   "url": "https://www.chittorgarh.com/ipo_subscription/dove-soft-ipo/2424/",
-   "t": 1796331881,
-   "open": "2026-09-30",
-   "close": "2026-10-05",
+  "2006": {
+   "slug": "veritas-finance-ipo",
+   "id": "2006",
+   "name": "Veritas Finance",
+   "board": "Mainboard",
+   "key": "veritasfinance",
+   "url": "https://www.chittorgarh.com/ipo_subscription/veritas-finance-ipo/2006/",
+   "t": 1796377499,
+   "open": "2026-12-09",
+   "close": "2026-12-11",
    "found": false
   }
  }

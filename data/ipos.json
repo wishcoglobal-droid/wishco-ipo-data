@@ -1,27 +1,69 @@
 {
- "updated": "04 Dec 2026, 02:34 IST",
- "checked": "04 Dec 2026, 02:34 IST",
+ "updated": "04 Dec 2026, 15:14 IST",
+ "checked": "04 Dec 2026, 15:14 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
   {
+   "name": "Lalbaba Engineering Ltd.(Mainboard)",
+   "board": "Mainboard",
+   "exch": "TENTATIVE DATES",
+   "gmp": null,
+   "open": "2026-12-10",
+   "close": "2026-12-14",
+   "listing": "2026-12-17",
+   "low": 0.0,
+   "high": 0.0,
+   "status": "upcoming",
+   "id": "1472",
+   "url": "https://www.ipopremium.in/view/ipo/1472/lalbaba-engineering-ltd",
+   "det": {
+    "issue_cr": 1000.0,
+    "allot": "2026-12-15",
+    "listing": "2026-12-17"
+   },
+   "det_t": 1796377490
+  },
+  {
    "name": "InCred Holdings Ltd.",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": null,
+   "gmp": 135.0,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "listing": "2026-12-16",
-   "low": 0.0,
-   "high": 0.0,
+   "low": 123.0,
+   "high": 130.0,
    "status": "upcoming",
    "id": "1466",
    "url": "https://www.ipopremium.in/view/ipo/1466/incred-holdings-ltd",
    "det": {
+    "lot": 115,
+    "issue_cr": 1494.05,
     "allot": "2026-12-14",
-    "listing": "2026-12-16"
+    "listing": "2026-12-16",
+    "mins": {
+     "r": {
+      "lots": 1,
+      "shares": 115,
+      "amount": 14950.0,
+      "label": "Retail"
+     },
+     "s": {
+      "lots": 14,
+      "shares": 1610,
+      "amount": 209300.0,
+      "label": "sHNI"
+     },
+     "b": {
+      "lots": 67,
+      "shares": 7705,
+      "amount": 1001650.0,
+      "label": "bHNI"
+     }
+    }
    },
-   "det_t": 1796331874
+   "det_t": 1796377490
   },
   {
    "name": "Aditya Creative Ornaments Ltd",
@@ -62,54 +104,83 @@
      }
     }
    },
-   "det_t": 1796331874
+   "det_t": 1796377490
   },
   {
-   "name": "Mehta Hitech Industries Ltd",
+   "name": "Veritas Finance Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 268.0,
-   "open": "2026-12-08",
-   "close": "2026-12-10",
-   "listing": "2026-12-15",
-   "low": 225.0,
-   "high": 240.0,
+   "gmp": 351.0,
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "listing": "2026-12-16",
+   "low": 333.0,
+   "high": 351.0,
    "status": "upcoming",
-   "id": "1463",
-   "url": "https://www.ipopremium.in/view/ipo/1463/mehta-hitech-industries-ltd",
+   "id": "1471",
+   "url": "https://www.ipopremium.in/view/ipo/1471/veritas-finance-ltd",
    "det": {
-    "lot": 60,
-    "issue_cr": 153.24,
-    "allot": "2026-12-11",
-    "listing": "2026-12-15",
+    "lot": 42,
+    "issue_cr": 1183.57,
+    "allot": "2026-12-14",
+    "listing": "2026-12-16",
     "mins": {
      "r": {
       "lots": 1,
-      "shares": 60,
-      "amount": 14400.0,
+      "shares": 42,
+      "amount": 14742.0,
       "label": "Retail"
      },
      "s": {
       "lots": 14,
-      "shares": 840,
-      "amount": 201600.0,
+      "shares": 588,
+      "amount": 206388.0,
       "label": "sHNI"
      },
      "b": {
-      "lots": 70,
-      "shares": 4200,
-      "amount": 1008000.0,
+      "lots": 68,
+      "shares": 2856,
+      "amount": 1002456.0,
       "label": "bHNI"
      }
     }
    },
-   "det_t": 1796331874
+   "det_t": 1796377490
+  },
+  {
+   "name": "Sobo Films Holdings Ltd",
+   "board": "SME",
+   "exch": "BSE SME",
+   "gmp": 81.0,
+   "open": "2026-12-09",
+   "close": "2026-12-11",
+   "listing": "2026-12-16",
+   "low": 81.0,
+   "high": 81.0,
+   "status": "upcoming",
+   "id": "1470",
+   "url": "https://www.ipopremium.in/view/ipo/1470/sobo-films-holdings-ltd",
+   "det": {
+    "lot": 1600,
+    "issue_cr": 27.8,
+    "allot": "2026-12-14",
+    "listing": "2026-12-16",
+    "mins": {
+     "r": {
+      "lots": 2,
+      "shares": 3200,
+      "amount": 259200.0,
+      "label": "Individual"
+     }
+    }
+   },
+   "det_t": 1796377490
   },
   {
    "name": "Milestone Gears Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 242.0,
+   "gmp": 237.0,
    "open": "2026-12-08",
    "close": "2026-12-10",
    "listing": "2026-12-15",
@@ -144,7 +215,48 @@
      }
     }
    },
-   "det_t": 1796331874
+   "det_t": 1796377490
+  },
+  {
+   "name": "Mehta Hitech Industries Ltd",
+   "board": "Mainboard",
+   "exch": "MAINBOARD",
+   "gmp": 267.0,
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listing": "2026-12-15",
+   "low": 225.0,
+   "high": 240.0,
+   "status": "upcoming",
+   "id": "1463",
+   "url": "https://www.ipopremium.in/view/ipo/1463/mehta-hitech-industries-ltd",
+   "det": {
+    "lot": 60,
+    "issue_cr": 153.24,
+    "allot": "2026-12-11",
+    "listing": "2026-12-15",
+    "mins": {
+     "r": {
+      "lots": 1,
+      "shares": 60,
+      "amount": 14400.0,
+      "label": "Retail"
+     },
+     "s": {
+      "lots": 14,
+      "shares": 840,
+      "amount": 201600.0,
+      "label": "sHNI"
+     },
+     "b": {
+      "lots": 70,
+      "shares": 4200,
+      "amount": 1008000.0,
+      "label": "bHNI"
+     }
+    }
+   },
+   "det_t": 1796377490
   },
   {
    "name": "Mother Agri Food Ltd",
@@ -185,13 +297,13 @@
      }
     }
    },
-   "det_t": 1796331874
+   "det_t": 1796377490
   },
   {
    "name": "Cloud Interiors Ltd",
    "board": "SME",
    "exch": "BSE SME",
-   "gmp": 69.0,
+   "gmp": 66.0,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "listing": "2026-12-14",
@@ -226,7 +338,7 @@
      }
     }
    },
-   "det_t": 1796331874
+   "det_t": 1796377490
   },
   {
    "name": "Shreyas Fabtech Ltd",
@@ -267,7 +379,7 @@
      }
     }
    },
-   "det_t": 1796331874
+   "det_t": 1796377490
   },
   {
    "name": "Yogiraj Powertech Ltd",
@@ -296,13 +408,13 @@
      }
     }
    },
-   "det_t": 1796331874
+   "det_t": 1796377490
   },
   {
    "name": "Gujarat Victory Forging Ltd.",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 171.0,
+   "gmp": 173.0,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "listing": "2026-12-14",
@@ -337,77 +449,7 @@
      }
     }
    },
-   "det_t": 1796331874
-  },
-  {
-   "name": "Shree Balajee Tapes & Packaging Ltd",
-   "board": "SME",
-   "exch": "NSE SME",
-   "gmp": 114.0,
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "listing": "2026-12-11",
-   "low": 114.0,
-   "high": 114.0,
-   "status": "open",
-   "id": "1460",
-   "url": "https://www.ipopremium.in/view/ipo/1460/shree-balajee-tapes-packaging-ltd",
-   "det": {
-    "lot": 1200,
-    "issue_cr": 16.54,
-    "allot": "2026-12-09",
-    "listing": "2026-12-11",
-    "mins": {
-     "r": {
-      "lots": 2,
-      "shares": 2400,
-      "amount": 273600.0,
-      "label": "Individual"
-     }
-    }
-   },
-   "det_t": 1796331874
-  },
-  {
-   "name": "Integris Medtech Ltd",
-   "board": "Mainboard",
-   "exch": "MAINBOARD",
-   "gmp": 499.0,
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "listing": "2026-12-11",
-   "low": 450.0,
-   "high": 473.0,
-   "status": "open",
-   "id": "1443",
-   "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
-   "det": {
-    "lot": 31,
-    "issue_cr": 1112.6,
-    "allot": "2026-12-09",
-    "listing": "2026-12-11",
-    "mins": {
-     "r": {
-      "lots": 1,
-      "shares": 31,
-      "amount": 14663.0,
-      "label": "Retail"
-     },
-     "s": {
-      "lots": 14,
-      "shares": 434,
-      "amount": 205282.0,
-      "label": "sHNI"
-     },
-     "b": {
-      "lots": 69,
-      "shares": 2139,
-      "amount": 1011747.0,
-      "label": "bHNI"
-     }
-    }
-   },
-   "det_t": 1796331874
+   "det_t": 1796377490
   },
   {
    "name": "Travelstack Tech Ltd",
@@ -448,13 +490,83 @@
      }
     }
    },
-   "det_t": 1796331874
+   "det_t": 1796377490
+  },
+  {
+   "name": "Integris Medtech Ltd",
+   "board": "Mainboard",
+   "exch": "MAINBOARD",
+   "gmp": 488.0,
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listing": "2026-12-11",
+   "low": 450.0,
+   "high": 473.0,
+   "status": "open",
+   "id": "1443",
+   "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
+   "det": {
+    "lot": 31,
+    "issue_cr": 1112.6,
+    "allot": "2026-12-09",
+    "listing": "2026-12-11",
+    "mins": {
+     "r": {
+      "lots": 1,
+      "shares": 31,
+      "amount": 14663.0,
+      "label": "Retail"
+     },
+     "s": {
+      "lots": 14,
+      "shares": 434,
+      "amount": 205282.0,
+      "label": "sHNI"
+     },
+     "b": {
+      "lots": 69,
+      "shares": 2139,
+      "amount": 1011747.0,
+      "label": "bHNI"
+     }
+    }
+   },
+   "det_t": 1796377490
+  },
+  {
+   "name": "Shree Balajee Tapes & Packaging Ltd",
+   "board": "SME",
+   "exch": "NSE SME",
+   "gmp": 114.0,
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listing": "2026-12-11",
+   "low": 114.0,
+   "high": 114.0,
+   "status": "open",
+   "id": "1460",
+   "url": "https://www.ipopremium.in/view/ipo/1460/shree-balajee-tapes-packaging-ltd",
+   "det": {
+    "lot": 1200,
+    "issue_cr": 16.54,
+    "allot": "2026-12-09",
+    "listing": "2026-12-11",
+    "mins": {
+     "r": {
+      "lots": 2,
+      "shares": 2400,
+      "amount": 273600.0,
+      "label": "Individual"
+     }
+    }
+   },
+   "det_t": 1796377490
   },
   {
    "name": "Tmc Transformers (India) Ltd.",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 677.0,
+   "gmp": 670.0,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "listing": "2026-12-11",
@@ -489,7 +601,48 @@
      }
     }
    },
-   "det_t": 1796331874
+   "det_t": 1796377490
+  },
+  {
+   "name": "Encube Ethicals Ltd.",
+   "board": "Mainboard",
+   "exch": "MAINBOARD",
+   "gmp": 887.0,
+   "open": "2026-12-03",
+   "close": "2026-12-07",
+   "listing": "2026-12-10",
+   "low": 625.0,
+   "high": 657.0,
+   "status": "open",
+   "id": "1437",
+   "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
+   "det": {
+    "lot": 22,
+    "issue_cr": 2830.0,
+    "allot": "2026-12-08",
+    "listing": "2026-12-10",
+    "mins": {
+     "r": {
+      "lots": 1,
+      "shares": 22,
+      "amount": 14454.0,
+      "label": "Retail"
+     },
+     "s": {
+      "lots": 14,
+      "shares": 308,
+      "amount": 202356.0,
+      "label": "sHNI"
+     },
+     "b": {
+      "lots": 70,
+      "shares": 1540,
+      "amount": 1011780.0,
+      "label": "bHNI"
+     }
+    }
+   },
+   "det_t": 1796377490
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -530,54 +683,13 @@
      }
     }
    },
-   "det_t": 1796331874
-  },
-  {
-   "name": "Encube Ethicals Ltd.",
-   "board": "Mainboard",
-   "exch": "MAINBOARD",
-   "gmp": 861.0,
-   "open": "2026-12-03",
-   "close": "2026-12-07",
-   "listing": "2026-12-10",
-   "low": 625.0,
-   "high": 657.0,
-   "status": "open",
-   "id": "1437",
-   "url": "https://www.ipopremium.in/view/ipo/1437/encube-ethicals-ltd",
-   "det": {
-    "lot": 22,
-    "issue_cr": 2830.0,
-    "allot": "2026-12-08",
-    "listing": "2026-12-10",
-    "mins": {
-     "r": {
-      "lots": 1,
-      "shares": 22,
-      "amount": 14454.0,
-      "label": "Retail"
-     },
-     "s": {
-      "lots": 14,
-      "shares": 308,
-      "amount": 202356.0,
-      "label": "sHNI"
-     },
-     "b": {
-      "lots": 70,
-      "shares": 1540,
-      "amount": 1011780.0,
-      "label": "bHNI"
-     }
-    }
-   },
-   "det_t": 1796331874
+   "det_t": 1796377490
   },
   {
    "name": "Monomark Engineering (India) Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 83.0,
+   "gmp": 85.5,
    "open": "2026-12-02",
    "close": "2026-12-04",
    "listing": "2026-12-09",
@@ -612,13 +724,13 @@
      }
     }
    },
-   "det_t": 1796331874
+   "det_t": 1796377490
   },
   {
    "name": "Swara Baby Products Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 111.5,
+   "gmp": 111.3,
    "open": "2026-12-02",
    "close": "2026-12-04",
    "listing": "2026-12-09",
@@ -653,7 +765,7 @@
      }
     }
    },
-   "det_t": 1796331874
+   "det_t": 1796377490
   },
   {
    "name": "A J Packaging Ltd.",
@@ -687,7 +799,7 @@
    "name": "Airpro Technology India Ltd",
    "board": "SME",
    "exch": "NSE SME",
-   "gmp": 99.0,
+   "gmp": null,
    "open": "2026-11-27",
    "close": "2026-12-01",
    "listing": "2026-12-04",
@@ -782,34 +894,6 @@
    "url": "https://www.ipopremium.in/view/ipo/1432/vedant-poly-fabs-ltd"
   },
   {
-   "name": "Johnsoncab Electricals Ltd.",
-   "board": "SME",
-   "exch": "BSE SME",
-   "gmp": null,
-   "open": "2026-10-30",
-   "close": "2026-11-03",
-   "listing": "2026-11-06",
-   "low": 190.0,
-   "high": 200.0,
-   "status": "listed",
-   "id": "1428",
-   "url": "https://www.ipopremium.in/view/ipo/1428/johnsoncab-electricals-ltd"
-  },
-  {
-   "name": "Maxwell Engineering Ltd.",
-   "board": "SME",
-   "exch": "NSE SME",
-   "gmp": null,
-   "open": "2026-10-30",
-   "close": "2026-11-03",
-   "listing": "2026-11-06",
-   "low": 150.0,
-   "high": 158.0,
-   "status": "listed",
-   "id": "1430",
-   "url": "https://www.ipopremium.in/view/ipo/1430/maxwell-engineering-ltd"
-  },
-  {
    "name": "Vectras Enprocon",
    "board": "SME",
    "exch": "BSE SME",
@@ -822,20 +906,6 @@
    "status": "listed",
    "id": "1431",
    "url": "https://www.ipopremium.in/view/ipo/1431/vectras-enprocon"
-  },
-  {
-   "name": "HGS (India) Ltd.",
-   "board": "SME",
-   "exch": "NSE SME",
-   "gmp": null,
-   "open": "2026-10-30",
-   "close": "2026-11-03",
-   "listing": "2026-11-06",
-   "low": 114.0,
-   "high": 120.0,
-   "status": "listed",
-   "id": "1429",
-   "url": "https://www.ipopremium.in/view/ipo/1429/hgs"
   }
  ]
 }
