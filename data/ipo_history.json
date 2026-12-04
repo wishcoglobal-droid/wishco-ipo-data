@@ -630,6 +630,48 @@
     "b": 73979.0
    },
    "src": "IPO Premium at close 03 Dec 19:01"
+  },
+  {
+   "name": "Swara Baby Products",
+   "board": "Mainboard",
+   "close": "2026-12-04",
+   "issue": 800.0,
+   "gp": 0.18,
+   "totx": 0.7,
+   "x": {
+    "q": 1.69,
+    "b": 0.02,
+    "s": 0.27,
+    "r": 0.23
+   },
+   "bid": 393.39,
+   "forms": {
+    "r": 42674.0,
+    "s": 515.0,
+    "b": 86.0
+   },
+   "src": "IPO Premium at close 04 Dec 23:58"
+  },
+  {
+   "name": "Monomark Engineering (India)",
+   "board": "Mainboard",
+   "close": "2026-12-04",
+   "issue": 175.5,
+   "gp": 30.77,
+   "totx": 139.82,
+   "x": {
+    "q": 133.27,
+    "b": 54.79,
+    "s": 251.73,
+    "r": 73.65
+   },
+   "bid": 17186.38,
+   "forms": {
+    "r": 3094821.0,
+    "s": 108244.0,
+    "b": 47062.0
+   },
+   "src": "IPO Premium at close 04 Dec 23:58"
   }
  ]
 }

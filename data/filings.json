@@ -1,12 +1,30 @@
 {
- "updated": "04 Dec 2026, 16:07 IST",
+ "updated": "04 Dec 2026, 23:57 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 902,
+  "NSE announcements": 1470,
   "NSE offer documents": 17
  },
  "log": [],
  "items": [
+  {
+   "at": "2026-12-04 16:23",
+   "company": "Teamtech Formwork Solutions Limited",
+   "text": "With reference to the captioned subject, in compliance with the provisions of Regulation 32 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we hereby submit the Monitoring Agency Report dated 30th November, 2026, issued by the CARE Rating Limited, Monitoring Agency i",
+   "url": "https://nsearchives.nseindia.com/corporate/TEAMTECH_04122026162319_NSE_MGR_Sep26.pdf",
+   "kind": "IPO",
+   "src": "NSE announcements",
+   "watch": false
+  },
+  {
+   "at": "2026-12-04 00:00",
+   "company": "Matangi Rubber Limited",
+   "text": "Matangi Rubber Limited has filled PROSP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/FP_INE1DHT01017_04DEC2026.pdf",
+   "kind": "Prospectus",
+   "src": "NSE offer documents",
+   "watch": false
+  },
   {
    "at": "2026-12-02 00:00",
    "company": "Foodlink F&B Holdings (India) Limited",
