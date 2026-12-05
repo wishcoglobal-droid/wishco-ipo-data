@@ -1,0 +1,34 @@
+name: IPO Desk closing card TEST sample
+# Sends ONE test "Closing · Live subscription" card to the owner's Telegram (owner OK 5 Dec 2026 19:32).
+# Timed sending is not switched on until the owner says LIVE.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: data
+  cancel-in-progress: false
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pillow || true
+      - name: Send TEST card
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python engine/closingcard.py --sample
+      - name: Save
+        run: |
+          git config user.name "ipo-desk-bot"
+          git config user.email "ipo-desk-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -q -m "closing card test $(TZ=Asia/Kolkata date '+%d %b %H:%M')"
+          git pull -q --rebase -X theirs origin main || true
+          git push -q
