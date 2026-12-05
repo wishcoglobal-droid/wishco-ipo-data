@@ -50,6 +50,10 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python engine/plancard.py || true
+      - name: Telegram closing card (LIVE, owner 5 Dec 2026)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python engine/closingcard.py || true
       - name: Buyback Desk bot (separate bot)
         env:
           TELEGRAM_BUYBACK_TOKEN: ${{ secrets.TELEGRAM_BUYBACK_TOKEN }}

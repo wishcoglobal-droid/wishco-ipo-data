@@ -523,7 +523,11 @@ def commands(st, now, ipos, anchors):
         elif cmd == '/market':
             import marketcard
             marketcard.send(st, now)
-        elif cmd in ('/open', '/closing'):
+        elif cmd == '/closing':
+            import closingcard   # owner 5 Dec 2026 LIVE: one live-subscription card for all IPOs closing
+            if not closingcard.send_next(now):
+                A.send(chat, 'No open IPO is closing in the next days.')
+        elif cmd == '/open':
             L = [i for i in ipos.get('ipos', []) if i.get('status') == 'open' and
                  (cmd == '/open' or pdate(i.get('close')) == now.date())]
             L.sort(key=lambda i: (i.get('close') or '', i.get('name')))
@@ -595,11 +599,8 @@ def due(st, i, now, anchors):
             out.append((c + '|open', 'Day 1 · opened today'))
         elif today > O and t >= '17:30':
             out.append((c + '|eod|' + today.isoformat(), 'Day-end subscription'))
-    if today == C:
-        cur = [s for s in CLOSE_SLOTS if s <= t]
-        if cur and t < '17:15':
-            s = cur[-1]
-            out.append((c + '|close|' + s, 'Closing day · %s' % ('last call' if s == '16:45' else s)))
+    # closing day: per-IPO planning cards stopped (owner 5 Dec 2026 LIVE) -- the one
+    # "Closing · Live subscription" card (closingcard.py) goes out at its own times instead
     return out
 
 

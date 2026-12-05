@@ -5,8 +5,9 @@ market money by category, then per IPO: big name, GMP (two sources), subscriptio
 every category -- shares x, forms x, our N forms ₹, chance, net profit/loss with ▲/▼ since the
 last card, % a year -- plus the ★ category's gross − expenses − interest line.
 
-TEST: `python engine/closingcard.py --sample` sends one card for the next closing day.
-Timed sending (09:30 11:00 13:00 14:30 15:45 17:30) is NOT switched on until the owner says LIVE.
+LIVE (owner 5 Dec 2026 20:40): on a closing day the card goes out at 09:30 11:00 13:00 14:30 15:45 17:30
+(a slot is sent only within 60 min after its time; /pause stops it), and on the /closing command.
+`python engine/closingcard.py --sample` sends one TEST card for the next closing day.
 """
 import os, sys, html, tempfile, datetime
 import alerts as A
@@ -148,11 +149,52 @@ def page(data, day, now, prevs, label):
             '</div></body></html>' % (F, data['rate'])), L
 
 
+SLOTS = ['09:30', '11:00', '13:00', '14:30', '15:45', '17:30']
+
+
+def send_next(now):
+    """/closing: card for today's closing IPOs, else for the next closing day.  True if sent."""
+    data = load(os.path.join(D, 'closing.json'), {})
+    today = now.date().isoformat()
+    days = sorted({o['close'] for o in data.get('ipos', []) if o['close'] >= today})
+    if not days:
+        return False
+    return send_day(days[0])
+
+
+def timed():
+    now = now_ist()
+    ps = load(os.path.join(D, 'plan_state.json'), {})
+    if ps.get('paused'):
+        print('closingcard: paused')
+        return
+    data = load(os.path.join(D, 'closing.json'), {})
+    today = now.date().isoformat()
+    if not any(o['close'] == today for o in data.get('ipos', [])):
+        return
+    t = now.strftime('%H:%M')
+    due = [s for s in SLOTS if s <= t]
+    if not due:
+        return
+    s = due[-1]
+    h, m = map(int, s.split(':'))
+    if (now.hour * 60 + now.minute) - (h * 60 + m) > 60:
+        return
+    st = load(STATE, {})
+    key = today + '|' + s
+    if key in st.get('sent', []):
+        return
+    if send_day(today, label='LIVE ' + s):
+        st = load(STATE, {})
+        st['sent'] = (st.get('sent', []) + [key])[-40:]
+        save(STATE, st)
+
+
 def send_day(day, label='ESTIMATE', test=False):
     data = load(os.path.join(D, 'closing.json'), {})
     if not data.get('ipos'):
         print('closingcard: no closing.json yet')
-        return
+        return False
     now = now_ist()
     st = load(STATE, {})
     ps = load(os.path.join(D, 'plan_state.json'), {})
@@ -171,7 +213,7 @@ def send_day(day, label='ESTIMATE', test=False):
     html_page, L = page(data, day, now, prevs, label)
     if not L:
         print('closingcard: no IPO closes on', day)
-        return
+        return False
     png = os.path.join(tempfile.mkdtemp(), 'closing.png')
     plan = ps.get('plan', 'b')
     net = sum(((o['cats'].get(plan) or o['cats'].get('r') or {}).get('net') or 0) for o in L)
@@ -192,6 +234,7 @@ def send_day(day, label='ESTIMATE', test=False):
         st['last'] = last
         save(STATE, st)
     print('closingcard: sent' if ok else 'closingcard: NOT sent', day, len(L), 'IPOs')
+    return ok
 
 
 if __name__ == '__main__':
@@ -201,3 +244,5 @@ if __name__ == '__main__':
         days = sorted({o['close'] for o in data.get('ipos', []) if o['close'] >= today})
         if days:
             send_day(days[0], label='TEST', test=True)
+    elif A.TOKEN:
+        timed()
