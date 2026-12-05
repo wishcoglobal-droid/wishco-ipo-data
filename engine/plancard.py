@@ -94,12 +94,33 @@ def tod(t):
 
 
 # ---------------------------------------------------------------- IPO Premium detail page
-def parse_detail(url):
-    out = {'sub': {}, 'apps': {}, 'seats': {}, 'fin': {}, 'kpi': {}, 'fresh': None, 'refund': None, 'total_apps': None, 'ok': False}
+def cached_get(url, fresh=240):
+    """IPO Premium page, shared by all scripts of one data run (closing, plancard, marketcard):
+    a copy younger than `fresh` seconds is reused, so the site is not asked twice (it answers 429).
+    On a failed read an older copy (up to 1 hour) is used."""
+    import hashlib, time
+    d = os.path.join(os.environ.get('RUNNER_TEMP') or '/tmp', 'ipp_cache')
+    os.makedirs(d, exist_ok=True)
+    f = os.path.join(d, hashlib.md5(url.encode()).hexdigest() + '.html')
+    age = time.time() - os.path.getmtime(f) if os.path.exists(f) else None
+    if age is not None and age < fresh:
+        return open(f, encoding='utf-8').read()
     try:
+        time.sleep(1.2)
         page = get(url)
+        open(f, 'w', encoding='utf-8').write(page)
+        return page
     except Exception as e:
         print('plancard: detail read failed', url, e)
+        if age is not None and age < 3600:
+            return open(f, encoding='utf-8').read()
+        return None
+
+
+def parse_detail(url):
+    out = {'sub': {}, 'apps': {}, 'seats': {}, 'fin': {}, 'kpi': {}, 'fresh': None, 'refund': None, 'total_apps': None, 'ok': False}
+    page = cached_get(url)
+    if page is None:
         return out
     R = rows(page)
     mode, fin_cols, kpi_cols = 'sub', None, None

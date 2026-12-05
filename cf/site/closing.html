@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#185FA5">
+<title>WishCo IPO Desk · Closing TEST</title>
+<style>
+/* VOICE: working desk screen, calm and exact. IDEA: the IPO Desk Telegram closing card, live.
+   PICTURE: one card per IPO with its category table. COLOUR: IPO Desk blue, purple money, orange GMP.
+   TYPE: system UI, tabular numbers. LAYOUT: fixed header, date tabs, cards stacked, max 560px. */
+:root{--bg:#EEF3F9;--card:#fff;--ink:#2C2C2A;--mut:#5F5E5A;--blue:#185FA5;--navy:#0C447C;--line:#E6F1FB}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 'Segoe UI',Roboto,'Noto Sans',Arial,sans-serif;font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:560px;margin:0 auto;padding:0 8px 24px}
+</style></head><body>
+<style>
+.hd{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff;padding:10px 12px 8px}
+.hd .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mark{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:#fff;color:var(--blue);font-weight:800;font-size:15px;margin-right:8px}
+.ttl{font-size:17px;font-weight:700;display:flex;align-items:center}
+.est{border:1px solid #F7C1C1;color:#FCEBEB;font-size:11px;padding:1px 6px;border-radius:5px}
+.live{font-size:11.5px;color:#E6F1FB;margin-top:4px;display:flex;justify-content:space-between;gap:6px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#7FD8A8;margin-right:5px;animation:pulse 2s infinite}
+.dot.old{background:#F09595;animation:none}
+@keyframes pulse{50%{opacity:.35}}
+.btn{background:rgba(255,255,255,.16);color:#fff;border:0;border-radius:7px;padding:3px 9px;font:inherit;font-size:12px;min-height:28px}
+.warn{display:none;background:#FCEBEB;color:#A32D2D;font-size:13px;font-weight:600;padding:7px 12px;border-radius:0 0 10px 10px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 0 4px}
+.tab{flex:none;border:1px solid #C9DBEF;background:#fff;color:var(--navy);border-radius:20px;padding:6px 12px;font:inherit;font-size:13px;font-weight:600;min-height:36px}
+.tab.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+</style>
+<div class="hd"><div class="row"><span class="ttl"><span class="mark">W</span>Closing · Live</span><span class="est">TEST</span></div>
+<div class="live"><span><span class="dot" id="dot"></span><span id="upd">Loading live data…</span></span><button class="btn" id="rf">Refresh</button></div></div>
+<div class="warn" id="warn"></div>
+<div class="wrap">
+<div class="tabs" id="tabs"></div>
+<style>
+.sum{background:var(--card);border-radius:14px;padding:9px;margin-top:6px}
+.k3{display:grid;grid-template-columns:.8fr 1.1fr 1.1fr;gap:5px}
+.k{border-radius:10px;padding:6px 8px}.k small{display:block;font-size:11px}.k b{font-size:14.5px;display:block;white-space:nowrap}.k i{font-style:normal;font-size:11px;display:block}
+.mm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:6px}
+.mm div{background:#EEEDFE;color:#3C3489;border-radius:7px;text-align:center;padding:3px 1px;font-size:12px;font-weight:700;white-space:nowrap}
+.mm small{display:block;font-size:10px;font-weight:400}
+</style>
+<div class="sum" id="sum"></div>
+<style>
+.ip{background:var(--card);border-radius:14px;padding:9px 9px 8px;margin-top:10px;position:relative;overflow:hidden}
+.ip .wm{position:absolute;left:0;right:0;top:35%;text-align:center;font-size:84px;font-weight:700;color:rgba(24,95,165,.05);transform:rotate(-22deg);pointer-events:none}
+.r1{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
+.nm{font-size:20px;font-weight:700;color:var(--navy);line-height:1.15}
+.tg{font-size:11px;padding:0 5px;border-radius:4px;margin-left:5px;background:var(--line);color:var(--blue);vertical-align:middle}
+.dts{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}
+.p{font-size:11.5px;font-weight:700;padding:2px 6px;border-radius:6px;color:#fff;white-space:nowrap}.cl{background:#E24B4A}.rf{background:#1D9E75}
+.r2{display:flex;align-items:center;gap:5px;margin-top:6px;flex-wrap:wrap;font-size:11.5px;color:var(--mut)}
+.gp{font-size:15px;font-weight:700;padding:2px 9px;border-radius:7px;white-space:nowrap}
+.gm{background:#EF9F27;color:#fff}.gm0{background:#FAC775;color:#633806}
+.pl{font-size:12px;font-weight:700;padding:2px 6px;border-radius:6px;white-space:nowrap}
+.sb{background:#EAF3DE;color:#27500A}.bd{background:#EEEDFE;color:#3C3489}
+.g2{font-size:11px;color:var(--mut);margin-top:4px}.g2 b{color:#854F0B}.g2 .bad{color:#A32D2D;font-weight:700}
+.tw{overflow-x:auto;margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:11.5px}
+th{font-size:10px;font-weight:400;color:var(--mut);text-align:right;padding:2px 3px;border-bottom:1px solid var(--line);line-height:1.15}
+th:first-child,td:first-child{text-align:left}
+td{padding:5px 2px;text-align:right;border-bottom:1px solid #F1EFE8;white-space:nowrap}
+td:first-child{font-weight:700;color:var(--blue)}
+.our{background:#FFF8EC}
+.x{font-weight:700;border-radius:4px;padding:0 3px}.x.lo{background:#FCEBEB;color:#A32D2D}.x.md{background:#FAEEDA;color:#854F0B}.x.hi{background:#EAF3DE;color:#3B6D11}
+.nt{font-weight:700;color:#3B6D11}.ls{font-weight:700;color:#A32D2D}
+.d{font-size:10px;font-weight:700;display:block;line-height:1.1}.d.up{color:#3B6D11}.d.dn{color:#A32D2D}.d.eq{color:#888780}
+tr.best td{background:#EAF3DE}tr.best td.our{background:#DDEFCB}.star{color:#EF9F27}
+.bk{margin-top:6px;border-radius:8px;background:#F7F9FC;padding:5px 8px;font-size:12px;color:#444441;line-height:1.5}
+.bk b{color:var(--navy)}.bk .m{color:#A32D2D}.bk .g{color:#3B6D11}
+.nod{font-size:12px;color:#A32D2D;margin-top:6px}
+.ft{font-size:11px;color:var(--mut);padding:10px 4px;line-height:1.5}
+.empty{background:var(--card);border-radius:14px;padding:18px;margin-top:10px;text-align:center;color:var(--mut)}
+</style>
+<div id="list"></div>
+<div class="ft" id="ft">Our forms shown in every category side by side (one PAN can apply in one category only) · Chance = app estimate for the final day · Net = gross − expenses − interest · ★ most net profit · ▲▼ change since about 1 hour ago · Shares/Forms x: red under 1 · amber 1–3 · green 3+ · GMP is an unofficial grey-market quote · not investment advice · TEST page, Telegram and LIVE app unchanged.</div>
+</div>
+<script>
+{
+const SRC='https://raw.githubusercontent.com/wishcoglobal-droid/wishco-ipo-data/main/data/closing.json';
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nn=v=>{if(v==null||isNaN(v))return '—';const n=Math.round(Math.abs(v));let s=String(n);if(s.length>3){let h=s.slice(0,-3),t=s.slice(-3),p=[];while(h.length>2){p.unshift(h.slice(-2));h=h.slice(0,-2)}if(h)p.unshift(h);s=p.join(',')+','+t}return (v<0?'−':'')+s};
+const cr=v=>v==null?'—':'₹'+Number(v).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2})+' Cr';
+const xs=v=>v==null?'—':Number(v).toFixed(2)+'x';
+const xc=v=>v==null?'':v<1?'lo':v<3?'md':'hi';
+const dt=s=>{if(!s)return '—';const d=new Date(s+'T00:00:00');return d.getDate()+' '+d.toLocaleString('en-IN',{month:'short'})};
+const dl=s=>{if(!s)return '';const d=new Date(s+'T00:00:00');return d.toLocaleString('en-IN',{weekday:'short'})+' '+dt(s)};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+let DATA=null,TAB=null;
+try{TAB=localStorage.getItem('wc_close_tab')}catch(e){}
+const ORDER=['b','s','r'];
+
+function card(o,F){
+  const cats=ORDER.filter(k=>o.cats[k]).map(k=>[k,o.cats[k]]);
+  const best=cats.filter(c=>c[1].net!=null).sort((a,b)=>b[1].net-a[1].net)[0];
+  const pv=o.prev||{};
+  const rows=cats.map(([k,c])=>{
+    const p=pv.net&&pv.net[k];let d='';
+    if(p!=null&&c.net!=null){const v=c.net-p;d=Math.abs(v)>=1?`<span class="d ${v>0?'up':'dn'}">${v>0?'▲':'▼'} ₹${nn(Math.abs(v))}</span>`:'<span class="d eq">=</span>'}
+    const isb=best&&best[0]===k;
+    return `<tr class="${isb?'best':''}"><td>${E(c.lab)}${isb?' <span class="star">★</span>':''}</td><td><span class="x ${xc(c.x)}">${xs(c.x)}</span></td><td><span class="x ${xc(c.fx)}">${xs(c.fx)}</span><span class="d eq">${c.applied!=null?nn(c.applied)+' in':''}</span></td>`+
+      `<td class="our">${nn(c.inv)}</td><td class="our">${c.chance?c.chance.toFixed(1):'—'}</td><td class="our"><span class="${(c.net??0)>=0?'nt':'ls'}">₹${nn(c.net)}</span>${d}</td><td class="our">${c.ann!=null?Math.round(c.ann)+'%':'—'}</td></tr>`}).join('');
+  const g=o.gmp,gp=o.gp||0;
+  let g2='';
+  if(o.gmp2!=null){const diff=g?Math.abs(o.gmp2-g)/Math.max(Math.abs(g),1)*100:0;
+    g2=`<div class="g2">GMP check: ${E(o.gmp_src)} <b>₹${nn(g)}</b> · ${E(o.gmp2_src)} <b>₹${nn(o.gmp2)}</b>${o.gmp2_t?' ('+E(o.gmp2_t)+')':''}${diff>10?' <span class="bad">⚠️ sources differ '+Math.round(diff)+'%</span>':' ✓ match'}</div>`}
+  else g2=`<div class="g2">GMP: ${E(o.gmp_src)} only · second source not found for this IPO</div>`;
+  const bk=best?`<div class="bk"><b>★ ${E(best[1].lab)}:</b> gross <span class="g">₹${nn(best[1].gross)}</span> − expenses <span class="m">₹${nn(best[1].chg)}</span> − interest <span class="m">₹${nn(best[1].int)}</span> = <b>₹${nn(best[1].net)}</b>${pv.t?' · ▲▼ vs '+E(new Date(pv.t).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))+(pv.gmp!=null?' (GMP ₹'+nn(pv.gmp)+')':''):''}</div>`:'';
+  return `<div class="ip"><div class="wm">WishCo</div><div class="r1"><span class="nm">${E(o.short)}<span class="tg">${o.sme?'SME':'MB'}</span></span><span class="dts"><span class="p cl">Close ${dt(o.close)}</span><span class="p rf">Refund ${dt(o.refund)}</span></span></div>`+
+    `<div class="r2"><span class="gp ${gp>=10?'gm':'gm0'}">GMP ₹${nn(g)} · ${gp.toFixed(1)}%</span><span class="pl sb">${xs(o.x)}</span><span class="pl bd">${cr(o.bid_cr)} bid</span><span>QIB ${xs(o.qib_x)}</span></div>${g2}`+
+    (o.ok?'':'<div class="nod">Subscription not out yet on the exchange page</div>')+
+    `<div class="tw"><table><tr><th>Category</th><th>Shares</th><th>Forms x<br>forms in</th><th class="our">Our ${F}<br>forms ₹</th><th class="our">Chance<br>1 in</th><th class="our">Net P/L</th><th class="our">%/yr</th></tr>${rows}</table></div>${bk}</div>`;
+}
+
+function render(){
+  const d=DATA;if(!d)return;
+  const dates=[...new Set(d.ipos.map(o=>o.close))].sort();
+  if(!dates.includes(TAB))TAB=dates.includes(today())?today():dates[0];
+  document.getElementById('tabs').innerHTML=dates.map(s=>`<button class="tab ${s===TAB?'on':''}" data-d="${E(s)}">${s===today()?'Today · ':''}${dl(s)} · ${d.ipos.filter(o=>o.close===s).length}</button>`).join('');
+  const L=d.ipos.filter(o=>o.close===TAB);
+  const F=d.forms;
+  const sumk=k=>L.reduce((a,o)=>a+((o.cats[k]||{}).bid_cr||0),0);
+  const qb=L.reduce((a,o)=>a+(o.qib_bid||0),0);
+  const tot=L.reduce((a,o)=>a+(o.bid_cr||0),0);
+  const forms=L.reduce((a,o)=>a+(o.total_apps||0),0);
+  const plan=d.plan||'b';
+  const ours=L.reduce((a,o)=>a+((o.cats[plan]||o.cats.r||{}).inv||0),0);
+  const net=L.reduce((a,o)=>a+((o.cats[plan]||o.cats.r||{}).net||0),0);
+  const pn=L.reduce((a,o)=>a+(((o.prev||{}).net||{})[o.cats[plan]?plan:'r']??((o.cats[plan]||o.cats.r||{}).net||0)),0);
+  const dn=net-pn;
+  document.getElementById('sum').innerHTML=`<div class="k3"><div class="k" style="background:#EAF3DE;color:#27500A"><small>Closing ${TAB===today()?'today':dl(TAB)}</small><b>${L.length} IPO${L.length===1?'':'s'}</b><i>${L.filter(o=>!o.sme).length} Mainboard · ${L.filter(o=>o.sme).length} SME</i></div>`+
+   `<div class="k" style="background:#EEEDFE;color:#3C3489"><small>Market money bid</small><b>${cr(tot)}</b><i>${forms?nn(forms)+' forms':'forms —'}</i></div>`+
+   `<div class="k" style="background:#FAEEDA;color:#633806"><small>Our ${F} forms · ${plan==='b'?'B-HNI':plan==='s'?'S-HNI':'Retail'}</small><b>₹${nn(ours)}</b><i>Net ₹${nn(net)} ${Math.abs(dn)>=1?(dn>0?'▲':'▼')+' ₹'+nn(Math.abs(dn)):''}</i></div></div>`+
+   `<div class="mm"><div><small>QIB</small>${cr(qb)}</div><div><small>B-HNI</small>${cr(sumk('b'))}</div><div><small>S-HNI</small>${cr(sumk('s'))}</div><div><small>Retail</small>${cr(sumk('r'))}</div></div>`;
+  document.getElementById('list').innerHTML=L.length?L.map(o=>card(o,F)).join(''):'<div class="empty">No open IPO closes on this day.</div>';
+}
+
+function age(){
+  if(!DATA)return;
+  const t=new Date(DATA.updated_iso),m=Math.round((Date.now()-t)/60000);
+  const old=m>30;
+  document.getElementById('upd').textContent='Data '+DATA.updated.replace(', 2026','')+' · '+(m<1?'just now':m+' min ago')+' · auto every 2 min';
+  document.getElementById('dot').className='dot'+(old?' old':'');
+  const w=document.getElementById('warn');w.style.display=old?'block':'none';
+  w.textContent=old?'⚠️ Data is '+m+' minutes old — figures may be out of date':'';
+}
+
+async function load(){
+  try{
+    const r=await fetch(SRC+'?t='+Date.now(),{cache:'no-store'});
+    if(!r.ok)throw new Error(r.status);
+    DATA=await r.json();render();age();
+  }catch(e){const w=document.getElementById('warn');w.style.display='block';w.textContent='⚠️ Could not read live data ('+e.message+'). Showing the last figures; trying again in 2 min.'}
+}
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;TAB=b.dataset.d;try{localStorage.setItem('wc_close_tab',TAB)}catch(x){}render()});
+document.getElementById('rf').addEventListener('click',load);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+load();setInterval(load,120000);setInterval(age,30000);
+}
+</script>
+</body></html>
