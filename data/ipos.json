@@ -1,13 +1,13 @@
 {
- "updated": "05 Dec 2026, 11:19 IST",
- "checked": "05 Dec 2026, 11:19 IST",
+ "updated": "05 Dec 2026, 15:13 IST",
+ "checked": "05 Dec 2026, 15:13 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
   {
-   "name": "Lalbaba Engineering Ltd.(Mainboard)",
+   "name": "Lalbaba Engineering Ltd.",
    "board": "Mainboard",
-   "exch": "TENTATIVE DATES",
+   "exch": "MAINBOARD",
    "gmp": null,
    "open": "2026-12-10",
    "close": "2026-12-14",
@@ -22,7 +22,7 @@
     "allot": "2026-12-15",
     "listing": "2026-12-17"
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Social Worth Technologies Ltd (Fibe)",
@@ -42,13 +42,13 @@
     "allot": "2026-12-15",
     "listing": "2026-12-17"
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Veritas Finance Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 351.0,
+   "gmp": 358.0,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "listing": "2026-12-16",
@@ -83,13 +83,13 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "InCred Holdings Ltd.",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 134.0,
+   "gmp": 133.0,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "listing": "2026-12-16",
@@ -124,7 +124,7 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Aditya Creative Ornaments Ltd",
@@ -165,7 +165,7 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Sobo Films Holdings Ltd",
@@ -194,13 +194,13 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Milestone Gears Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 232.0,
+   "gmp": 226.0,
    "open": "2026-12-08",
    "close": "2026-12-10",
    "listing": "2026-12-15",
@@ -235,7 +235,7 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Mehta Hitech Industries Ltd",
@@ -276,7 +276,7 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Mother Agri Food Ltd",
@@ -317,7 +317,7 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Cloud Interiors Ltd",
@@ -358,7 +358,7 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Shreyas Fabtech Ltd",
@@ -399,7 +399,7 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Yogiraj Powertech Ltd",
@@ -428,13 +428,13 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Gujarat Victory Forging Ltd.",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 168.0,
+   "gmp": 170.5,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "listing": "2026-12-14",
@@ -469,7 +469,7 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Travelstack Tech Ltd",
@@ -510,13 +510,13 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Integris Medtech Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 488.0,
+   "gmp": 487.5,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "listing": "2026-12-11",
@@ -551,7 +551,7 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Shree Balajee Tapes & Packaging Ltd",
@@ -580,13 +580,13 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Tmc Transformers (India) Ltd.",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 670.0,
+   "gmp": 673.5,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "listing": "2026-12-11",
@@ -621,7 +621,7 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Encube Ethicals Ltd.",
@@ -662,7 +662,7 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -703,13 +703,13 @@
      }
     }
    },
-   "det_t": 1796449747
+   "det_t": 1796463784
   },
   {
    "name": "Swara Baby Products Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 111.3,
+   "gmp": 111.9,
    "open": "2026-12-02",
    "close": "2026-12-04",
    "listing": "2026-12-09",
@@ -723,7 +723,7 @@
    "name": "Monomark Engineering (India) Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 85.0,
+   "gmp": 83.0,
    "open": "2026-12-02",
    "close": "2026-12-04",
    "listing": "2026-12-09",
@@ -751,7 +751,7 @@
    "name": "Matangi Rubber Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 195.5,
+   "gmp": 191.0,
    "open": "2026-12-01",
    "close": "2026-12-03",
    "listing": "2026-12-08",
