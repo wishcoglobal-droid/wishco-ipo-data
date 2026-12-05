@@ -1,6 +1,6 @@
 {
- "updated": "04 Dec 2026, 23:57 IST",
- "checked": "04 Dec 2026, 23:57 IST",
+ "updated": "05 Dec 2026, 06:47 IST",
+ "checked": "05 Dec 2026, 06:47 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
@@ -22,7 +22,7 @@
     "allot": "2026-12-15",
     "listing": "2026-12-17"
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Social Worth Technologies Ltd (Fibe) (MAINBOARD)",
@@ -42,7 +42,7 @@
     "allot": "2026-12-15",
     "listing": "2026-12-17"
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Veritas Finance Ltd",
@@ -83,7 +83,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "InCred Holdings Ltd.",
@@ -124,7 +124,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Aditya Creative Ornaments Ltd",
@@ -165,7 +165,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Sobo Films Holdings Ltd",
@@ -194,7 +194,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Milestone Gears Ltd",
@@ -235,7 +235,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Mehta Hitech Industries Ltd",
@@ -276,7 +276,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Mother Agri Food Ltd",
@@ -317,7 +317,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Cloud Interiors Ltd",
@@ -358,7 +358,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Shreyas Fabtech Ltd",
@@ -399,7 +399,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Yogiraj Powertech Ltd",
@@ -428,7 +428,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Gujarat Victory Forging Ltd.",
@@ -469,7 +469,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Travelstack Tech Ltd",
@@ -510,7 +510,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Integris Medtech Ltd",
@@ -551,7 +551,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Shree Balajee Tapes & Packaging Ltd",
@@ -580,7 +580,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Tmc Transformers (India) Ltd.",
@@ -621,7 +621,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Encube Ethicals Ltd.",
@@ -662,7 +662,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -703,7 +703,7 @@
      }
     }
    },
-   "det_t": 1796408852
+   "det_t": 1796433433
   },
   {
    "name": "Swara Baby Products Ltd",
@@ -715,36 +715,9 @@
    "listing": "2026-12-09",
    "low": 105.0,
    "high": 111.0,
-   "status": "open",
+   "status": "closed",
    "id": "1446",
-   "url": "https://www.ipopremium.in/view/ipo/1446/swara-baby-products-ltd",
-   "det": {
-    "lot": 135,
-    "issue_cr": 800.0,
-    "allot": "2026-12-07",
-    "listing": "2026-12-09",
-    "mins": {
-     "r": {
-      "lots": 1,
-      "shares": 135,
-      "amount": 14985.0,
-      "label": "Retail"
-     },
-     "s": {
-      "lots": 14,
-      "shares": 1890,
-      "amount": 209790.0,
-      "label": "sHNI"
-     },
-     "b": {
-      "lots": 67,
-      "shares": 9045,
-      "amount": 1003995.0,
-      "label": "bHNI"
-     }
-    }
-   },
-   "det_t": 1796408852
+   "url": "https://www.ipopremium.in/view/ipo/1446/swara-baby-products-ltd"
   },
   {
    "name": "Monomark Engineering (India) Ltd",
@@ -756,36 +729,9 @@
    "listing": "2026-12-09",
    "low": 60.0,
    "high": 65.0,
-   "status": "open",
+   "status": "closed",
    "id": "1451",
-   "url": "https://www.ipopremium.in/view/ipo/1451/monomark-engineering",
-   "det": {
-    "lot": 225,
-    "issue_cr": 175.5,
-    "allot": "2026-12-07",
-    "listing": "2026-12-09",
-    "mins": {
-     "r": {
-      "lots": 1,
-      "shares": 225,
-      "amount": 14625.0,
-      "label": "Retail"
-     },
-     "s": {
-      "lots": 14,
-      "shares": 3150,
-      "amount": 204750.0,
-      "label": "sHNI"
-     },
-     "b": {
-      "lots": 69,
-      "shares": 15525,
-      "amount": 1009125.0,
-      "label": "bHNI"
-     }
-    }
-   },
-   "det_t": 1796408852
+   "url": "https://www.ipopremium.in/view/ipo/1451/monomark-engineering"
   },
   {
    "name": "A J Packaging Ltd.",
