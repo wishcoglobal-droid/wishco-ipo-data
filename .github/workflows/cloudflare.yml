@@ -24,11 +24,11 @@ jobs:
       - name: Check token and account
         run: |
           api(){ curl -s -H "Authorization: Bearer $CF_TOKEN" "https://api.cloudflare.com/client/v4/$1"; }
-          echo "## Cloudflare check" >> $GITHUB_STEP_SUMMARY
-          echo "- token: $(api user/tokens/verify | jq -c '{ok:.success,status:.result.status}')" >> $GITHUB_STEP_SUMMARY
-          echo "- account id length: ${#CF_ACC}" >> $GITHUB_STEP_SUMMARY
-          echo "- account: $(api accounts/$CF_ACC | jq -c '{ok:.success,name:.result.name,err:.errors}')" >> $GITHUB_STEP_SUMMARY
-          echo "- zero trust org: $(api accounts/$CF_ACC/access/organizations | jq -c '{ok:.success,auth_domain:.result.auth_domain,err:.errors}')" >> $GITHUB_STEP_SUMMARY
+          echo "## Cloudflare check" | tee -a $GITHUB_STEP_SUMMARY
+          echo "- token: $(api user/tokens/verify | jq -c '{ok:.success,status:.result.status}')" | tee -a $GITHUB_STEP_SUMMARY
+          echo "- account id length: ${#CF_ACC}" | tee -a $GITHUB_STEP_SUMMARY
+          echo "- account: $(api accounts/$CF_ACC | jq -c '{ok:.success,name:.result.name,err:.errors}')" | tee -a $GITHUB_STEP_SUMMARY
+          echo "- zero trust org: $(api accounts/$CF_ACC/access/organizations | jq -c '{ok:.success,auth_domain:.result.auth_domain,err:.errors}')" | tee -a $GITHUB_STEP_SUMMARY
       - name: Make Pages project if missing
         run: |
           r=$(curl -s -H "Authorization: Bearer $CF_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CF_ACC/pages/projects/$PROJECT")
@@ -36,11 +36,11 @@ jobs:
             curl -s -X POST -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" \
               "https://api.cloudflare.com/client/v4/accounts/$CF_ACC/pages/projects" \
               -d "{\"name\":\"$PROJECT\",\"production_branch\":\"main\"}" | jq -c '{ok:.success,err:.errors,sub:.result.subdomain}' | tee -a $GITHUB_STEP_SUMMARY
-          else echo "- project exists: $(echo "$r" | jq -r .result.subdomain)" >> $GITHUB_STEP_SUMMARY; fi
+          else echo "- project exists: $(echo "$r" | jq -r .result.subdomain)" | tee -a $GITHUB_STEP_SUMMARY; fi
       - name: Deploy TEST
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           npx -y wrangler@3 pages deploy cf/site --project-name "$PROJECT" --branch test --commit-dirty=true 2>&1 | tee out.txt
-          echo "- deploy: $(grep -o 'https://[^ ]*pages.dev' out.txt | tail -1)" >> $GITHUB_STEP_SUMMARY
+          echo "- deploy: $(grep -o 'https://[^ ]*pages.dev' out.txt | tail -1)" | tee -a $GITHUB_STEP_SUMMARY
