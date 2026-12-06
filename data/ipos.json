@@ -1,6 +1,6 @@
 {
- "updated": "06 Dec 2026, 06:23 IST",
- "checked": "06 Dec 2026, 06:23 IST",
+ "updated": "06 Dec 2026, 14:06 IST",
+ "checked": "06 Dec 2026, 14:06 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
@@ -22,7 +22,7 @@
     "allot": "2026-12-15",
     "listing": "2026-12-17"
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Lalbaba Engineering Ltd.",
@@ -42,7 +42,7 @@
     "allot": "2026-12-15",
     "listing": "2026-12-17"
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Oravel Stays Ltd. (OYO) (Mainboard)",
@@ -62,7 +62,7 @@
     "allot": "2026-12-15",
     "listing": "2026-12-17"
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Sobo Films Holdings Ltd",
@@ -91,13 +91,13 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Veritas Finance Ltd",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 358.0,
+   "gmp": 356.0,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "listing": "2026-12-16",
@@ -132,13 +132,13 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "InCred Holdings Ltd.",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 133.0,
+   "gmp": 132.5,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "listing": "2026-12-16",
@@ -173,7 +173,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Aditya Creative Ornaments Ltd",
@@ -214,7 +214,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Milestone Gears Ltd",
@@ -255,7 +255,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Mother Agri Food Ltd",
@@ -296,7 +296,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Mehta Hitech Industries Ltd",
@@ -337,13 +337,13 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Yogiraj Powertech Ltd",
    "board": "SME",
    "exch": "NSE SME",
-   "gmp": 85.0,
+   "gmp": 89.0,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "listing": "2026-12-14",
@@ -366,7 +366,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Cloud Interiors Ltd",
@@ -407,7 +407,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Shreyas Fabtech Ltd",
@@ -448,7 +448,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Gujarat Victory Forging Ltd.",
@@ -489,7 +489,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Shree Balajee Tapes & Packaging Ltd",
@@ -518,7 +518,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Travelstack Tech Ltd",
@@ -559,7 +559,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Integris Medtech Ltd",
@@ -600,7 +600,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Tmc Transformers (India) Ltd.",
@@ -641,13 +641,13 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Encube Ethicals Ltd.",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": 885.0,
+   "gmp": 887.0,
    "open": "2026-12-03",
    "close": "2026-12-07",
    "listing": "2026-12-10",
@@ -682,7 +682,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -723,7 +723,7 @@
      }
     }
    },
-   "det_t": 1796516947
+   "det_t": 1796546177
   },
   {
    "name": "Monomark Engineering (India) Ltd",
