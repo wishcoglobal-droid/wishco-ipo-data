@@ -1,68 +1,131 @@
 {
- "updated": "06 Dec 2026, 23:26 IST",
- "checked": "06 Dec 2026, 23:26 IST",
+ "updated": "07 Dec 2026, 05:06 IST",
+ "checked": "07 Dec 2026, 05:06 IST",
  "src": "ipopremium.in",
  "log": [],
  "ipos": [
   {
+   "name": "Oravel Stays Ltd. (OYO)",
+   "board": "Mainboard",
+   "exch": "MAINBOARD",
+   "gmp": 14.2,
+   "open": "2026-12-11",
+   "close": "2026-12-15",
+   "listing": "2026-12-18",
+   "low": 12.0,
+   "high": 13.0,
+   "status": "upcoming",
+   "id": "1449",
+   "url": "https://www.ipopremium.in/view/ipo/1449/oravel-stays-ltd",
+   "det": {
+    "lot": 1153,
+    "issue_cr": 3350.0,
+    "allot": "2026-12-16",
+    "listing": "2026-12-18",
+    "mins": {
+     "r": {
+      "lots": 1,
+      "shares": 1153,
+      "amount": 14989.0,
+      "label": "Retail"
+     },
+     "s": {
+      "lots": 14,
+      "shares": 16142,
+      "amount": 209846.0,
+      "label": "sHNI"
+     },
+     "b": {
+      "lots": 67,
+      "shares": 77251,
+      "amount": 1004263.0,
+      "label": "bHNI"
+     }
+    }
+   },
+   "det_t": 1796600189
+  },
+  {
    "name": "Social Worth Technologies Ltd (Fibe)",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": null,
+   "gmp": 179.0,
    "open": "2026-12-10",
    "close": "2026-12-14",
    "listing": "2026-12-17",
-   "low": 0.0,
-   "high": 0.0,
+   "low": 170.0,
+   "high": 179.0,
    "status": "upcoming",
    "id": "1469",
    "url": "https://www.ipopremium.in/view/ipo/1469/social-worth-technologies-ltd",
    "det": {
-    "issue_cr": 0.0,
+    "lot": 83,
+    "issue_cr": 1418.39,
     "allot": "2026-12-15",
-    "listing": "2026-12-17"
+    "listing": "2026-12-17",
+    "mins": {
+     "r": {
+      "lots": 1,
+      "shares": 83,
+      "amount": 14857.0,
+      "label": "Retail"
+     },
+     "s": {
+      "lots": 14,
+      "shares": 1162,
+      "amount": 207998.0,
+      "label": "sHNI"
+     },
+     "b": {
+      "lots": 68,
+      "shares": 5644,
+      "amount": 1010276.0,
+      "label": "bHNI"
+     }
+    }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Lalbaba Engineering Ltd.",
    "board": "Mainboard",
    "exch": "MAINBOARD",
-   "gmp": null,
+   "gmp": 422.0,
    "open": "2026-12-10",
    "close": "2026-12-14",
    "listing": "2026-12-17",
-   "low": 0.0,
-   "high": 0.0,
+   "low": 400.0,
+   "high": 422.0,
    "status": "upcoming",
    "id": "1472",
    "url": "https://www.ipopremium.in/view/ipo/1472/lalbaba-engineering-ltd",
    "det": {
-    "issue_cr": 1000.0,
+    "lot": 35,
+    "issue_cr": 967.0,
     "allot": "2026-12-15",
-    "listing": "2026-12-17"
+    "listing": "2026-12-17",
+    "mins": {
+     "r": {
+      "lots": 1,
+      "shares": 35,
+      "amount": 14770.0,
+      "label": "Retail"
+     },
+     "s": {
+      "lots": 14,
+      "shares": 490,
+      "amount": 206780.0,
+      "label": "sHNI"
+     },
+     "b": {
+      "lots": 68,
+      "shares": 2380,
+      "amount": 1004360.0,
+      "label": "bHNI"
+     }
+    }
    },
-   "det_t": 1796578634
-  },
-  {
-   "name": "Oravel Stays Ltd. (OYO) (Mainboard)",
-   "board": "Mainboard",
-   "exch": "TENTATIVE DATE",
-   "gmp": null,
-   "open": "2026-12-10",
-   "close": "2026-12-14",
-   "listing": "2026-12-17",
-   "low": 0.0,
-   "high": 0.0,
-   "status": "upcoming",
-   "id": "1449",
-   "url": "https://www.ipopremium.in/view/ipo/1449/oravel-stays-ltd",
-   "det": {
-    "issue_cr": 0.0,
-    "allot": "2026-12-15",
-    "listing": "2026-12-17"
-   },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Sobo Films Holdings Ltd",
@@ -91,7 +154,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Veritas Finance Ltd",
@@ -132,7 +195,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "InCred Holdings Ltd.",
@@ -173,7 +236,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Aditya Creative Ornaments Ltd",
@@ -214,7 +277,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Milestone Gears Ltd",
@@ -255,7 +318,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Mother Agri Food Ltd",
@@ -296,7 +359,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Mehta Hitech Industries Ltd",
@@ -337,7 +400,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Yogiraj Powertech Ltd",
@@ -349,7 +412,7 @@
    "listing": "2026-12-14",
    "low": 81.0,
    "high": 81.0,
-   "status": "upcoming",
+   "status": "open",
    "id": "1465",
    "url": "https://www.ipopremium.in/view/ipo/1465/yogiraj-powertech-ltd",
    "det": {
@@ -366,7 +429,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Cloud Interiors Ltd",
@@ -378,7 +441,7 @@
    "listing": "2026-12-14",
    "low": 64.0,
    "high": 66.0,
-   "status": "upcoming",
+   "status": "open",
    "id": "1464",
    "url": "https://www.ipopremium.in/view/ipo/1464/cloud-interiors-ltd",
    "det": {
@@ -407,7 +470,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Shreyas Fabtech Ltd",
@@ -419,7 +482,7 @@
    "listing": "2026-12-14",
    "low": 66.0,
    "high": 70.0,
-   "status": "upcoming",
+   "status": "open",
    "id": "1458",
    "url": "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd",
    "det": {
@@ -448,7 +511,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Gujarat Victory Forging Ltd.",
@@ -460,7 +523,7 @@
    "listing": "2026-12-14",
    "low": 142.0,
    "high": 152.0,
-   "status": "upcoming",
+   "status": "open",
    "id": "1462",
    "url": "https://www.ipopremium.in/view/ipo/1462/gujarat-victory-forging-ltd",
    "det": {
@@ -489,7 +552,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Shree Balajee Tapes & Packaging Ltd",
@@ -518,7 +581,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Travelstack Tech Ltd",
@@ -559,7 +622,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Integris Medtech Ltd",
@@ -600,7 +663,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Tmc Transformers (India) Ltd.",
@@ -641,7 +704,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Encube Ethicals Ltd.",
@@ -682,7 +745,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -723,7 +786,7 @@
      }
     }
    },
-   "det_t": 1796578634
+   "det_t": 1796600189
   },
   {
    "name": "Monomark Engineering (India) Ltd",
