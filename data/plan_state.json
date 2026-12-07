@@ -108,7 +108,8 @@
   "socialworthtechnologiesfibe|gmp|120718": "2026-12-07T18:17:44.957952+05:30",
   "gujaratvictoryforging|gmp|120718": "2026-12-07T18:32:54.305770+05:30",
   "lalbabaengineering|gmp|120719": "2026-12-07T19:32:48.063977+05:30",
-  "socialworthtechnologiesfibe|gmp|120719": "2026-12-07T19:32:48.063977+05:30"
+  "socialworthtechnologiesfibe|gmp|120719": "2026-12-07T19:32:48.063977+05:30",
+  "gujaratvictoryforging|gmp|120719": "2026-12-07T19:48:08.721795+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -192,9 +193,9 @@
    "t": "2026-12-06T14:07:31.954479+05:30"
   },
   "gujaratvictoryforging": {
-   "g": 10.0,
+   "g": 8.0,
    "neg": false,
-   "t": "2026-12-07T18:32:54.305770+05:30"
+   "t": "2026-12-07T19:48:08.721795+05:30"
   },
   "shreyasfabtech": {
    "g": 3.0,
@@ -227,7 +228,7 @@
    "t": "2026-12-07T15:02:49.584027+05:30"
   }
  },
- "offset": 684628607,
+ "offset": 684628608,
  "owner": 9149037975,
  "chats": [
   9149037975
