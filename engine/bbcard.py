@@ -18,7 +18,6 @@ STATE = os.path.join(D, 'bb_plan_state.json')
 PRICES = os.path.join(D, 'bb_prices.json')
 TOKEN = os.environ.get('TELEGRAM_BUYBACK_TOKEN', '').strip()
 API = 'https://api.telegram.org/bot%s/' % TOKEN
-SIGMA = 0.45
 MENU = [('buyback', 'Cards of all tender buybacks'), ('upcoming', 'Buybacks where you can still buy'), ('open', 'Open-market buybacks list'),
         ('plan', 'Demat and amount: /plan 28 200000'), ('pause', 'Stop cards for now'), ('resume', 'Start cards again'), ('help', 'All commands')]
 
@@ -146,26 +145,110 @@ def price_check(h, today, record, now_price=None):
             'since': ((last / pre[1] - 1) * 100) if pre else None}
 
 
-# ---------------------------------------------------------------- acceptance model
-def mult_median(prem):
-    return 2.0 if prem >= 25 else 3.0 if prem >= 10 else 5.0
+# ---------------------------------------------------------------- acceptance model (7 Dec 2026)
+# Fitted on real small-shareholder results of past tender buybacks (data/bb_history.json, ipoguru.in):
+#   ln(acceptance) = B0 + B1 * premium over the pre-news price (%) + B2 * ln(buyback size, % of equity)
+# Bigger premium -> more people tender -> lower acceptance; bigger buyback (% of company) -> more traders -> lower.
+# Leave-one-out check on 21 results: median miss x1.26 (old sure-ratio x multiple model: x1.86).
+# Never below the sure (entitlement) ratio, never above 100%.  Refitted by itself from bb_history.json on every run.
+HIST = os.path.join(D, 'bb_history.json')
+MODEL = {'b': [-0.0657, -0.0358, -0.1656], 'sd': 0.38, 'n': 21}
+PMAX = 45.0          # premium above the highest seen is treated as 45% (no guessing outside the data)
+SIZE_DEF = 3.0       # buyback size % when not known
+RECORD_FALL = 4.5    # average fall on the record (ex) date, % (study of 3 Dec 2026)
 
 
-def exp_acc(ent, prem):
-    return min(100.0, ent * mult_median(prem) * math.exp(SIGMA ** 2 / 2))
+def _solve(A, y):
+    n = len(A[0])
+    M = [[sum(r[i] * r[j] for r in A) for j in range(n)] + [sum(r[i] * v for r, v in zip(A, y))] for i in range(n)]
+    for c in range(n):
+        piv = max(range(c, n), key=lambda r: abs(M[r][c]))
+        M[c], M[piv] = M[piv], M[c]
+        if abs(M[c][c]) < 1e-12:
+            return None
+        for r in range(n):
+            if r != c:
+                f = M[r][c] / M[c][c]
+                M[r] = [x - f * z for x, z in zip(M[r], M[c])]
+    return [M[i][n] / M[i][i] for i in range(n)]
 
 
-def buy_upto(P, pre, ent, prem):
-    a = exp_acc(ent, prem) / 100
+def refit():
+    """Refit the model from bb_history.json (only rows with acceptance < 100% and known pre-news price and size)."""
+    rows = [r for r in load(HIST, {}).get('rows', []) if r.get('pre') and r.get('pct') and r.get('acc') and r['acc'] < 100]
+    if len(rows) < 15:
+        return
+    A = [[1.0, min(PMAX, (r['price'] / r['pre'] - 1) * 100), math.log(r['pct'])] for r in rows]
+    y = [math.log(r['acc'] / 100) for r in rows]
+    b = _solve(A, y)
+    if not b or b[1] > 0:
+        return
+    res = [v - sum(x * c for x, c in zip(row, b)) for row, v in zip(A, y)]
+    sd = max(0.38, math.sqrt(sum(e * e for e in res) / max(1, len(res) - 3)))
+    MODEL.update(b=b, sd=sd, n=len(rows))
+
+
+def prem_pre(P, pre, M):
+    base = pre or M
+    return (P / base - 1) * 100 if base else 0.0
+
+
+def med_acc(pp, pct, ent):
+    """Most likely small-shareholder acceptance, % (median of the model)."""
+    b = MODEL['b']
+    a = math.exp(b[0] + b[1] * max(0.0, min(PMAX, pp)) + b[2] * math.log(pct or SIZE_DEF)) * 100
+    return max(ent or 0.0, min(100.0, a))
+
+
+def p_at_least(x, med, ent):
+    """Chance that acceptance comes in at x % or more."""
+    if ent and x <= ent + 1e-9:
+        return 0.99
+    if x >= 100:
+        x = 99.5
+    raw = med * math.exp(0)  # med already floored at ent
+    return max(0.0, min(0.99, 1 - norm_cdf((math.log(x) - math.log(raw)) / MODEL['sd'])))
+
+
+def buy_upto(P, pre, med):
+    a = med / 100
     return a * P + (1 - a) * pre
 
 
-def p_at_least(acc, ent, prem):
-    if acc <= ent:
-        return 0.99
-    if acc >= 100:
-        acc = 99.9
-    return max(0.0, min(0.99, 1 - norm_cdf((math.log(acc / ent) - math.log(mult_median(prem))) / SIGMA)))
+def breakeven(P, M, drop):
+    """Acceptance % at which gain on accepted shares = loss on returned shares falling `drop` %."""
+    d = M * drop / 100
+    return 100 * d / ((P - M) + d) if (P - M) + d > 0 else 100.0
+
+
+# ---------------------------------------------------------------- company health (screener.in)
+def health(sym, cache):
+    """{'pe':x,'roe':y,'weak':bool,'why':str} from screener.in; {} if not readable."""
+    if not sym:
+        return {}
+    code = sym.split('.')[0]
+    if code in cache:
+        return cache[code]
+    out = {}
+    try:
+        t = re.sub(r'<[^>]+>', ' ', get('https://www.screener.in/company/%s/' % code))
+        t = re.sub(r'\s+', ' ', t.replace('&nbsp;', ' '))
+        m = re.search(r'Stock P/E\s*([\-\d,.]+)', t)
+        if m:
+            out['pe'] = float(m.group(1).replace(',', ''))
+        m = re.search(r'\bROE\s*([\-\d,.]+)\s*%', t)
+        if m:
+            out['roe'] = float(m.group(1).replace(',', ''))
+    except Exception as e:
+        print('bb health', code, e)
+    why = []
+    if out.get('pe') is not None and (out['pe'] <= 0 or out['pe'] > 60):
+        why.append('loss-making' if out['pe'] <= 0 else 'P/E %.0f (costly)' % out['pe'])
+    if out.get('roe') is not None and out['roe'] < 5:
+        why.append('ROE %.1f%% (weak)' % out['roe'])
+    out['weak'], out['why'] = bool(why), ', '.join(why)
+    cache[code] = out
+    return out
 
 
 # ---------------------------------------------------------------- card
@@ -192,8 +275,30 @@ table{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed}th{f
 td{padding:5px 2px;text-align:right;border-bottom:1px solid #F1EFE8;white-space:nowrap;font-weight:600}td:first-child,th:first-child{text-align:left}
 tr.ml td{background:#FFF6E5}.pb{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:10px;color:#fff}
 .pos{background:#EAF3DE;color:#27500A}.neg{background:#FCEBEB;color:#A32D2D}.gn{color:#633806}
-.vd{border-radius:11px;padding:9px 11px}.vd b{font-size:15px;display:block}
+.vd{border-radius:11px;padding:9px 11px;font-size:13.5px;line-height:1.45}.vd b{font-size:15px;display:block}
 .ft{font-size:11px;color:#5F5E5A;padding:7px 10px;background:#F7F9FC;line-height:1.45}"""
+
+
+def action(b, today, lb, rec, op, cl, ac, M, bu, pbe, hl, pp, be=None):
+    """BUY / WAIT / AVOID / TENDER / NONE and a one-line reason."""
+    if rec and not (lb and today <= lb):
+        if cl and today <= cl:
+            return 'TENDER', 'Record date over · no new buying. Holding? Tender all shares by %s.' % dm(cl)
+        if ac and today <= ac:
+            return 'NONE', 'Tender closed · acceptance result on %s.' % dm(ac)
+        if op and today < op:
+            return 'TENDER', 'Record date over · tender window opens %s.' % dm(op)
+        return 'NONE', 'Buyback finished.'
+    bes = ('break-even needs %.0f%% accepted, chance %d%%' % (be, round(pbe * 100))) if be and be < 100 else 'no break-even risk'
+    if hl.get('weak'):
+        return 'AVOID', 'Weak company: %s · %s.' % (hl['why'], bes)
+    if be and be < 100 and pbe < 0.4:
+        return 'AVOID', 'Price already ran up: %s.' % bes
+    if bu and M > bu:
+        return 'WAIT', 'Today %s is above the buy-up-to %s · %s.' % (inr(M, 2), inr(bu, 2), bes)
+    if pbe >= 0.6:
+        return 'BUY', ('Below buy-up-to %s · ' % inr(bu, 2) if bu else '') + bes + ('' if not lb else ' · last buy day %s.' % dm(lb))
+    return 'WAIT', 'Not safe enough yet: %s.' % bes
 
 
 def build(b, st, today, prices, syms):
@@ -249,8 +354,15 @@ def build(b, st, today, prices, syms):
             '<div class="sig" style="background:#EAF3DE;color:#27500A">No run-up after the news: price is not above the pre-news level.</div>')
     else:
         g4, sig, fall = cc(None, '1 month') + cc(None, '1.5 months') + cc(None, '2 months') + cc(None, '3 months'), '', None
-    risk_drop = max(fall or 0, 5.0)
-    bu = buy_upto(P, pc['pre'][1], ent, prem) if (ent and pc and pc.get('pre')) else None
+    pre = pc['pre'][1] if (pc and pc.get('pre')) else None
+    pp = prem_pre(P, pre, M)
+    med = med_acc(pp, b.get('pct'), ent)
+    est = not ent
+    risk_drop = max(fall or 0, RECORD_FALL)
+    be = breakeven(P, M, risk_drop)
+    pbe = p_at_least(be, med, ent) if be < 100 else 0.0
+    hl = health(sym, st.setdefault('health', {})) if sym else {}
+    bu = buy_upto(P, pre, med) if pre else None
     can_buy = not rec or (lb and today <= lb)
     if bu:
         ok = M <= bu
@@ -262,59 +374,65 @@ def build(b, st, today, prices, syms):
             ('worth buying' if ok else 'wait for a dip') if can_buy else 'record date over · no new buying')
     else:
         bubox = ''
+    # health line (section 4)
+    if hl.get('pe') is not None or hl.get('roe') is not None:
+        hline = '<div class="sig" style="background:%s;color:%s">Company: P/E %s · ROE %s%s</div>' % (
+            '#FCEBEB' if hl.get('weak') else '#EAF3DE', '#791F1F' if hl.get('weak') else '#27500A',
+            ('%.1f' % hl['pe']) if hl.get('pe') is not None else '—', ('%.1f%%' % hl['roe']) if hl.get('roe') is not None else '—',
+            (' · ' + esc(hl['why'])) if hl.get('weak') else ' · looks fine')
+    else:
+        hline = '<div class="sig" style="background:#F1EFE8;color:#5F5E5A">Company valuation not read today (screener.in) · check P/E before buying</div>'
     # matrix
     rows, best = '', None
-    if ent:
-        med = min(100.0, ent * mult_median(prem))
-        levels = sorted({round(ent, 1)} | {x for x in (10, 15, 25, 50, 100) if ent < x})
-        levels = [x for x in levels if x == round(ent, 1) or p_at_least(x, ent, prem) >= 0.01][:5]
-        ml = min(levels, key=lambda x: abs(x - med))
-        for x in levels:
-            acc = int(sh * x / 100)
-            g = N * acc * (P - M)
-            rem = N * (sh - acc) * M
-            n1, n2 = g, g - rem * risk_drop / 100
-            p = p_at_least(x, ent, prem)
-            col = '#3B6D11' if p >= 0.75 else '#639922' if p >= 0.5 else '#EF9F27' if p >= 0.25 else '#E24B4A'
-            rows += '<tr class="%s"><td>%s%s</td><td><span class="pb" style="background:%s">%s</span></td><td class="gn">%s</td><td class="%s">%s</td><td class="%s">%s</td></tr>' % (
-                'ml' if x == ml else '', ('%.1f%%' % x) if x == round(ent, 1) else '%d%%' % x, ' sure' if x == round(ent, 1) else (' likely' if x == ml else ''), col,
-                '%d%%' % round(p * 100) if p >= 0.01 else '<1%', lakh(g), 'pos' if n1 >= 0 else 'neg', lakh(n1), 'pos' if n2 >= 0 else 'neg', lakh(n2))
-            if x == ml:
-                best = (x, n1, n2)
-        mat = ('<table><colgroup><col style="width:21%%"><col style="width:15%%"><col style="width:17%%"><col><col></colgroup>'
-               '<tr><th>Accepted</th><th>Chance</th><th>Gain</th><th>Price same</th><th>Price −%d%%</th></tr>%s</table>'
-               '<div style="font-size:11px;color:#5F5E5A;margin-top:4px">Chance = probability acceptance reaches at least that level (WishCo model) · highlighted = most likely</div>' % (round(risk_drop), rows))
-    else:
-        mat = '<div style="font-size:12.5px;color:#5F5E5A">Ratio comes with the letter of offer · matrix appears then</div>'
-    # verdict
-    if lb and today <= lb and best:
-        good = (M <= bu) if bu else best[2] > 0
-        vd = ('<div class="vd" style="background:%s;color:%s"><b>%s</b>Most likely: %s if price holds, %s if it falls %d%%.</div>' % (
-            '#EAF3DE' if good else '#FAEEDA', '#27500A' if good else '#633806', ('Buy now · below %s · last day %s' % (inr(bu, 2), dm(lb))) if good else ('Wait · buy only at or below %s (last day %s)' % (inr(bu, 2) if bu else '—', dm(lb))),
-            lakh(best[1]), lakh(best[2]), round(risk_drop)))
-    elif best and op and cl and today <= cl:
-        vd = '<div class="vd" style="background:#FCEBEB;color:#791F1F"><b>Don\'t buy new · record date over</b>Holding? Tender all by %s. Most likely: %s if price holds, %s if it falls %d%%.</div>' % (
-            dm(cl), lakh(best[1]), lakh(best[2]), round(risk_drop))
-    elif not rec:
-        vd = '<div class="vd" style="background:#E6F1FB;color:#0C447C"><b>Watch</b>Record date not fixed yet · premium %.1f%% today.</div>' % prem
-    else:
-        vd = '<div class="vd" style="background:#F1EFE8;color:#5F5E5A"><b>No action</b>%s</div>' % esc(do)
+    entr = round(ent, 1) if ent else None
+    levels = sorted(({entr} if entr else set()) | {x for x in (10, 15, 25, 35, 50, 75, 100) if not ent or ent < x})
+    levels = [x for x in levels if x == entr or p_at_least(x, med, ent) >= 0.02][:6]
+    ml = min(levels, key=lambda x: abs(math.log(x) - math.log(med)))
+    for x in levels:
+        acc = int(sh * x / 100)
+        g = N * acc * (P - M)
+        rem = N * (sh - acc) * M
+        n1, n2 = g, g - rem * risk_drop / 100
+        p = p_at_least(x, med, ent)
+        col = '#3B6D11' if p >= 0.75 else '#639922' if p >= 0.5 else '#EF9F27' if p >= 0.25 else '#E24B4A'
+        rows += '<tr class="%s"><td>%s%s</td><td><span class="pb" style="background:%s">%s</span></td><td class="%s">%s</td><td class="%s">%s</td></tr>' % (
+            'ml' if x == ml else '', ('%.1f%%' % x) if x == entr else '%d%%' % x, ' sure' if x == entr else (' likely' if x == ml else ''), col,
+            '%d%%' % round(p * 100) if p >= 0.01 else '<1%', 'pos' if n1 >= 0 else 'neg', lakh(n1), 'pos' if n2 >= 0 else 'neg', lakh(n2))
+        if x == ml:
+            best = (x, n1, n2)
+    bel = ('<div style="margin-top:6px;border-radius:9px;padding:6px 9px;font-size:13px;background:%s;color:%s"><b>Break-even: %.0f%% accepted</b> (if price falls %d%%) · chance %d%%</div>' % (
+        '#EAF3DE' if pbe >= 0.6 else '#FAEEDA' if pbe >= 0.4 else '#FCEBEB', '#27500A' if pbe >= 0.6 else '#633806' if pbe >= 0.4 else '#791F1F',
+        be, round(risk_drop), round(pbe * 100))) if be < 100 else ''
+    mat = ('<table><colgroup><col style="width:24%%"><col style="width:17%%"><col><col></colgroup>'
+           '<tr><th>Accepted</th><th>Chance</th><th>Price same</th><th>Price −%d%%</th></tr>%s</table>%s'
+           '<div style="font-size:11px;color:#5F5E5A;margin-top:4px">Chance = acceptance at least that level · most likely %.0f%%%s · WishCo model on %d past buybacks (premium %.0f%%, size %s)</div>' % (
+               round(risk_drop), rows, bel, med, ' (est., ratio not out yet)' if est else '', MODEL['n'], pp,
+               ('%.2f%% of company' % b['pct']) if b.get('pct') else 'not known'))
+    # action
+    act, why = action(b, today, lb, rec, op, cl, ac, M, bu, pbe, hl, pp, be)
+    AC = {'BUY': ('#EAF3DE', '#27500A'), 'WAIT': ('#FAEEDA', '#633806'), 'AVOID': ('#FCEBEB', '#791F1F'),
+          'TENDER': ('#E6F1FB', '#0C447C'), 'NONE': ('#F1EFE8', '#5F5E5A')}
+    LB = {'BUY': 'Buy', 'WAIT': 'Wait', 'AVOID': 'Avoid', 'TENDER': 'Tender only', 'NONE': 'No action'}
+    bg, fg = AC[act]
+    tail = (' Most likely about %.0f%% accepted: %s if price holds, %s if it falls %d%%.' % (med, lakh(best[1]), lakh(best[2]), round(risk_drop))) if best and act != 'NONE' else ''
+    vd = '<div class="vd" style="background:%s;color:%s"><b>%s</b>%s%s</div>' % (bg, fg, LB[act], esc(why), tail)
+    abadge = '<span style="background:%s;color:%s;font-weight:700;font-size:13px;padding:3px 9px;border-radius:8px;white-space:nowrap">%s</span>' % (bg, fg, LB[act])
     page = ('<!doctype html><html><head><meta charset="utf-8"><style>%s</style></head><body><div class="card"><div class="wm">WishCo</div>' % CSS +
-            '<div class="hd"><div><div style="font-size:18px;font-weight:700">%s · Buyback</div><div style="font-size:12px;color:#E6F1FB">Tender offer · %d demat × %s · %s</div></div><span class="est">ESTIMATE</span></div>' % (
-                esc(re.sub(r'\s+(Ltd\.?|Limited)$', '', b['name'])), N, lakh(A), dm(today)) +
+            '<div class="hd"><div><div style="font-size:18px;font-weight:700">%s · Buyback</div><div style="font-size:12px;color:#E6F1FB">Tender offer · %d demat × %s · %s</div></div><div style="text-align:right">%s<div class="est" style="margin-top:4px">ESTIMATE</div></div></div>' % (
+                esc(re.sub(r'\s+(Ltd\.?|Limited)$', '', b['name'])), N, lakh(A), dm(today), abadge) +
             '<div class="sec" style="border-top:0"><div class="t"><span class="n">1</span>What is on offer?</div><div class="now"><div class="big"><small>Today\'s price</small><b>%s</b><small>%s</small></div>'
             '<div class="side"><div class="s" style="background:#378ADD"><small>Buyback price</small><b>%s</b></div><div class="s" style="background:#EF9F27"><small>Gap</small><b>%+.1f%%</b></div></div></div>%s</div>' % (
                 inr(M, 2), 'price on ' + dm(pd(b.get('mpDate')) or today), inr(P), prem, bubox) +
             '<div class="sec"><div class="t"><span class="n">2</span>Dates</div><div class="steps">%s</div><div class="do"><b>Do now:</b> %s</div></div>' % (steps, esc(do)) +
             '<div class="sec"><div class="t"><span class="n">3</span>How big is it?</div>%s</div>' % size +
-            '<div class="sec"><div class="t"><span class="n">4</span>Has the price already run?</div><div class="g4">%s</div>%s</div>' % (g4, sig) +
+            '<div class="sec"><div class="t"><span class="n">4</span>Has the price already run?</div><div class="g4">%s</div>%s%s</div>' % (g4, sig, hline) +
             '<div class="sec"><div class="t"><span class="n">5</span>Chance, gain and risk · %s in %d demat</div>%s</div>' % (lakh(N * sh * M), N, mat) +
-            '<div class="sec"><div class="t"><span class="n">6</span>Verdict</div>%s</div>' % vd +
+            '<div class="sec"><div class="t"><span class="n">6</span>Action</div>%s</div>' % vd +
             '<div class="ft">Small shareholder = up to ₹2 lakh on the record date · charges and tax not taken off · not investment advice</div></div></body></html>')
     if bu and can_buy:
         do = ('Buy up to %s · ' % inr(bu, 2)) + do
-    cap = '<b>%s</b> · buyback %s vs %s (%+.1f%%) · %s' % (esc(b['name']), inr(P), inr(M, 2), prem, esc(do))
-    return page, cap, (bu if can_buy else None), M
+    cap = '<b>%s · %s</b> · buyback %s vs %s (%+.1f%%) · %s' % (LB[act], esc(b['name']), inr(P), inr(M, 2), prem, esc(why))
+    return page, cap, (bu if can_buy else None), M, act, med
 
 
 def card(st, b, today, prices, syms, label=''):
@@ -331,6 +449,29 @@ def card(st, b, today, prices, syms, label=''):
 
 
 # ---------------------------------------------------------------- main
+def fetch_result(name):
+    """Small-shareholder acceptance % from ipoguru.in's buyback list, or None."""
+    try:
+        t = re.sub(r'<[^>]+>', ' ', get('https://www.ipoguru.in/buyback'))
+        t = re.sub(r'\s+', ' ', t.replace('&nbsp;', ' ').replace('&amp;', '&'))
+    except Exception as e:
+        print('bb result', e)
+        return None
+    key = re.sub(r'\b(ltd|limited|the|co|corp|corporation|of|india|and|&)\b\.?', ' ', name.lower())
+    words = [w for w in re.findall(r'[a-z]+', key) if len(w) > 2][:2]
+    if not words:
+        return None
+    for m in re.finditer(re.escape(words[0]), t.lower()):
+        seg = t[m.start(): m.start() + 260]
+        if all(w in seg.lower() for w in words):
+            r = re.search(r'Small accepted\s*([\d.]+)\s*%', seg)
+            if r:
+                return float(r.group(1))
+            if re.search(r'Waiting for acceptance', seg):
+                return None
+    return None
+
+
 def tenders(L, today):
     out = []
     for b in L:
@@ -347,6 +488,8 @@ def main():
     if not TOKEN:
         print('bbcard: TELEGRAM_BUYBACK_TOKEN not set — nothing sent')
         return
+    refit()
+    print('bbcard: model n=%d b=%s sd=%.2f' % (MODEL['n'], [round(x, 4) for x in MODEL['b']], MODEL['sd']))
     now = now_ist()
     today = now.date()
     st = load(STATE, {})
@@ -421,29 +564,64 @@ def main():
     if st.get('paused') or now.hour >= 21 or now.hour < 8:
         save(STATE, st)
         return
+    acts, ests = st.setdefault('act', {}), st.setdefault('est', {})
     for b in tenders(L, today):
-        i = b.get('id')
+        i = str(b.get('id'))
         lb, op, cl = pd(b.get('lastBuy')), pd(b.get('open')), pd(b.get('close'))
+        r = build(b, st, today, None, syms)
+        if not r:
+            continue
+        act, ests[i] = r[4], round(r[5], 1)
         due = []
         if '%s|new' % i not in st['sent']:
             due.append(('%s|new' % i, 'New tender buyback'))
+        prev = acts.get(i)
+        if prev and prev != act:
+            due.append(('%s|act|%s|%s' % (i, act, today), 'Action changed: %s → %s' % (prev.title(), act.title())))
+        acts[i] = act
         if now.hour >= 10:
-            if lb and today == lb - datetime.timedelta(days=2):
+            if lb and today == lb - datetime.timedelta(days=2) and act != 'AVOID':
                 due.append(('%s|buy' % i, 'Last chance to buy in 2 days'))
             if op and today == op:
                 due.append(('%s|open' % i, 'Tender window opens today'))
             if cl and today == cl - datetime.timedelta(days=1):
                 due.append(('%s|close' % i, 'Tender closes tomorrow'))
-        if lb and today <= lb and now.hour >= 10:
-            r = build(b, st, today, None, syms)
-            if r and r[2] and r[3] <= r[2]:
-                due.append(('%s|cheap' % i, 'Price below the buy-up-to level · buying window'))
+        if lb and today <= lb and r[2] and r[3] <= r[2] and act != 'AVOID':
+            due.append(('%s|cheap' % i, 'Price below the buy-up-to level · buying window'))
         due = [(k, e) for k, e in due if k not in st['sent']]
         if not due:
             continue
         card(st, b, today, None, syms, ' · '.join(e for _, e in due))
         for k, _ in due:
             st['sent'][k] = now.isoformat()
+    # real acceptance results -> history (sharpens the model) + one message
+    hist = load(HIST, {'rows': []})
+    have = {r.get('id') for r in hist['rows'] if r.get('id')}
+    for b in L:
+        ac = pd(b.get('accept'))
+        i = str(b.get('id'))
+        if b.get('type') != 'tender' or not ac or ac > today or (today - ac).days > 25 or i in have or '%s|result' % i in st['sent']:
+            continue
+        acc = fetch_result(b['name'])
+        if acc is None:
+            continue
+        rs = b.get('ratioS')
+        pre = None
+        sym = symbol(b['name'], syms)
+        if sym:
+            pc = price_check(history(sym), pd(b.get('record')) or today, pd(b.get('record')), None)
+            pre = pc['pre'][1] if pc and pc.get('pre') else None
+        hist['rows'].insert(0, {'id': i, 'name': b['name'], 'price': b.get('price'), 'pre': pre, 'pct': b.get('pct'), 'ent': rs,
+                                'reserved': b.get('sharesS'), 'tendered': None, 'acc': acc, 'promoters': None, 'record': b.get('record'),
+                                'src': 'ipoguru.in (auto %s)' % today})
+        save(HIST, hist)
+        e = ests.get(i)
+        msg = '📊 <b>Result · %s</b>\nSmall shareholders accepted: <b>%.2f%%</b>%s%s\nSaved to the WishCo model.' % (
+            esc(b['name']), acc, ('\nWishCo estimate was %.1f%% (%s)' % (e, 'close' if abs(math.log(max(acc, 0.1) / e)) < math.log(1.5) else 'missed')) if e else '',
+            ('\nSure ratio was %.1f%%' % (rs[0] / rs[1] * 100)) if rs else '')
+        for chat in st['chats']:
+            send(chat, msg)
+        st['sent']['%s|result' % i] = now.isoformat()
     save(STATE, st)
 
 

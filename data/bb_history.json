@@ -1,0 +1,435 @@
+{
+ "note": "Real small-shareholder acceptance of past tender buybacks (WishCo Buyback Desk model data). acc = % of tendered shares accepted. pre = price before the news.",
+ "rows": [
+  {
+   "name": "FDC",
+   "price": 500,
+   "pre": 346.45,
+   "pct": 4.84,
+   "ent": [
+    4,
+    57
+   ],
+   "reserved": 360000,
+   "tendered": 2139707,
+   "acc": 16.82,
+   "promoters": 1,
+   "record": "2026-11-13",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Jyothy Labs",
+   "price": 240,
+   "pre": 188.24,
+   "pct": 1.67,
+   "ent": [
+    43,
+    957
+   ],
+   "reserved": 1057175,
+   "tendered": 2302851,
+   "acc": 45.91,
+   "promoters": 0,
+   "record": "2026-11-11",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Genus Power",
+   "price": 312,
+   "pre": 283,
+   "pct": 1.56,
+   "ent": [
+    1,
+    25
+   ],
+   "reserved": 712500,
+   "tendered": 1237667,
+   "acc": 57.57,
+   "promoters": 0,
+   "record": "2026-10-30",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Automobile Corp of Goa",
+   "price": 2005,
+   "pre": 1652,
+   "pct": 2.38,
+   "ent": [
+    7,
+    114
+   ],
+   "reserved": 21696,
+   "tendered": 46337,
+   "acc": 46.82,
+   "promoters": 0,
+   "record": "2026-10-28",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "VRL Logistics",
+   "price": 320,
+   "pre": 272.1,
+   "pct": 5.0,
+   "ent": [
+    14,
+    99
+   ],
+   "reserved": 1312500,
+   "tendered": 3730674,
+   "acc": 35.18,
+   "promoters": 0,
+   "record": "2026-10-22",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "TCI",
+   "price": 960,
+   "pre": 864.85,
+   "pct": 2.03,
+   "ent": [
+    32,
+    257
+   ],
+   "reserved": 234375,
+   "tendered": 358736,
+   "acc": 65.33,
+   "promoters": 0,
+   "record": "2026-10-09",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Shardul Securities",
+   "price": 60,
+   "pre": 45.18,
+   "pct": 21.94,
+   "ent": [
+    16,
+    17
+   ],
+   "reserved": 2880000,
+   "tendered": 570411,
+   "acc": 100,
+   "promoters": 1,
+   "record": "2026-10-08",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "PVR INOX",
+   "price": 1450,
+   "pre": 1220.9,
+   "pct": 2.11,
+   "ent": [
+    9,
+    157
+   ],
+   "reserved": 310345,
+   "tendered": 840261,
+   "acc": 36.93,
+   "promoters": 1,
+   "record": "2026-09-04",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Gandhi Special Tubes",
+   "price": 900,
+   "pre": 936.3,
+   "pct": 7.14,
+   "ent": null,
+   "reserved": 130215,
+   "tendered": 16520,
+   "acc": 100,
+   "promoters": 1,
+   "record": "2026-08-21",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Orbit Exports",
+   "price": 250,
+   "pre": 231.6,
+   "pct": 4.16,
+   "ent": [
+    61,
+    361
+   ],
+   "reserved": 165600,
+   "tendered": 122483,
+   "acc": 100,
+   "promoters": 0,
+   "record": "2026-07-15",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Rolex Rings",
+   "price": 180,
+   "pre": 153.85,
+   "pct": 3.67,
+   "ent": [
+    26,
+    327
+   ],
+   "reserved": 1500000,
+   "tendered": 7842577,
+   "acc": 19.13,
+   "promoters": 0,
+   "record": "2026-07-03",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "TeamLease",
+   "price": 1600,
+   "pre": 1373.8,
+   "pct": 8.87,
+   "ent": [
+    14,
+    53
+   ],
+   "reserved": 223125,
+   "tendered": 424066,
+   "acc": 52.62,
+   "promoters": 1,
+   "record": "2026-07-03",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Patel Integrated",
+   "price": 20,
+   "pre": 14.69,
+   "pct": 8.62,
+   "ent": null,
+   "reserved": 810000,
+   "tendered": 5210174,
+   "acc": 15.55,
+   "promoters": 1,
+   "record": "2026-06-30",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Kajaria Ceramics",
+   "price": 1380,
+   "pre": 1202.7,
+   "pct": 1.35,
+   "ent": [
+    16,
+    127
+   ],
+   "reserved": 322500,
+   "tendered": 791351,
+   "acc": 40.75,
+   "promoters": 0,
+   "record": "2026-06-29",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Bajaj Auto",
+   "price": 12000,
+   "pre": 10046,
+   "pct": 1.68,
+   "ent": [
+    17,
+    61
+   ],
+   "reserved": 704100,
+   "tendered": 1393113,
+   "acc": 50.54,
+   "promoters": 0,
+   "record": "2026-06-24",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Cyient",
+   "price": 1125,
+   "pre": null,
+   "pct": null,
+   "ent": [
+    2,
+    19
+   ],
+   "reserved": 960000,
+   "tendered": 3840000,
+   "acc": 24.98,
+   "promoters": null,
+   "record": "2026-06-17",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Wipro",
+   "price": 250,
+   "pre": null,
+   "pct": 5.72,
+   "ent": [
+    11,
+    56
+   ],
+   "reserved": 90000000,
+   "tendered": 256167596,
+   "acc": 35.13,
+   "promoters": 1,
+   "record": "2026-06-05",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Cybertech",
+   "price": 170,
+   "pre": 136.38,
+   "pct": 2.73,
+   "ent": null,
+   "reserved": 213265,
+   "tendered": 664299,
+   "acc": 32.1,
+   "promoters": 0,
+   "record": "2026-05-29",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "CMS Info",
+   "price": 340,
+   "pre": 296.3,
+   "pct": 3.0,
+   "ent": [
+    1,
+    18
+   ],
+   "reserved": 740869,
+   "tendered": 1189823,
+   "acc": 62.27,
+   "promoters": null,
+   "record": "2026-05-22",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Garware Tech Fibres",
+   "price": 680,
+   "pre": 672.45,
+   "pct": 1.63,
+   "ent": [
+    33,
+    299
+   ],
+   "reserved": 242625,
+   "tendered": 293509,
+   "acc": 82.66,
+   "promoters": 0,
+   "record": "2026-05-20",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Onward Tech",
+   "price": 328,
+   "pre": 273.59,
+   "pct": 2.41,
+   "ent": [
+    39,
+    985
+   ],
+   "reserved": 93677,
+   "tendered": 398730,
+   "acc": 23.49,
+   "promoters": 0,
+   "record": "2026-05-18",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Sarla Fibers",
+   "price": 110,
+   "pre": 93.04,
+   "pct": 4.79,
+   "ent": null,
+   "reserved": 920400,
+   "tendered": 1546999,
+   "acc": 59.5,
+   "promoters": 0,
+   "record": "2026-05-15",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Jagsonpal",
+   "price": 250,
+   "pre": 179.24,
+   "pct": null,
+   "ent": [
+    47,
+    637
+   ],
+   "reserved": 240975,
+   "tendered": 640435,
+   "acc": 37.63,
+   "promoters": 0,
+   "record": "2026-05-04",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Windlas Biotech",
+   "price": 1000,
+   "pre": 870.8,
+   "pct": 2.23,
+   "ent": [
+    1,
+    18
+   ],
+   "reserved": 97342,
+   "tendered": 200518,
+   "acc": 48.55,
+   "promoters": 0,
+   "record": "2026-04-24",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Aurobindo",
+   "price": 1475,
+   "pre": 1333.7,
+   "pct": 0.93,
+   "ent": [
+    7,
+    61
+   ],
+   "reserved": 813560,
+   "tendered": 1131662,
+   "acc": 71.89,
+   "promoters": 1,
+   "record": "2026-04-17",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Matrimony.com",
+   "price": 655,
+   "pre": 546,
+   "pct": 4.14,
+   "ent": [
+    4,
+    45
+   ],
+   "reserved": 133970,
+   "tendered": 767602,
+   "acc": 17.45,
+   "promoters": 0,
+   "record": "2026-01-30",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Fairchem",
+   "price": 800,
+   "pre": 694.75,
+   "pct": 3.26,
+   "ent": null,
+   "reserved": 90228,
+   "tendered": 129567,
+   "acc": 69.64,
+   "promoters": 0,
+   "record": "2026-01-05",
+   "src": "ipoguru.in post-offer"
+  },
+  {
+   "name": "Zydus",
+   "price": 1260,
+   "pre": null,
+   "pct": null,
+   "ent": null,
+   "reserved": null,
+   "tendered": null,
+   "acc": 38.31,
+   "promoters": null,
+   "record": "2026-05-29",
+   "src": "ipoguru.in post-offer"
+  }
+ ]
+}
