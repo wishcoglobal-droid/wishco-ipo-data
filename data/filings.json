@@ -1,12 +1,21 @@
 {
- "updated": "07 Dec 2026, 18:01 IST",
+ "updated": "07 Dec 2026, 18:16 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 743,
+  "NSE announcements": 791,
   "NSE offer documents": 17
  },
  "log": [],
  "items": [
+  {
+   "at": "2026-12-07 18:15",
+   "company": "Veegaland Developers Limited",
+   "text": "Veegaland Developers Limited has informed the Exchange about Acquisition of land out of the net proceeds of the Initial Public Offer.",
+   "url": "https://nsearchives.nseindia.in/corporate/VEEGALAND_07122026181451_Land_Acquistion_from_IPO_Proceeds_SD.pdf",
+   "kind": "IPO",
+   "src": "NSE announcements",
+   "watch": false
+  },
   {
    "at": "2026-12-06 09:02",
    "company": "Brainbees Solutions Limited",
