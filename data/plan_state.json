@@ -106,7 +106,9 @@
   "tmctransformers|eod|2026-12-07": "2026-12-07T17:32:39.751898+05:30",
   "travelstacktech|eod|2026-12-07": "2026-12-07T17:32:39.751898+05:30",
   "socialworthtechnologiesfibe|gmp|120718": "2026-12-07T18:17:44.957952+05:30",
-  "gujaratvictoryforging|gmp|120718": "2026-12-07T18:32:54.305770+05:30"
+  "gujaratvictoryforging|gmp|120718": "2026-12-07T18:32:54.305770+05:30",
+  "lalbabaengineering|gmp|120719": "2026-12-07T19:32:48.063977+05:30",
+  "socialworthtechnologiesfibe|gmp|120719": "2026-12-07T19:32:48.063977+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -210,14 +212,14 @@
    "t": "2026-12-07T15:02:49.584027+05:30"
   },
   "lalbabaengineering": {
-   "g": 26.0,
+   "g": 22.0,
    "neg": false,
-   "t": "2026-12-07T15:02:49.584027+05:30"
+   "t": "2026-12-07T19:32:48.063977+05:30"
   },
   "socialworthtechnologiesfibe": {
-   "g": 8.5,
+   "g": 7.5,
    "neg": false,
-   "t": "2026-12-07T18:17:44.957952+05:30"
+   "t": "2026-12-07T19:32:48.063977+05:30"
   },
   "oravelstaysoyo": {
    "g": 0.9499999999999993,
