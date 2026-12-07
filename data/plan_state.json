@@ -98,7 +98,8 @@
   "lalbabaengineering|new": "2026-12-07T15:02:49.584027+05:30",
   "socialworthtechnologiesfibe|new": "2026-12-07T15:02:49.584027+05:30",
   "oravelstaysoyo|new": "2026-12-07T15:02:49.584027+05:30",
-  "socialworthtechnologiesfibe|gmp|120716": "2026-12-07T16:07:34.107262+05:30"
+  "socialworthtechnologiesfibe|gmp|120716": "2026-12-07T16:07:34.107262+05:30",
+  "milestonegears|gmp|120716": "2026-12-07T16:32:21.037341+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -112,9 +113,9 @@
    "t": "2026-12-07T15:02:49.584027+05:30"
   },
   "milestonegears": {
-   "g": 4.0,
+   "g": 5.0,
    "neg": false,
-   "t": "2026-12-05T15:14:04.541568+05:30"
+   "t": "2026-12-07T16:32:21.037341+05:30"
   },
   "motheragrifood": {
    "g": 0.0,
