@@ -672,6 +672,48 @@
     "b": 47062.0
    },
    "src": "IPO Premium at close 04 Dec 23:58"
+  },
+  {
+   "name": "Vishwas Refoils & Consumer",
+   "board": "SME",
+   "close": "2026-12-07",
+   "issue": 25.78,
+   "gp": 1.11,
+   "totx": 9.53,
+   "x": {
+    "q": 3.57,
+    "b": 7.75,
+    "s": 9.97,
+    "r": 8.6
+   },
+   "bid": 164.84,
+   "forms": {
+    "r": 2570.0,
+    "s": 299.0,
+    "b": 465.0
+   },
+   "src": "IPO Premium at close 07 Dec 17:48"
+  },
+  {
+   "name": "Encube Ethicals",
+   "board": "Mainboard",
+   "close": "2026-12-07",
+   "issue": 2830.0,
+   "gp": 35.62,
+   "totx": 85.93,
+   "x": {
+    "q": 237.95,
+    "b": 15.24,
+    "s": 41.18,
+    "r": 6.72
+   },
+   "bid": 170511.02,
+   "forms": {
+    "r": 4591083.0,
+    "s": 287151.0,
+    "b": 212529.0
+   },
+   "src": "IPO Premium at close 07 Dec 17:48"
   }
  ]
 }
