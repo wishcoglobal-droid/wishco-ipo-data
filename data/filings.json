@@ -1,8 +1,8 @@
 {
- "updated": "07 Dec 2026, 20:47 IST",
+ "updated": "07 Dec 2026, 21:02 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 1007,
+  "NSE announcements": 1011,
   "NSE offer documents": 17
  },
  "log": [],
@@ -22,6 +22,15 @@
    "text": "Matangi Rubber Limited has filled ADV for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE1DHT01017_07DEC2026.pdf",
    "kind": "Advertisement",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-07 00:00",
+   "company": "Monomark Engineering (India) Limited",
+   "text": "Monomark Engineering (India) Limited has filled PROSP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/FP_INE1WHW01011_07DEC2026.pdf",
+   "kind": "Prospectus",
    "src": "NSE offer documents",
    "watch": false
   },
