@@ -1,8 +1,8 @@
 {
- "updated": "07 Dec 2026, 06:37 IST",
+ "updated": "07 Dec 2026, 15:01 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 0,
+  "NSE announcements": 462,
   "NSE offer documents": 17
  },
  "log": [],
@@ -14,6 +14,15 @@
    "url": "https://nsearchives.nseindia.in/corporate/BRAINBEES_06122026090210_DisclosureunderReg30_Prospectus.pdf",
    "kind": "IPO",
    "src": "NSE announcements",
+   "watch": false
+  },
+  {
+   "at": "2026-12-05 00:00",
+   "company": "Doit Industries Limited",
+   "text": "Doit Industries Limited has filled DP_DRHP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/AD_IPO_8056_05122026180632.zip",
+   "kind": "DRHP",
+   "src": "NSE offer documents",
    "watch": false
   },
   {
