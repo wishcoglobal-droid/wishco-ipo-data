@@ -97,7 +97,8 @@
   "yogirajpowertech|open": "2026-12-07T15:02:49.584027+05:30",
   "lalbabaengineering|new": "2026-12-07T15:02:49.584027+05:30",
   "socialworthtechnologiesfibe|new": "2026-12-07T15:02:49.584027+05:30",
-  "oravelstaysoyo|new": "2026-12-07T15:02:49.584027+05:30"
+  "oravelstaysoyo|new": "2026-12-07T15:02:49.584027+05:30",
+  "socialworthtechnologiesfibe|gmp|120716": "2026-12-07T16:07:34.107262+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -206,9 +207,9 @@
    "t": "2026-12-07T15:02:49.584027+05:30"
   },
   "socialworthtechnologiesfibe": {
-   "g": 0.0,
-   "neg": true,
-   "t": "2026-12-07T15:02:49.584027+05:30"
+   "g": 6.0,
+   "neg": false,
+   "t": "2026-12-07T16:07:34.107262+05:30"
   },
   "oravelstaysoyo": {
    "g": 0.9499999999999993,
