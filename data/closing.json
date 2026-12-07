@@ -1,7 +1,7 @@
 {
- "updated": "07 Dec 2026, 05:07 IST",
- "updated_iso": "2026-12-07T05:07+05:30",
- "ipo_list_updated": "07 Dec 2026, 05:06 IST",
+ "updated": "07 Dec 2026, 06:38 IST",
+ "updated_iso": "2026-12-07T06:38+05:30",
+ "ipo_list_updated": "07 Dec 2026, 06:38 IST",
  "forms": 28,
  "rate": 9.0,
  "plan": "b",
@@ -19,10 +19,10 @@
    "gmp": 220.0,
    "gp": 33.4855403348554,
    "gmp_src": "IPO Premium",
-   "gmp_t": "07 Dec 2026, 05:06 IST",
+   "gmp_t": "07 Dec 2026, 06:38 IST",
    "gmp2": 220.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "7 Dec 2026, 4:48 AM IST",
+   "gmp2_t": "7 Dec 2026, 6:36 AM IST",
    "x": 2.35,
    "qib_x": 1.48,
    "qib_bid": 833.26,
@@ -85,7 +85,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-06T23:26+05:30",
+    "t": "2026-12-07T05:07+05:30",
     "gmp": 220.0,
     "net": {
      "r": 10947.347859711885,
@@ -113,10 +113,10 @@
    "gmp": 3.0,
    "gp": 3.3333333333333335,
    "gmp_src": "IPO Premium",
-   "gmp_t": "07 Dec 2026, 05:06 IST",
+   "gmp_t": "07 Dec 2026, 06:38 IST",
    "gmp2": 3.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "7 Dec 2026, 4:48 AM IST",
+   "gmp2_t": "7 Dec 2026, 6:36 AM IST",
    "x": 3.6,
    "qib_x": 1.05,
    "qib_bid": 5.01,
@@ -179,7 +179,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-06T23:26+05:30",
+    "t": "2026-12-07T05:07+05:30",
     "gmp": 3.0,
     "net": {
      "r": 20136.930339746217,
@@ -207,10 +207,10 @@
    "gmp": 14.0,
    "gp": 2.9598308668076108,
    "gmp_src": "IPO Premium",
-   "gmp_t": "07 Dec 2026, 05:06 IST",
+   "gmp_t": "07 Dec 2026, 06:38 IST",
    "gmp2": 14.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "7 Dec 2026, 4:48 AM IST",
+   "gmp2_t": "7 Dec 2026, 6:36 AM IST",
    "x": 0.08,
    "qib_x": 0.0,
    "qib_bid": 0.02,
@@ -273,7 +273,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-06T23:26+05:30",
+    "t": "2026-12-07T05:07+05:30",
     "gmp": 14.0,
     "net": {
      "r": 2898.1046431359227,
@@ -301,10 +301,10 @@
    "gmp": 0.0,
    "gp": 0.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "07 Dec 2026, 05:06 IST",
+   "gmp_t": "07 Dec 2026, 06:38 IST",
    "gmp2": 0.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "7 Dec 2026, 4:48 AM IST",
+   "gmp2_t": "7 Dec 2026, 6:36 AM IST",
    "x": 0.25,
    "qib_x": null,
    "qib_bid": null,
@@ -333,7 +333,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-06T23:26+05:30",
+    "t": "2026-12-07T05:07+05:30",
     "gmp": 0.0,
     "net": {
      "r": -6821.195514639018
@@ -357,10 +357,10 @@
    "gmp": 32.0,
    "gp": 4.984423676012461,
    "gmp_src": "IPO Premium",
-   "gmp_t": "07 Dec 2026, 05:06 IST",
+   "gmp_t": "07 Dec 2026, 06:38 IST",
    "gmp2": 32.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "7 Dec 2026, 4:48 AM IST",
+   "gmp2_t": "7 Dec 2026, 6:36 AM IST",
    "x": 0.15,
    "qib_x": 0.0,
    "qib_bid": 0.0,
@@ -423,7 +423,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-06T23:26+05:30",
+    "t": "2026-12-07T05:07+05:30",
     "gmp": 32.0,
     "net": {
      "r": 1157.7193611993994,
@@ -451,10 +451,10 @@
    "gmp": 2.5,
    "gp": 1.4285714285714286,
    "gmp_src": "IPO Premium",
-   "gmp_t": "07 Dec 2026, 05:06 IST",
+   "gmp_t": "07 Dec 2026, 06:38 IST",
    "gmp2": 2.5,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "7 Dec 2026, 4:48 AM IST",
+   "gmp2_t": "7 Dec 2026, 6:36 AM IST",
    "x": 0.15,
    "qib_x": 0.24,
    "qib_bid": 48.49,
@@ -517,7 +517,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-06T23:26+05:30",
+    "t": "2026-12-07T05:07+05:30",
     "gmp": 2.5,
     "net": {
      "r": 1700.2686732311647,
@@ -545,10 +545,10 @@
    "gmp": 0.0,
    "gp": 0.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "07 Dec 2026, 05:06 IST",
+   "gmp_t": "07 Dec 2026, 06:38 IST",
    "gmp2": 0.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "7 Dec 2026, 4:48 AM IST",
+   "gmp2_t": "7 Dec 2026, 6:36 AM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -610,7 +610,20 @@
      "amt": 1056000.0
     }
    },
-   "prev": null,
+   "prev": {
+    "t": "2026-12-07T05:07+05:30",
+    "gmp": 0.0,
+    "net": {
+     "r": -6588.974752292137,
+     "s": -10174.579489928767,
+     "b": -21611.652000520782
+    },
+    "chance": {
+     "r": 5.454999200644592,
+     "s": 4.999999999999999,
+     "b": 3.3473749491647973
+    }
+   },
    "url": "https://www.ipopremium.in/view/ipo/1464/cloud-interiors-ltd"
   },
   {
@@ -626,10 +639,10 @@
    "gmp": 17.0,
    "gp": 11.18421052631579,
    "gmp_src": "IPO Premium",
-   "gmp_t": "07 Dec 2026, 05:06 IST",
+   "gmp_t": "07 Dec 2026, 06:38 IST",
    "gmp2": 17.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "7 Dec 2026, 4:48 AM IST",
+   "gmp2_t": "7 Dec 2026, 6:36 AM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -691,7 +704,20 @@
      "amt": 1012928.0
     }
    },
-   "prev": null,
+   "prev": {
+    "t": "2026-12-07T05:07+05:30",
+    "gmp": 17.0,
+    "net": {
+     "r": 1601.8325579311386,
+     "s": 3807.3964884063867,
+     "b": 12006.524553923893
+    },
+    "chance": {
+     "r": 24.701942662522708,
+     "s": 95.62983789013347,
+     "b": 24.601704907280247
+    }
+   },
    "url": "https://www.ipopremium.in/view/ipo/1462/gujarat-victory-forging-ltd"
   },
   {
@@ -707,10 +733,10 @@
    "gmp": 2.0,
    "gp": 2.857142857142857,
    "gmp_src": "IPO Premium",
-   "gmp_t": "07 Dec 2026, 05:06 IST",
+   "gmp_t": "07 Dec 2026, 06:38 IST",
    "gmp2": 2.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "7 Dec 2026, 4:48 AM IST",
+   "gmp2_t": "7 Dec 2026, 6:36 AM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -772,7 +798,20 @@
      "amt": 1120000.0
     }
    },
-   "prev": null,
+   "prev": {
+    "t": "2026-12-07T05:07+05:30",
+    "gmp": 2.0,
+    "net": {
+     "r": 17793.20110306832,
+     "s": 19217.966154316448,
+     "b": 21903.506704035284
+    },
+    "chance": {
+     "r": 9.547976970141626,
+     "s": 12.42174806356464,
+     "b": 8.31604965856252
+    }
+   },
    "url": "https://www.ipopremium.in/view/ipo/1458/shreyas-fabtech-ltd"
   },
   {
@@ -788,10 +827,10 @@
    "gmp": 8.0,
    "gp": 9.876543209876543,
    "gmp_src": "IPO Premium",
-   "gmp_t": "07 Dec 2026, 05:06 IST",
+   "gmp_t": "07 Dec 2026, 06:38 IST",
    "gmp2": 8.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "7 Dec 2026, 4:48 AM IST",
+   "gmp2_t": "7 Dec 2026, 6:36 AM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -819,7 +858,16 @@
      "amt": 259200.0
     }
    },
-   "prev": null,
+   "prev": {
+    "t": "2026-12-07T05:07+05:30",
+    "gmp": 8.0,
+    "net": {
+     "r": 18138.729830153028
+    },
+    "chance": {
+     "r": 32.24410602856288
+    }
+   },
    "url": "https://www.ipopremium.in/view/ipo/1465/yogiraj-powertech-ltd"
   }
  ]
