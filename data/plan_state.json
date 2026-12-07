@@ -109,7 +109,10 @@
   "gujaratvictoryforging|gmp|120718": "2026-12-07T18:32:54.305770+05:30",
   "lalbabaengineering|gmp|120719": "2026-12-07T19:32:48.063977+05:30",
   "socialworthtechnologiesfibe|gmp|120719": "2026-12-07T19:32:48.063977+05:30",
-  "gujaratvictoryforging|gmp|120719": "2026-12-07T19:48:08.721795+05:30"
+  "gujaratvictoryforging|gmp|120719": "2026-12-07T19:48:08.721795+05:30",
+  "mehtahitechindustries|eve": "2026-12-07T20:03:21.355277+05:30",
+  "milestonegears|eve": "2026-12-07T20:03:21.355277+05:30",
+  "motheragrifood|eve": "2026-12-07T20:03:21.355277+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -125,12 +128,12 @@
   "milestonegears": {
    "g": 5.0,
    "neg": false,
-   "t": "2026-12-07T16:32:21.037341+05:30"
+   "t": "2026-12-07T20:03:21.355277+05:30"
   },
   "motheragrifood": {
    "g": 0.0,
    "neg": true,
-   "t": "2026-12-03T08:12:32.589408+05:30"
+   "t": "2026-12-07T20:03:21.355277+05:30"
   },
   "adityacreativeornaments": {
    "g": 0.0,
@@ -226,6 +229,11 @@
    "g": 0.9499999999999993,
    "neg": false,
    "t": "2026-12-07T15:02:49.584027+05:30"
+  },
+  "mehtahitechindustries": {
+   "g": 28.5,
+   "neg": true,
+   "t": "2026-12-07T20:03:21.355277+05:30"
   }
  },
  "offset": 684628608,
