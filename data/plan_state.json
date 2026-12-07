@@ -105,7 +105,8 @@
   "shreebalajeetapespackaging|eod|2026-12-07": "2026-12-07T17:32:39.751898+05:30",
   "tmctransformers|eod|2026-12-07": "2026-12-07T17:32:39.751898+05:30",
   "travelstacktech|eod|2026-12-07": "2026-12-07T17:32:39.751898+05:30",
-  "socialworthtechnologiesfibe|gmp|120718": "2026-12-07T18:17:44.957952+05:30"
+  "socialworthtechnologiesfibe|gmp|120718": "2026-12-07T18:17:44.957952+05:30",
+  "gujaratvictoryforging|gmp|120718": "2026-12-07T18:32:54.305770+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -189,9 +190,9 @@
    "t": "2026-12-06T14:07:31.954479+05:30"
   },
   "gujaratvictoryforging": {
-   "g": 13.0,
+   "g": 10.0,
    "neg": false,
-   "t": "2026-12-07T15:02:49.584027+05:30"
+   "t": "2026-12-07T18:32:54.305770+05:30"
   },
   "shreyasfabtech": {
    "g": 3.0,
