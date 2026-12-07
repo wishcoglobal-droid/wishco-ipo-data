@@ -1,8 +1,8 @@
 {
- "updated": "07 Dec 2026, 20:17 IST",
+ "updated": "07 Dec 2026, 20:32 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 988,
+  "NSE announcements": 1001,
   "NSE offer documents": 17
  },
  "log": [],
@@ -14,6 +14,15 @@
    "url": "https://nsearchives.nseindia.in/corporate/VEEGALAND_07122026181451_Land_Acquistion_from_IPO_Proceeds_SD.pdf",
    "kind": "IPO",
    "src": "NSE announcements",
+   "watch": false
+  },
+  {
+   "at": "2026-12-07 00:00",
+   "company": "Matangi Rubber Limited",
+   "text": "Matangi Rubber Limited has filled ADV for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/ADV_INE1DHT01017_07DEC2026.pdf",
+   "kind": "Advertisement",
+   "src": "NSE offer documents",
    "watch": false
   },
   {
