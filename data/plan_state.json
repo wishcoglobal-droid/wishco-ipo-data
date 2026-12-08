@@ -130,7 +130,8 @@
   "tmctransformers|gmp|120813": "2026-12-08T13:19:38.833689+05:30",
   "gujaratvictoryforging|gmp|120813": "2026-12-08T13:19:38.833689+05:30",
   "incredholdings|gmp|120813": "2026-12-08T13:19:38.833689+05:30",
-  "govindahnutrition|new": "2026-12-08T13:19:38.833689+05:30"
+  "govindahnutrition|new": "2026-12-08T13:19:38.833689+05:30",
+  "atombergtechnologies|gmp|120813": "2026-12-08T13:34:31.650331+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -254,9 +255,9 @@
    "t": "2026-12-08T11:56:30.957193+05:30"
   },
   "atombergtechnologies": {
-   "g": 16.25,
+   "g": 23.0,
    "neg": false,
-   "t": "2026-12-08T11:56:30.957193+05:30"
+   "t": "2026-12-08T13:34:31.650331+05:30"
   },
   "govindahnutrition": {
    "g": 0.0,
