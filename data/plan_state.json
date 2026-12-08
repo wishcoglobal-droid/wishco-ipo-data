@@ -148,7 +148,8 @@
   "shreyasfabtech|eod|2026-12-08": "2026-12-08T17:32:36.128517+05:30",
   "yogirajpowertech|eod|2026-12-08": "2026-12-08T17:32:36.128517+05:30",
   "lalbabaengineering|gmp|120817": "2026-12-08T17:32:36.128517+05:30",
-  "atombergtechnologies|gmp|120817": "2026-12-08T17:32:36.128517+05:30"
+  "atombergtechnologies|gmp|120817": "2026-12-08T17:32:36.128517+05:30",
+  "lalbabaengineering|gmp|120818": "2026-12-08T18:33:17.437229+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -252,9 +253,9 @@
    "t": "2026-12-08T17:32:36.128517+05:30"
   },
   "lalbabaengineering": {
-   "g": 36.0,
+   "g": 43.0,
    "neg": false,
-   "t": "2026-12-08T17:32:36.128517+05:30"
+   "t": "2026-12-08T18:33:17.437229+05:30"
   },
   "socialworthtechnologiesfibe": {
    "g": 7.5,
