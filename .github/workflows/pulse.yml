@@ -32,6 +32,7 @@ jobs:
             h=$((10#$(TZ=Asia/Kolkata date +%H%M))); dow=$(TZ=Asia/Kolkata date +%u)
             if [ "$h" -ge 2330 ] || [ "$h" -lt 630 ]; then sleep 600; continue; fi   # night: wait (hourly timer covers the night)
             gh api -X POST "repos/$REPO/actions/workflows/data.yml/dispatches" -f ref=main && echo "$(TZ=Asia/Kolkata date +%H:%M) data job started" || echo "start failed"
+            if [ "$dow" -le 5 ] && [ "$h" -ge 845 ] && [ "$h" -le 930 ]; then gh api -X POST "repos/$REPO/actions/workflows/listwatch.yml/dispatches" -f ref=main && echo "listing watch started" || true; fi   # owner 8 Dec 2026 (TEST)
             if [ "$dow" -le 5 ] && [ "$h" -ge 915 ] && [ "$h" -le 1730 ]; then sleep 300; else sleep 900; fi
           done
           gh api -X POST "repos/$REPO/actions/workflows/pulse.yml/dispatches" -f ref=main

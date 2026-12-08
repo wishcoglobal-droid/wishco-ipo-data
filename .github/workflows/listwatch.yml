@@ -1,0 +1,49 @@
+name: IPO Listing Watch (TEST)
+# Owner 8 Dec 2026: watch Mainboard + SME IPOs on their listing day (pre-open 09:00-09:45, then live till 15:30)
+# and send Telegram cards with one action line each.  Exits at once on days with no listing.
+# Started by the pulse keeper 08:45-09:30 IST on weekdays; GitHub's own timer is only a back-up.
+on:
+  schedule:
+    - cron: '15 3 * * 1-5'    # 08:45 IST back-up
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: listwatch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Watch today's listings
+        id: w
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          DHAN_CLIENT_ID: ${{ secrets.DHAN_CLIENT_ID }}
+          DHAN_ACCESS_TOKEN: ${{ secrets.DHAN_ACCESS_TOKEN }}
+        run: |
+          set +e
+          python engine/listwatch.py; rc=$?
+          echo "rc=$rc" >> $GITHUB_OUTPUT
+          exit 0
+      - name: Save readings
+        run: |
+          git config user.name "ipo-desk-bot"
+          git config user.email "ipo-desk-bot@users.noreply.github.com"
+          git add data/listwatch 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -q -m "listing watch $(TZ=Asia/Kolkata date '+%d %b %H:%M')"
+          for n in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q && break; sleep 5; done
+      - name: Hand over to a fresh run (6-hour limit)
+        if: steps.w.outputs.rc == '2'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/listwatch.yml/dispatches" -f ref=main
