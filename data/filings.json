@@ -1,12 +1,21 @@
 {
- "updated": "08 Dec 2026, 11:55 IST",
+ "updated": "08 Dec 2026, 13:18 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 472,
+  "NSE announcements": 712,
   "NSE offer documents": 17
  },
  "log": [],
  "items": [
+  {
+   "at": "2026-12-08 12:05",
+   "company": "Brainbees Solutions Limited",
+   "text": "Brainbees Solutions Limited has informed the Exchange about sale of stake by the Company through participation in the Offer for Sale in the Initial Public Offering of its subsidiary, Swara Baby Products Limited.",
+   "url": "https://nsearchives.nseindia.in/corporate/BRAINBEES_08122026120445_DisclosureunderReg30_SaleofStake.pdf",
+   "kind": "IPO",
+   "src": "NSE announcements",
+   "watch": false
+  },
   {
    "at": "2026-12-07 18:15",
    "company": "Veegaland Developers Limited",
