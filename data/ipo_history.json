@@ -714,6 +714,90 @@
     "b": 212529.0
    },
    "src": "IPO Premium at close 07 Dec 17:48"
+  },
+  {
+   "name": "Travelstack Tech",
+   "board": "Mainboard",
+   "close": "2026-12-08",
+   "issue": 662.65,
+   "gp": 0.0,
+   "totx": 0.95,
+   "x": {
+    "q": 1.42,
+    "b": 0.02,
+    "s": 0.13,
+    "r": 0.41
+   },
+   "bid": 347.96,
+   "forms": {
+    "r": 18378.0,
+    "s": 207.0,
+    "b": 49.0
+   },
+   "src": "IPO Premium at close 08 Dec 17:47"
+  },
+  {
+   "name": "Integris Medtech",
+   "board": "Mainboard",
+   "close": "2026-12-08",
+   "issue": 1112.6,
+   "gp": 0.85,
+   "totx": 1.97,
+   "x": {
+    "q": 1.52,
+    "b": 0.5,
+    "s": 3.01,
+    "r": 1.61
+   },
+   "bid": 1205.69,
+   "forms": {
+    "r": 122424.0,
+    "s": 8149.0,
+    "b": 2698.0
+   },
+   "src": "IPO Premium at close 08 Dec 17:47"
+  },
+  {
+   "name": "Tmc Transformers (India)",
+   "board": "Mainboard",
+   "close": "2026-12-08",
+   "issue": 550.0,
+   "gp": 0.7,
+   "totx": 3.49,
+   "x": {
+    "q": 1.98,
+    "b": 1.12,
+    "s": 4.71,
+    "r": 4.36
+   },
+   "bid": 1059.47,
+   "forms": {
+    "r": 161717.0,
+    "s": 6237.0,
+    "b": 2972.0
+   },
+   "src": "IPO Premium at close 08 Dec 17:47"
+  },
+  {
+   "name": "Shree Balajee Tapes & Packaging",
+   "board": "SME",
+   "close": "2026-12-08",
+   "issue": 16.54,
+   "gp": 0.0,
+   "totx": 2.66,
+   "x": {
+    "q": null,
+    "b": null,
+    "s": null,
+    "r": 4.59
+   },
+   "bid": 41.75,
+   "forms": {
+    "r": 1323.0,
+    "s": null,
+    "b": null
+   },
+   "src": "IPO Premium at close 08 Dec 17:47"
   }
  ]
 }
