@@ -149,7 +149,9 @@
   "yogirajpowertech|eod|2026-12-08": "2026-12-08T17:32:36.128517+05:30",
   "lalbabaengineering|gmp|120817": "2026-12-08T17:32:36.128517+05:30",
   "atombergtechnologies|gmp|120817": "2026-12-08T17:32:36.128517+05:30",
-  "lalbabaengineering|gmp|120818": "2026-12-08T18:33:17.437229+05:30"
+  "lalbabaengineering|gmp|120818": "2026-12-08T18:33:17.437229+05:30",
+  "milestonegears|anchor": "2026-12-08T19:03:00.703422+05:30",
+  "motheragrifood|anchor": "2026-12-08T19:03:00.703422+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -165,12 +167,12 @@
   "milestonegears": {
    "g": 5.0,
    "neg": false,
-   "t": "2026-12-08T11:56:30.957193+05:30"
+   "t": "2026-12-08T19:03:00.703422+05:30"
   },
   "motheragrifood": {
    "g": 0.0,
    "neg": true,
-   "t": "2026-12-08T11:56:30.957193+05:30"
+   "t": "2026-12-08T19:03:00.703422+05:30"
   },
   "adityacreativeornaments": {
    "g": 0.0,
