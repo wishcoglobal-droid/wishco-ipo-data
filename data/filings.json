@@ -1,8 +1,8 @@
 {
- "updated": "08 Dec 2026, 20:32 IST",
+ "updated": "08 Dec 2026, 20:47 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 1474,
+  "NSE announcements": 1480,
   "NSE offer documents": 16
  },
  "log": [],
@@ -31,6 +31,15 @@
    "text": "Swara Baby Products Limited has filled ADV for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE1CDT01026_08DEC2026.pdf",
    "kind": "Advertisement",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-08 00:00",
+   "company": "Encube Ethicals Limited",
+   "text": "Encube Ethicals Limited has filled PROSP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/FP_INE302V01026_08DEC2026.pdf",
+   "kind": "Prospectus",
    "src": "NSE offer documents",
    "watch": false
   },
