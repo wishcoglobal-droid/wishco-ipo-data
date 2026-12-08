@@ -44,7 +44,7 @@ def record(ipos, now):
         if not apps and not sub:
             continue
         P = i.get('high') or i.get('low')
-        gp = ((i['gmp'] - P) / P * 100) if (i.get('gmp') is not None and P) else None
+        gp = (i['gmp'] / P * 100) if (i.get('gmp') is not None and P) else None
         H['ipos'].append({'name': PC.A.short_name(i['name']), 'board': i.get('board') or 'Mainboard', 'close': C.isoformat(),
                           'issue': (i.get('det') or {}).get('issue_cr'), 'gp': round(gp, 2) if gp is not None else None,
                           'totx': (sub.get('t') or (None, None, None))[2],

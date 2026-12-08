@@ -37,7 +37,7 @@ def gather(now):
     for i in L:
         det = PC.parse_detail(i['url']) if i.get('url') else {}
         P = i.get('high') or i.get('low')
-        g = (i['gmp'] - P) if (i.get('gmp') is not None and P) else None
+        g = i.get('gmp')
         post = det.get('post')
         rows.append({'i': i, 'name': A.short_name(i['name']), 'sme': i.get('board') == 'SME', 'open': PC.pdate(i.get('open')),
                      'close': PC.pdate(i.get('close')), 'refund': det.get('refund') or refund_of(i), 'gp': (g / P * 100) if (g is not None and P) else None,

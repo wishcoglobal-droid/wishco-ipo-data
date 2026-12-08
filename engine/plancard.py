@@ -269,7 +269,7 @@ def market_trend():
 def work(i, det, st, now):
     """All card figures for one IPO."""
     P = i.get('high') or i.get('low')
-    gmp = (i.get('gmp') - P) if (i.get('gmp') is not None and P) else None
+    gmp = i.get('gmp')   # premium ₹ (ipos.py, 8 Dec 2026)
     gp = (gmp / P * 100) if (gmp is not None and P) else 0.0
     sme = i.get('board') == 'SME'
     mins = (i.get('det') or {}).get('mins') or {}
@@ -682,7 +682,7 @@ def main():
         # GMP move 10%+ or net after interest turning negative, max once an hour
         last = st['gmp'].get(c)
         P = i.get('high')
-        g = (i['gmp'] - P) if (i.get('gmp') is not None and P) else None
+        g = i.get('gmp')
         if not todo and last and g is not None and last.get('g') is not None and pdate(i.get('close')) and now.date() <= pdate(i.get('close')):
             moved = abs(g - last['g']) >= max(1.0, abs(last['g']) * 0.10)
             age = (now - datetime.datetime.fromisoformat(last['t'])).total_seconds()
