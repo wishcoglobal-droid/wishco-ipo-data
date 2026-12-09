@@ -29,7 +29,7 @@ CATS = [('r', 'Retail', '#1D9E75'), ('s', 'S-HNI', '#7F77DD'), ('b', 'B-HNI', '#
 MENU = [('market', 'IPO market today (one card)'), ('open', 'Planning cards of all open IPOs'), ('closing', 'IPOs closing today'),
         ('coming', 'Coming IPOs: dates, GMP, issue, OFS'), ('refunds', 'Refund calendar and money coming back'),
         ('ipo', 'Card of one IPO: /ipo name'), ('plan', 'My plan: /plan bhni | shni | retail'), ('forms', 'Number of applications: /forms 28'),
-        ('rate', 'Bank interest % a year: /rate 9'), ('pause', 'Stop cards for now'), ('resume', 'Start cards again'), ('help', 'All commands and settings')]
+        ('rate', 'Bank interest % a year: /rate 9'), ('ofs', 'Exchange OFS cards: open / coming, /ofs name'), ('ofsdemat', 'OFS demat accounts: /ofsdemat 28'), ('pause', 'Stop cards for now'), ('resume', 'Start cards again'), ('help', 'All commands and settings')]
 PLAN_KEY = {'retail': 'r', 'individual': 'r', 'shni': 's', 's-hni': 's', 'bhni': 'b', 'b-hni': 'b'}
 
 # allotment chance, mainboard (doc 03): ln(apps x) = a + b1*GMP% + b2*max(GMP%-5,0) + c*ln(issue cr), 74 IPOs
@@ -556,6 +556,9 @@ def commands(st, now, ipos, anchors):
                     lines.append('🟢 <b>%s %s</b> · %s%s' % (d.strftime('%a'), dmy(d), ', '.join(esc(r['name']) for r in days[d]),
                                                        (' · ≈ %s back' % marketcard.crs(back)) if back else ''))
             A.send(chat, '\n\n'.join(lines) if cmd == '/coming' else '\n'.join(lines), parse='HTML')
+        elif cmd in ('/ofs', '/ofsdemat'):
+            import ofscard   # exchange OFS (owner 9 Dec 2026)
+            ofscard.on_command(chat, cmd, arg, now)
         elif cmd == '/pause':
             st['paused'] = True
             A.send(chat, '⏸ IPO planning cards paused. /resume to start again.')
@@ -573,7 +576,7 @@ def commands(st, now, ipos, anchors):
         else:
             A.send(chat, 'WishCo IPO Desk bot\n/market — IPO market today\n/open — cards of all open IPOs\n/closing — IPOs closing today\n'
                          '/coming — coming IPOs list\n/refunds — refund calendar\n/forms 28 — number of applications\n/plan bhni | shni | retail — my plan (★)\n'
-                         '/rate 9 — bank interest %% a year\n/ipo name — card now\n/market — IPO market today\n/pause · /resume\nNow: %d forms · plan %s · %g%% · %s' % (
+                         '/rate 9 — bank interest %% a year\n/ipo name — card now\n/ofs — exchange OFS cards · /ofs name · /ofsdemat 28\n/market — IPO market today\n/pause · /resume\nNow: %d forms · plan %s · %g%% · %s' % (
                              st['forms'], dict((k, l) for k, l, _ in CATS)[st['plan']], st['rate'], 'paused' if st.get('paused') else 'on'))
 
 
@@ -620,10 +623,10 @@ def main():
         return
     ipos = load(os.path.join(D, 'ipos.json'), {})
     anchors = load(os.path.join(D, 'anchors.json'), {})
-    if st.get('menu') != 2:
+    if st.get('menu') != 3:   # 3 = OFS commands added (9 Dec 2026)
         A.tg('setMyCommands', commands=[{'command': c, 'description': d} for c, d in MENU])
         A.tg('setChatMenuButton', menu_button={'type': 'commands'})
-        st['menu'] = 2
+        st['menu'] = 3
     commands(st, now, ipos, anchors)
     try:
         import history
