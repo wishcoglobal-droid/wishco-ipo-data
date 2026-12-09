@@ -1,12 +1,21 @@
 {
- "updated": "09 Dec 2026, 17:49 IST",
+ "updated": "09 Dec 2026, 17:54 IST",
  "src": "nseindia.com RSS",
- "feed_items": {},
- "log": [
-  "NSE announcements: HTTP Error 403: Forbidden",
-  "NSE offer documents: HTTP Error 403: Forbidden"
- ],
+ "feed_items": {
+  "NSE announcements": 1021,
+  "NSE offer documents": 16
+ },
+ "log": [],
  "items": [
+  {
+   "at": "2026-12-09 00:00",
+   "company": "Integris Medtech Limited",
+   "text": "Integris Medtech Limited has filled PROSP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/FP_INE05GT01023_09DEC2026.pdf",
+   "kind": "Prospectus",
+   "src": "NSE offer documents",
+   "watch": false
+  },
   {
    "at": "2026-12-08 12:05",
    "company": "Brainbees Solutions Limited",
