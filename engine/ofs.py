@@ -16,6 +16,7 @@ import json, os, re, sys, datetime, urllib.parse
 sys.path.insert(0, os.path.dirname(__file__))
 from common import get, rows, num, now_ist, load, save, stamp
 import ofs_seed
+import ofsdisc   # retail discount from the OFS notice (owner 9 Dec 2026)
 
 D = os.path.join(os.path.dirname(__file__), '..', 'data')
 OUT = os.path.join(D, 'ofs.json')
@@ -188,7 +189,12 @@ def main():
             for k, v in r.items():
                 R[r['id']].setdefault(k, v)
     # Zerodha notices
+    pages = {}
     for url, yr in zerodha_pages(now):
+        try:
+            pages[url] = get(url)
+        except Exception:
+            pass
         for sc, z in zerodha_rows(url, yr).items():
             T = z.get('T') or z.get('T1')
             if not T:
@@ -220,6 +226,11 @@ def main():
     L = sorted(R.values(), key=lambda r: (r.get('T') or '', r['id']))
     for r in L:
         r['status'] = status(r, today)
+    for r in L:
+        try:
+            ofsdisc.check(r, today, pday, pages)
+        except Exception as e:
+            print('ofs: discount check failed', r['id'], e)
     out = {'updated': stamp(), 'count': len(L), 'ofs': L}
     save(OUT, out)
     os.makedirs(D, exist_ok=True)

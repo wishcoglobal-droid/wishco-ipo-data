@@ -37,7 +37,7 @@ jobs:
       - name: Closing-day live data for the prototype (TEST, owner 5 Dec 2026)
         run: python engine/closing.py || true
       - name: Picture tool for alert cards
-        run: pip install -q pillow || true
+        run: pip install -q pillow pypdf || true
       - name: Telegram alerts
         if: false  # Telegram OFF on owner's order, 3 Dec 2026
         env:

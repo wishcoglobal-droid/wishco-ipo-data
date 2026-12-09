@@ -254,6 +254,9 @@ def due(r, now):
         out.append((r['id'] + '|eve', 'Retail bids tomorrow'))
     if T1 and today == T1 and t >= '08:30':
         out.append((r['id'] + '|t1', 'Retail bids today'))
+    if r.get('rdisc_found'):   # seller's notice gives retail a discount (owner 9 Dec 2026)
+        d = str(r['rdisc'])
+        out.append((r['id'] + '|disc', 'Retail discount %s found' % (d if d.endswith('%') else '₹' + d)))
     if T1 and today == T1 and t >= '15:45':
         out.append((r['id'] + '|closed', 'closed'))
     return out
