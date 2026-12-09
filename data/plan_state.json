@@ -183,7 +183,9 @@
   "lalbabaengineering|gmp|120918": "2026-12-09T18:40:32.599339+05:30",
   "adityacreativeornaments|anchor": "2026-12-09T19:10:17.732378+05:30",
   "incredholdings|anchor": "2026-12-09T19:10:17.732378+05:30",
-  "veritasfinance|anchor": "2026-12-09T19:10:17.732378+05:30"
+  "veritasfinance|anchor": "2026-12-09T19:10:17.732378+05:30",
+  "lalbabaengineering|eve": "2026-12-09T20:10:43.790284+05:30",
+  "socialworthtechnologiesfibe|eve": "2026-12-09T20:10:43.790284+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -287,14 +289,14 @@
    "t": "2026-12-09T11:38:28.915986+05:30"
   },
   "lalbabaengineering": {
-   "g": 66.0,
+   "g": 70.0,
    "neg": false,
-   "t": "2026-12-09T18:40:32.599339+05:30"
+   "t": "2026-12-09T20:10:43.790284+05:30"
   },
   "socialworthtechnologiesfibe": {
-   "g": 7.5,
+   "g": 7.0,
    "neg": false,
-   "t": "2026-12-07T19:32:48.063977+05:30"
+   "t": "2026-12-09T20:10:43.790284+05:30"
   },
   "oravelstaysoyo": {
    "g": 0.9499999999999993,
