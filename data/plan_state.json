@@ -157,7 +157,8 @@
   "sobofilmsholdings|eve": "2026-12-08T20:03:11.149546+05:30",
   "veritasfinance|eve": "2026-12-08T20:03:11.149546+05:30",
   "cloudinteriors|gmp|120820": "2026-12-08T20:33:13.402683+05:30",
-  "lalbabaengineering|gmp|120820": "2026-12-08T20:33:13.402683+05:30"
+  "lalbabaengineering|gmp|120820": "2026-12-08T20:33:13.402683+05:30",
+  "atombergtechnologies|gmp|120908": "2026-12-09T08:07:14.335165+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -281,9 +282,9 @@
    "t": "2026-12-08T11:56:30.957193+05:30"
   },
   "atombergtechnologies": {
-   "g": 22.0,
+   "g": 26.5,
    "neg": false,
-   "t": "2026-12-08T17:32:36.128517+05:30"
+   "t": "2026-12-09T08:07:14.335165+05:30"
   },
   "govindahnutrition": {
    "g": 0.0,
