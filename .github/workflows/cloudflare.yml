@@ -37,10 +37,32 @@ jobs:
               "https://api.cloudflare.com/client/v4/accounts/$CF_ACC/pages/projects" \
               -d "{\"name\":\"$PROJECT\",\"production_branch\":\"main\"}" | jq -c '{ok:.success,err:.errors,sub:.result.subdomain}' | tee -a $GITHUB_STEP_SUMMARY
           else echo "- project exists: $(echo "$r" | jq -r .result.subdomain)" | tee -a $GITHUB_STEP_SUMMARY; fi
+      - name: Lock the app with Cloudflare Access (email code, owner 9 Dec 2026)
+        id: lock
+        run: |
+          # The app holds private data (demat PANs), so it is deployed only behind an Access login.
+          api(){ curl -s -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" "$@"; }
+          B=https://api.cloudflare.com/client/v4/accounts/$CF_ACC/access
+          L=$(api "$B/apps")
+          if [ "$(echo "$L" | jq -r .success)" != "true" ]; then
+            echo "- access: NOT AVAILABLE ($(echo "$L" | jq -c .errors)) -> app not deployed, placeholder only" | tee -a $GITHUB_STEP_SUMMARY
+            echo "locked=no" >> $GITHUB_OUTPUT; exit 0; fi
+          ID=$(echo "$L" | jq -r '.result[] | select(.domain=="wishco-ipo-desk.pages.dev") | .id' | head -1)
+          if [ -z "$ID" ]; then
+            R=$(api -X POST "$B/apps" -d '{"name":"WishCo IPO Desk","type":"self_hosted","domain":"wishco-ipo-desk.pages.dev",
+              "self_hosted_domains":["wishco-ipo-desk.pages.dev","*.wishco-ipo-desk.pages.dev"],"session_duration":"720h",
+              "policies":[{"name":"Owner email","decision":"allow","include":[{"email":{"email":"wishcoglobal@gmail.com"}}]}]}')
+            echo "- access app made: $(echo "$R" | jq -c '{ok:.success,err:.errors}')" | tee -a $GITHUB_STEP_SUMMARY
+            ID=$(echo "$R" | jq -r '.result.id // empty'); fi
+          [ -n "$ID" ] && echo "locked=yes" >> $GITHUB_OUTPUT || echo "locked=no" >> $GITHUB_OUTPUT
+          echo "- access app: ${ID:-none}" | tee -a $GITHUB_STEP_SUMMARY
       - name: Deploy TEST
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
+          if [ "${{ steps.lock.outputs.locked }}" != "yes" ] && [ -f cf/site/app.html ]; then
+            mkdir -p /tmp/pub && cp cf/site/index.html cf/site/closing.html /tmp/pub/ && rm -rf cf/site && mv /tmp/pub cf/site
+            echo "- app.html held back: no Access lock" | tee -a $GITHUB_STEP_SUMMARY; fi
           npx -y wrangler@3 pages deploy cf/site --project-name "$PROJECT" --branch test --commit-dirty=true 2>&1 | tee out.txt
           echo "- deploy: $(grep -o 'https://[^ ]*pages.dev' out.txt | tail -1)" | tee -a $GITHUB_STEP_SUMMARY
