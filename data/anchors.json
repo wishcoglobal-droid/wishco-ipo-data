@@ -1,7 +1,7 @@
 {
- "updated": "09 Dec 2026, 17:34 IST",
+ "updated": "09 Dec 2026, 17:49 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 6,
+ "reads": 16,
  "log": [],
  "ipos": {
   "3247": {
@@ -4470,7 +4470,7 @@
    "board": "SME",
    "key": "shreebalajeetapespackaging",
    "url": "https://www.chittorgarh.com/ipo_subscription/shree-balajee-tapes-packaging-ipo/3232/",
-   "t": 1796816680,
+   "t": 1796818792,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "found": false
@@ -4588,7 +4588,7 @@
    "board": "SME",
    "key": "cloudinteriors",
    "url": "https://www.chittorgarh.com/ipo_subscription/cloud-interiors-ipo/3146/",
-   "t": 1796816680,
+   "t": 1796818792,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "found": false
@@ -4600,7 +4600,7 @@
    "board": "SME",
    "key": "yogirajpowertech",
    "url": "https://www.chittorgarh.com/ipo_subscription/yogiraj-powertech-ipo/2996/",
-   "t": 1796816680,
+   "t": 1796818792,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "found": false
@@ -5315,7 +5315,7 @@
    "board": "SME",
    "key": "sobofilmsholdings",
    "url": "https://www.chittorgarh.com/ipo_subscription/sobo-films-holdings-ipo/2717/",
-   "t": 1796816680,
+   "t": 1796818792,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "found": false
@@ -5516,7 +5516,7 @@
    "board": "Mainboard",
    "key": "socialworthtechnologies",
    "url": "https://www.chittorgarh.com/ipo_subscription/social-worth-technologies-ipo/3164/",
-   "t": 1796816680,
+   "t": 1796818792,
    "open": "2026-12-10",
    "close": "2026-12-14",
    "found": false
@@ -5528,7 +5528,7 @@
    "board": "Mainboard",
    "key": "lalbabaengineering",
    "url": "https://www.chittorgarh.com/ipo_subscription/lalbaba-engineering-ipo/2660/",
-   "t": 1796816680,
+   "t": 1796818792,
    "open": "2026-12-10",
    "close": "2026-12-14",
    "found": false
@@ -5540,7 +5540,7 @@
    "board": "Mainboard",
    "key": "atombergtechnologies",
    "url": "https://www.chittorgarh.com/ipo_subscription/atomberg-technologies-ipo/3227/",
-   "t": 1796816680,
+   "t": 1796818792,
    "open": "2026-12-11",
    "close": "2026-12-15",
    "found": false
@@ -5552,7 +5552,7 @@
    "board": "Mainboard",
    "key": "oravelstaysoyo",
    "url": "https://www.chittorgarh.com/ipo_subscription/oyo-ipo/2843/",
-   "t": 1796816680,
+   "t": 1796818792,
    "open": "2026-12-11",
    "close": "2026-12-15",
    "found": false
@@ -5564,7 +5564,7 @@
    "board": "SME",
    "key": "govindahnutrition",
    "url": "https://www.chittorgarh.com/ipo_subscription/govindah-nutrition-ipo/2744/",
-   "t": 1796816975,
+   "t": 1796818792,
    "open": "2026-12-11",
    "close": "2026-12-15",
    "found": false
@@ -5576,77 +5576,77 @@
    "board": "Mainboard",
    "key": "svatantramicrofin",
    "url": "https://www.chittorgarh.com/ipo_subscription/svatantra-microfin-ipo/3220/",
-   "t": 1796816680,
+   "t": 1796818792,
    "found": false
   },
-  "3216": {
-   "slug": "tna-solutions-ipo",
-   "id": "3216",
-   "name": "TNA Solutions",
+  "3194": {
+   "slug": "omara-ventures-india-ipo",
+   "id": "3194",
+   "name": "Omara Ventures India",
    "board": "SME",
-   "key": "tnasolutions",
-   "url": "https://www.chittorgarh.com/ipo_subscription/tna-solutions-ipo/3216/",
-   "t": 1796817881,
-   "open": "2026-09-30",
-   "close": "2026-10-06",
-   "found": false
-  },
-  "3138": {
-   "slug": "rkfashion-accessories-ipo",
-   "id": "3138",
-   "name": "R.K.Fashion Accessories",
-   "board": "SME",
-   "key": "rkfashionaccessories",
-   "url": "https://www.chittorgarh.com/ipo_subscription/rkfashion-accessories-ipo/3138/",
-   "t": 1796817881,
-   "open": "2026-10-05",
-   "close": "2026-10-07",
-   "found": false
-  },
-  "3086": {
-   "slug": "sollfege-smart-electronics-ipo",
-   "id": "3086",
-   "name": "Sollfege Smart Electronics",
-   "board": "SME",
-   "key": "sollfegesmartelectronics",
-   "url": "https://www.chittorgarh.com/ipo_subscription/sollfege-smart-electronics-ipo/3086/",
-   "t": 1796817881,
+   "key": "omaraventures",
+   "url": "https://www.chittorgarh.com/ipo_subscription/omara-ventures-india-ipo/3194/",
+   "t": 1796818792,
    "open": "2026-09-30",
    "close": "2026-10-05",
    "found": false
   },
-  "3006": {
-   "slug": "eventions-ipo",
-   "id": "3006",
-   "name": "Eventions",
+  "3180": {
+   "slug": "vaibhav-vyapaar-ipo",
+   "id": "3180",
+   "name": "Vaibhav Vyapaar",
    "board": "SME",
-   "key": "eventions",
-   "url": "https://www.chittorgarh.com/ipo_subscription/eventions-ipo/3006/",
-   "t": 1796817881,
-   "open": "2026-09-30",
-   "close": "2026-10-05",
+   "key": "vaibhavvyapaar",
+   "url": "https://www.chittorgarh.com/ipo_subscription/vaibhav-vyapaar-ipo/3180/",
+   "t": 1796818792,
+   "open": "2026-10-13",
+   "close": "2026-10-15",
    "found": false
   },
-  "2748": {
-   "slug": "acme-india-industries-ipo",
-   "id": "2748",
-   "name": "Acme India Industries",
+  "2966": {
+   "slug": "shellz-india-ipo",
+   "id": "2966",
+   "name": "Shellz India",
    "board": "SME",
-   "key": "acmeindustries",
-   "url": "https://www.chittorgarh.com/ipo_subscription/acme-india-industries-ipo/2748/",
-   "t": 1796817881,
+   "key": "shellz",
+   "url": "https://www.chittorgarh.com/ipo_subscription/shellz-india-ipo/2966/",
+   "t": 1796818792,
+   "open": "2026-10-15",
+   "close": "2026-10-19",
+   "found": false
+  },
+  "2959": {
+   "slug": "ravita-engineering-services-ipo",
+   "id": "2959",
+   "name": "Ravita Engineering Services",
+   "board": "SME",
+   "key": "ravitaengineeringservices",
+   "url": "https://www.chittorgarh.com/ipo_subscription/ravita-engineering-services-ipo/2959/",
+   "t": 1796818792,
+   "open": "2026-10-14",
+   "close": "2026-10-16",
+   "found": false
+  },
+  "2743": {
+   "slug": "paramount-syntex-ipo",
+   "id": "2743",
+   "name": "Paramount Syntex",
+   "board": "SME",
+   "key": "paramountsyntex",
+   "url": "https://www.chittorgarh.com/ipo_subscription/paramount-syntex-ipo/2743/",
+   "t": 1796818792,
    "open": "2026-09-30",
    "close": "2026-10-06",
    "found": false
   },
-  "2424": {
-   "slug": "dove-soft-ipo",
-   "id": "2424",
-   "name": "Dove Soft",
+  "2703": {
+   "slug": "sjp-ultrasonic-ipo",
+   "id": "2703",
+   "name": "SJP Ultrasonics",
    "board": "SME",
-   "key": "dovesoft",
-   "url": "https://www.chittorgarh.com/ipo_subscription/dove-soft-ipo/2424/",
-   "t": 1796817881,
+   "key": "sjpultrasonics",
+   "url": "https://www.chittorgarh.com/ipo_subscription/sjp-ultrasonic-ipo/2703/",
+   "t": 1796818792,
    "open": "2026-09-30",
    "close": "2026-10-05",
    "found": false

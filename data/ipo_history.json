@@ -798,6 +798,90 @@
     "b": null
    },
    "src": "IPO Premium at close 08 Dec 17:47"
+  },
+  {
+   "name": "Cloud Interiors",
+   "board": "SME",
+   "close": "2026-12-09",
+   "issue": 43.03,
+   "gp": 0.0,
+   "totx": 21.14,
+   "x": {
+    "q": 11.65,
+    "b": 42.37,
+    "s": 2.73,
+    "r": 2.4
+   },
+   "bid": 864.11,
+   "forms": {
+    "r": 2747.0,
+    "s": 235.0,
+    "b": 7287.0
+   },
+   "src": "IPO Premium at close 09 Dec 17:50"
+  },
+  {
+   "name": "Yogiraj Powertech",
+   "board": "SME",
+   "close": "2026-12-09",
+   "issue": 52.73,
+   "gp": 1.23,
+   "totx": 1.8,
+   "x": {
+    "q": null,
+    "b": null,
+    "s": null,
+    "r": 2.93
+   },
+   "bid": 90.15,
+   "forms": {
+    "r": 2830.0,
+    "s": null,
+    "b": null
+   },
+   "src": "IPO Premium at close 09 Dec 17:50"
+  },
+  {
+   "name": "Shreyas Fabtech",
+   "board": "SME",
+   "close": "2026-12-09",
+   "issue": 40.4,
+   "gp": 4.29,
+   "totx": 7.69,
+   "x": {
+    "q": 3.52,
+    "b": 6.72,
+    "s": 17.54,
+    "r": 5.68
+   },
+   "bid": 206.86,
+   "forms": {
+    "r": 2734.0,
+    "s": 807.0,
+    "b": 618.0
+   },
+   "src": "IPO Premium at close 09 Dec 17:50"
+  },
+  {
+   "name": "Gujarat Victory Forging",
+   "board": "Mainboard",
+   "close": "2026-12-09",
+   "issue": 281.2,
+   "gp": 0.33,
+   "totx": 2.98,
+   "x": {
+    "q": 1.45,
+    "b": 0.98,
+    "s": 4.42,
+    "r": 2.13
+   },
+   "bid": 587.27,
+   "forms": {
+    "r": 140551.0,
+    "s": 2982.0,
+    "b": 1320.0
+   },
+   "src": "IPO Premium at close 09 Dec 17:50"
   }
  ]
 }
