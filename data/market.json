@@ -167,20 +167,20 @@
   }
  ],
  "gift": {
-  "price": 26060.0,
-  "prev": 26059.79,
+  "price": 26049.0,
+  "prev": 26048.83,
   "pct": 0.0,
-  "at": "09 Dec 2026, 10:37 IST",
+  "at": "09 Dec 2026, 10:42 IST",
   "src": "liveindex.org"
  },
  "fiidii": {
   "date": "08 Dec 2026",
   "fii": -10230.39,
   "dii": 14879.4,
-  "at": "09 Dec 2026, 10:37 IST",
+  "at": "09 Dec 2026, 10:42 IST",
   "src": "groww.in"
  },
- "updated": "09 Dec 2026, 10:37 IST",
+ "updated": "09 Dec 2026, 10:42 IST",
  "log": [
   "MCX Gold: skipped (not found)",
   "MCX Silver: skipped (not found)",
@@ -190,7 +190,6 @@
   "MCX Aluminium: skipped (not found)",
   "MCX Lead: skipped (not found)",
   "MCX Zinc: skipped (not found)",
-  "NCDEX: HTTP Error 522: <none>",
   "NCDEX Jeera: skipped (not found)",
   "NCDEX Coriander: skipped (not found)",
   "NCDEX Turmeric: skipped (not found)",
