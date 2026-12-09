@@ -1,11 +1,8 @@
 {
- "updated": "09 Dec 2026, 16:29 IST",
+ "updated": "09 Dec 2026, 16:34 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 7,
- "log": [
-  "TNA Solutions: totals do not match ({'rows': 2, 'shares': 434000, 'cr': 3.04, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "Acme India Industries: totals do not match ({'rows': 2, 'shares': 791400, 'cr': 15.51, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})"
- ],
+ "reads": 6,
+ "log": [],
  "ipos": {
   "3247": {
    "slug": "mahanadi-coalfields-ipo",
@@ -5582,180 +5579,74 @@
    "t": 1796813650,
    "found": false
   },
-  "3216": {
-   "slug": "tna-solutions-ipo",
-   "id": "3216",
-   "name": "TNA Solutions",
+  "3194": {
+   "slug": "omara-ventures-india-ipo",
+   "id": "3194",
+   "name": "Omara Ventures India",
    "board": "SME",
-   "key": "tnasolutions",
-   "url": "https://www.chittorgarh.com/ipo_subscription/tna-solutions-ipo/3216/",
-   "t": 1796813951,
-   "open": "2026-09-30",
-   "close": "2026-10-06",
-   "found": true,
-   "read": "09 Dec 2026, 16:29 IST",
-   "date": "29 Sep",
-   "bid": "2026-09-29",
-   "price": 70.0,
-   "lock30_shares": 768000,
-   "lock90_shares": 768000,
-   "ok": false,
-   "check": {
-    "rows": 2,
-    "shares": 434000,
-    "cr": 3.04,
-    "total_shares": null,
-    "total_cr": null,
-    "shares_match": false,
-    "cr_match": false,
-    "rows_off": []
-   },
-   "n": 2,
-   "amt": 3.04,
-   "mf": 0.0,
-   "ins": 0.0,
-   "schemes": "No mutual fund",
-   "tier": 0,
-   "tierWhy": "No large mutual fund, insurer or global fund",
-   "flags": 6,
-   "flagWhy": "2 small funds (CP Capital, Generational Capital) got ₹3.04 cr (100.00%); they may sell early. The rest are known names.",
-   "weak_pct": 100.0,
-   "rows": [
-    [
-     "CP CAPITAL LTD.",
-     "f",
-     1.53,
-     218000,
-     "CP CAPITAL"
-    ],
-    [
-     "GENERATIONAL CAPITAL BREAKOUT TRUST",
-     "f",
-     1.51,
-     216000,
-     "GENERATIONAL"
-    ]
-   ],
-   "mfN": [],
-   "fo": [
-    "CP CAPITAL LTD.",
-    "GENERATIONAL CAPITAL BREAKOUT TRUST"
-   ],
-   "more": 0,
-   "lock": [
-    "7 Nov",
-    "6 Jan"
-   ]
-  },
-  "3138": {
-   "slug": "rkfashion-accessories-ipo",
-   "id": "3138",
-   "name": "R.K.Fashion Accessories",
-   "board": "SME",
-   "key": "rkfashionaccessories",
-   "url": "https://www.chittorgarh.com/ipo_subscription/rkfashion-accessories-ipo/3138/",
-   "t": 1796813951,
-   "open": "2026-10-05",
-   "close": "2026-10-07",
-   "found": false
-  },
-  "3086": {
-   "slug": "sollfege-smart-electronics-ipo",
-   "id": "3086",
-   "name": "Sollfege Smart Electronics",
-   "board": "SME",
-   "key": "sollfegesmartelectronics",
-   "url": "https://www.chittorgarh.com/ipo_subscription/sollfege-smart-electronics-ipo/3086/",
-   "t": 1796813951,
+   "key": "omaraventures",
+   "url": "https://www.chittorgarh.com/ipo_subscription/omara-ventures-india-ipo/3194/",
+   "t": 1796814253,
    "open": "2026-09-30",
    "close": "2026-10-05",
    "found": false
   },
-  "3006": {
-   "slug": "eventions-ipo",
-   "id": "3006",
-   "name": "Eventions",
+  "3180": {
+   "slug": "vaibhav-vyapaar-ipo",
+   "id": "3180",
+   "name": "Vaibhav Vyapaar",
    "board": "SME",
-   "key": "eventions",
-   "url": "https://www.chittorgarh.com/ipo_subscription/eventions-ipo/3006/",
-   "t": 1796813951,
-   "open": "2026-09-30",
-   "close": "2026-10-05",
+   "key": "vaibhavvyapaar",
+   "url": "https://www.chittorgarh.com/ipo_subscription/vaibhav-vyapaar-ipo/3180/",
+   "t": 1796814253,
+   "open": "2026-10-13",
+   "close": "2026-10-15",
    "found": false
   },
-  "2748": {
-   "slug": "acme-india-industries-ipo",
-   "id": "2748",
-   "name": "Acme India Industries",
+  "2966": {
+   "slug": "shellz-india-ipo",
+   "id": "2966",
+   "name": "Shellz India",
    "board": "SME",
-   "key": "acmeindustries",
-   "url": "https://www.chittorgarh.com/ipo_subscription/acme-india-industries-ipo/2748/",
-   "t": 1796813951,
+   "key": "shellz",
+   "url": "https://www.chittorgarh.com/ipo_subscription/shellz-india-ipo/2966/",
+   "t": 1796814253,
+   "open": "2026-10-15",
+   "close": "2026-10-19",
+   "found": false
+  },
+  "2959": {
+   "slug": "ravita-engineering-services-ipo",
+   "id": "2959",
+   "name": "Ravita Engineering Services",
+   "board": "SME",
+   "key": "ravitaengineeringservices",
+   "url": "https://www.chittorgarh.com/ipo_subscription/ravita-engineering-services-ipo/2959/",
+   "t": 1796814253,
+   "open": "2026-10-14",
+   "close": "2026-10-16",
+   "found": false
+  },
+  "2743": {
+   "slug": "paramount-syntex-ipo",
+   "id": "2743",
+   "name": "Paramount Syntex",
+   "board": "SME",
+   "key": "paramountsyntex",
+   "url": "https://www.chittorgarh.com/ipo_subscription/paramount-syntex-ipo/2743/",
+   "t": 1796814253,
    "open": "2026-09-30",
    "close": "2026-10-06",
-   "found": true,
-   "read": "09 Dec 2026, 16:29 IST",
-   "date": "29 Sep",
-   "bid": "2026-09-29",
-   "price": 196.0,
-   "lock30_shares": 882900,
-   "lock90_shares": 882900,
-   "ok": false,
-   "check": {
-    "rows": 2,
-    "shares": 791400,
-    "cr": 15.51,
-    "total_shares": null,
-    "total_cr": null,
-    "shares_match": false,
-    "cr_match": false,
-    "rows_off": []
-   },
-   "n": 2,
-   "amt": 15.51,
-   "mf": 0.0,
-   "ins": 0.0,
-   "schemes": "No mutual fund",
-   "tier": 0,
-   "tierWhy": "No large mutual fund, insurer or global fund",
-   "flags": 6,
-   "flagWhy": "1 small fund (Sanshi) got ₹7.01 cr (45.20%); they may sell early. The rest are known names.",
-   "weak_pct": 45.2,
-   "rows": [
-    [
-     "MOTILAL OSWAL FINVEST LTD.",
-     "f",
-     8.5,
-     433800,
-     "MOTILAL OSWAL"
-    ],
-    [
-     "SANSHI FUND-I",
-     "f",
-     7.01,
-     357600,
-     "SANSHI"
-    ]
-   ],
-   "mfN": [],
-   "fo": [
-    "MOTILAL OSWAL FINVEST LTD.",
-    "SANSHI FUND-I"
-   ],
-   "more": 0,
-   "lock": [
-    "5 Nov",
-    "4 Jan"
-   ]
+   "found": false
   },
-  "2424": {
-   "slug": "dove-soft-ipo",
-   "id": "2424",
-   "name": "Dove Soft",
+  "2703": {
+   "slug": "sjp-ultrasonic-ipo",
+   "id": "2703",
+   "name": "SJP Ultrasonics",
    "board": "SME",
-   "key": "dovesoft",
-   "url": "https://www.chittorgarh.com/ipo_subscription/dove-soft-ipo/2424/",
-   "t": 1796813951,
+   "key": "sjpultrasonics",
+   "url": "https://www.chittorgarh.com/ipo_subscription/sjp-ultrasonic-ipo/2703/",
+   "t": 1796814253,
    "open": "2026-09-30",
    "close": "2026-10-05",
    "found": false
