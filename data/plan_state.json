@@ -180,7 +180,10 @@
   "mehtahitechindustries|eod|2026-12-09": "2026-12-09T17:30:29.142135+05:30",
   "milestonegears|eod|2026-12-09": "2026-12-09T17:30:29.142135+05:30",
   "motheragrifood|eod|2026-12-09": "2026-12-09T17:30:29.142135+05:30",
-  "lalbabaengineering|gmp|120918": "2026-12-09T18:40:32.599339+05:30"
+  "lalbabaengineering|gmp|120918": "2026-12-09T18:40:32.599339+05:30",
+  "adityacreativeornaments|anchor": "2026-12-09T19:10:17.732378+05:30",
+  "incredholdings|anchor": "2026-12-09T19:10:17.732378+05:30",
+  "veritasfinance|anchor": "2026-12-09T19:10:17.732378+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -205,8 +208,8 @@
   },
   "adityacreativeornaments": {
    "g": 2.0,
-   "neg": true,
-   "t": "2026-12-09T13:33:45.263532+05:30"
+   "neg": false,
+   "t": "2026-12-09T19:10:17.732378+05:30"
   },
   "ajpackaging": {
    "g": 14.0,
@@ -251,7 +254,7 @@
   "incredholdings": {
    "g": 2.0,
    "neg": false,
-   "t": "2026-12-09T10:32:45.295188+05:30"
+   "t": "2026-12-09T19:10:17.732378+05:30"
   },
   "sobofilmsholdings": {
    "g": 7.0,
@@ -261,7 +264,7 @@
   "veritasfinance": {
    "g": 3.0,
    "neg": false,
-   "t": "2026-12-09T11:33:20.803554+05:30"
+   "t": "2026-12-09T19:10:17.732378+05:30"
   },
   "gujaratvictoryforging": {
    "g": 1.0,
