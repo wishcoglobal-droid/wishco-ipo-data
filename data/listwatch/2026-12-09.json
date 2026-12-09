@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-09",
+ "ipos": {
+  "Swara Baby Products Ltd": {
+   "board": "Mainboard",
+   "price": 111.0,
+   "est": 112.3,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Monomark Engineering (India) Ltd": {
+   "board": "Mainboard",
+   "price": 65.0,
+   "est": 77.75,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  }
+ }
+}
