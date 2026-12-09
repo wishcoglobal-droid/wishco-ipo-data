@@ -199,6 +199,8 @@ def send_day(day, label='ESTIMATE', test=False):
     st = load(STATE, {})
     ps = load(os.path.join(D, 'plan_state.json'), {})
     chats = ps.get('chats') or ([ps['owner']] if ps.get('owner') else [])
+    if (ps.get('desks') or {}).get('ipo'):   # IPO channel (owner 9 Dec 2026)
+        chats = [ps['desks']['ipo']]
     last = st.get('last', {})
     prevs = {}
     for o in data['ipos']:

@@ -208,6 +208,8 @@ def state():
     st.setdefault('demats', pl.get('forms', 28))
     st.setdefault('sent', {})
     st['chats'] = pl.get('chats') or ([pl['owner']] if pl.get('owner') else [])
+    if (pl.get('desks') or {}).get('ofs'):   # OFS channel (owner 9 Dec 2026: separate channel per desk)
+        st['chats'] = [pl['desks']['ofs']]
     return st
 
 

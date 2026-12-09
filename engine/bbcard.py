@@ -325,7 +325,7 @@ def card(st, b, today, prices, syms, label=''):
     png = os.path.join(tempfile.mkdtemp(), 'bb.png')
     if label:
         cap = '<b>%s</b>\n' % esc(label) + cap
-    for chat in st['chats']:
+    for chat in ([st['desk']] if st.get('desk') else st['chats']):
         if not (cards.render(page, png) and photo(chat, png, cap)):
             send(chat, cap)
 
@@ -358,12 +358,19 @@ def main():
         tg('setMyCommands', commands=[{'command': c, 'description': d} for c, d in MENU])
         tg('setChatMenuButton', menu_button={'type': 'commands'})
         st['menu'] = 1
-    r = tg('getUpdates', offset=st['offset'], timeout=0, allowed_updates=['message'])
+    r = tg('getUpdates', offset=st['offset'], timeout=0, allowed_updates=['message', 'channel_post'])
     me = tg('getMe')
     print('bbcard: bot check', 'OK @' + me['result'].get('username', '') if me.get('ok') else 'FAILED ' + str(me.get('description')),
           '· updates', len(r.get('result', [])) if r.get('ok') else 'FAILED ' + str(r.get('description')), '· owner', 'set' if st.get('owner') else 'not yet')
     for u in r.get('result', []) if r.get('ok') else []:
         st['offset'] = u['update_id'] + 1
+        cp = u.get('channel_post')
+        if cp:   # owner 9 Dec 2026: Buyback cards to the Buyback channel -- post /desk buyback in the channel
+            t = (cp.get('text') or '').split()
+            if t and t[0].split('@')[0].lower() == '/desk' and (t[1:2] or [''])[0].lower() in ('buyback', 'bb'):
+                st['desk'] = cp['chat']['id']
+                send(st['desk'], '✅ This channel now gets the WishCo Buyback Desk cards.')
+            continue
         m = u.get('message') or {}
         txt, uid, chat = (m.get('text') or '').strip(), (m.get('from') or {}).get('id'), (m.get('chat') or {}).get('id')
         if not txt.startswith('/'):

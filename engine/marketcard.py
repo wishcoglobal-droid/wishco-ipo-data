@@ -172,6 +172,6 @@ def send(st, now, label='IPO market today'):
     cap = '<b>%s</b> · %d open · %d coming · %s bid so far' % (esc(label), len(opn), len(com), crs(tot) if tot else '—')
     base = A.APP[A.APP_CH]
     kb = [[{'text': '📋 IPO list in app', 'web_app': {'url': base}}]]
-    for chat in st['chats']:
+    for chat in ([st['desks']['ipo']] if (st.get('desks') or {}).get('ipo') else st['chats']):
         if not (cards.render(html_page, png) and A.tg_photo(chat, png, cap, kb)):
             A.send(chat, cap, kb, parse='HTML')

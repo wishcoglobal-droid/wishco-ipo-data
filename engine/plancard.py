@@ -29,7 +29,7 @@ CATS = [('r', 'Retail', '#1D9E75'), ('s', 'S-HNI', '#7F77DD'), ('b', 'B-HNI', '#
 MENU = [('market', 'IPO market today (one card)'), ('open', 'Planning cards of all open IPOs'), ('closing', 'IPOs closing today'),
         ('coming', 'Coming IPOs: dates, GMP, issue, OFS'), ('refunds', 'Refund calendar and money coming back'),
         ('ipo', 'Card of one IPO: /ipo name'), ('plan', 'My plan: /plan bhni | shni | retail'), ('forms', 'Number of applications: /forms 28'),
-        ('rate', 'Bank interest % a year: /rate 9'), ('ofs', 'Exchange OFS cards: open / coming, /ofs name'), ('ofsdemat', 'OFS demat accounts: /ofsdemat 28'), ('pause', 'Stop cards for now'), ('resume', 'Start cards again'), ('help', 'All commands and settings')]
+        ('rate', 'Bank interest % a year: /rate 9'), ('ofs', 'Exchange OFS cards: open / coming, /ofs name'), ('ofsdemat', 'OFS demat accounts: /ofsdemat 28'), ('desk', 'Channel per desk: /desk ofs @channel'), ('pause', 'Stop cards for now'), ('resume', 'Start cards again'), ('help', 'All commands and settings')]
 PLAN_KEY = {'retail': 'r', 'individual': 'r', 'shni': 's', 's-hni': 's', 'bhni': 'b', 'b-hni': 'b'}
 
 # allotment chance, mainboard (doc 03): ln(apps x) = a + b1*GMP% + b2*max(GMP%-5,0) + c*ln(issue cr), 74 IPOs
@@ -479,10 +479,44 @@ def send_card(st, i, event, now, anchors, ch=None):
     me = next((c for c in w['cats'] if c['me']), w['cats'][-1])
     cap = '<b>%s</b> · %s\nCloses <b>%s</b> · %s %d forms: net %s own money, %s after interest' % (
         esc(name), esc(event), dmy(w['dates']['close']), esc(me['lab']), st['forms'], rs(me['own']), rs(me['loan']))
-    for chat in st['chats']:
+    for chat in desk_chats(st, 'ipo'):
         if not (cards.render(page, png) and A.tg_photo(chat, png, cap, buttons(i, ch))):
             A.send(chat, cap, buttons(i, ch), parse='HTML')
     return w
+
+
+def desk_chats(st, desk):
+    """Where a desk's cards go (owner 9 Dec 2026: one app, a separate Telegram channel per desk).
+    Linked channel if set with /desk, else the owner's private chat(s)."""
+    c = (st.get('desks') or {}).get(desk)
+    return [c] if c else (st.get('chats') or [])
+
+
+def link_desk(st, chat, desk, where):
+    """/desk ipo|ofs|buyback [@channel | -100id]  — posted in the channel itself, or from the owner's chat with a channel name."""
+    desk = {'bb': 'buyback', 'buybacks': 'buyback', 'ipos': 'ipo'}.get(desk, desk)
+    if desk not in ('ipo', 'ofs', 'buyback', 'off'):
+        A.send(chat, 'Use: /desk ipo · /desk ofs · /desk buyback  (post it inside the channel, or add @channelname).\n/desk off ofs = back to this chat.')
+        return
+    if desk == 'off':
+        d = {'bb': 'buyback'}.get(where, where)
+        (st.get('desks') or {}).pop(d, None)
+        A.send(chat, 'The %s desk now comes to your private chat again.' % (d or '?').upper())
+        return
+    if desk == 'buyback':
+        A.send(chat, 'Buyback cards come from @WishcoBuybackBot. Add that bot to the Buyback channel as admin and post /desk buyback in the channel.')
+        return
+    tgt = chat
+    if where:
+        g = A.tg('getChat', chat_id=where)
+        if not g.get('ok'):
+            A.send(chat, 'Cannot reach %s. Add the IPO Desk bot to that channel as admin (with "Post messages") and try again.' % where)
+            return
+        tgt = g['result']['id']
+    st.setdefault('desks', {})[desk] = tgt
+    ok = A.send(tgt, '✅ This channel now gets the WishCo %s Desk cards.' % {'ipo': 'IPO', 'ofs': 'OFS', 'buyback': 'Buyback'}[desk])
+    if tgt != chat:
+        A.send(chat, ('✅ %s Desk cards will go to %s.' if ok else '⚠️ Linked %s Desk to %s, but the test post failed — make the bot an admin there.') % (desk.upper(), where))
 
 
 def match_anchor(i, anchors):
@@ -495,7 +529,7 @@ def match_anchor(i, anchors):
 
 
 def commands(st, now, ipos, anchors):
-    r = A.tg('getUpdates', offset=st.get('offset', 0), timeout=0, allowed_updates=['message', 'callback_query'])
+    r = A.tg('getUpdates', offset=st.get('offset', 0), timeout=0, allowed_updates=['message', 'callback_query', 'channel_post'])
     if not r.get('ok'):
         print('getUpdates:', r.get('description'))
         return
@@ -503,6 +537,11 @@ def commands(st, now, ipos, anchors):
         st['offset'] = u['update_id'] + 1
         if 'callback_query' in u:
             A.tg('answerCallbackQuery', callback_query_id=u['callback_query']['id'])
+            continue
+        if 'channel_post' in u:   # only /desk is read in channels (the bot is there only if the owner made it admin)
+            cp = u['channel_post']; t = (cp.get('text') or '').split()
+            if t and t[0].split('@')[0].lower() == '/desk':
+                link_desk(st, cp['chat']['id'], (t[1] if len(t) > 1 else '').lower(), '')
             continue
         m = u.get('message') or {}
         txt = (m.get('text') or '').strip()
@@ -556,6 +595,9 @@ def commands(st, now, ipos, anchors):
                     lines.append('🟢 <b>%s %s</b> · %s%s' % (d.strftime('%a'), dmy(d), ', '.join(esc(r['name']) for r in days[d]),
                                                        (' · ≈ %s back' % marketcard.crs(back)) if back else ''))
             A.send(chat, '\n\n'.join(lines) if cmd == '/coming' else '\n'.join(lines), parse='HTML')
+        elif cmd == '/desk':
+            q = arg.split()
+            link_desk(st, chat, (q[0] if q else '').lower(), q[1] if len(q) > 1 else '')
         elif cmd in ('/ofs', '/ofsdemat'):
             import ofscard   # exchange OFS (owner 9 Dec 2026)
             ofscard.on_command(chat, cmd, arg, now)
@@ -623,10 +665,10 @@ def main():
         return
     ipos = load(os.path.join(D, 'ipos.json'), {})
     anchors = load(os.path.join(D, 'anchors.json'), {})
-    if st.get('menu') != 3:   # 3 = OFS commands added (9 Dec 2026)
+    if st.get('menu') != 4:   # 4 = /desk added (9 Dec 2026)
         A.tg('setMyCommands', commands=[{'command': c, 'description': d} for c, d in MENU])
         A.tg('setChatMenuButton', menu_button={'type': 'commands'})
-        st['menu'] = 3
+        st['menu'] = 4
     commands(st, now, ipos, anchors)
     try:
         import history
