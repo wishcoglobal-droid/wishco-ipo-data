@@ -206,7 +206,10 @@
   "socialworthtechnologiesfibe|gmp|121017": "2026-12-10T17:36:02.015003+05:30",
   "lalbabaengineering|anchor": "2026-12-10T19:06:18.308754+05:30",
   "socialworthtechnologiesfibe|anchor": "2026-12-10T19:06:18.308754+05:30",
-  "govindahnutrition|gmp|121019": "2026-12-10T19:36:29.566958+05:30"
+  "govindahnutrition|gmp|121019": "2026-12-10T19:36:29.566958+05:30",
+  "atombergtechnologies|eve": "2026-12-10T20:06:42.124465+05:30",
+  "govindahnutrition|eve": "2026-12-10T20:06:42.124465+05:30",
+  "oravelstaysoyo|eve": "2026-12-10T20:06:42.124465+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -320,9 +323,9 @@
    "t": "2026-12-10T19:06:18.308754+05:30"
   },
   "oravelstaysoyo": {
-   "g": 0.9499999999999993,
+   "g": 0.75,
    "neg": false,
-   "t": "2026-12-07T15:02:49.584027+05:30"
+   "t": "2026-12-10T20:06:42.124465+05:30"
   },
   "mehtahitechindustries": {
    "g": 21.0,
@@ -330,14 +333,14 @@
    "t": "2026-12-10T14:34:57.304621+05:30"
   },
   "atombergtechnologies": {
-   "g": 35.0,
+   "g": 36.0,
    "neg": false,
-   "t": "2026-12-10T14:34:57.304621+05:30"
+   "t": "2026-12-10T20:06:42.124465+05:30"
   },
   "govindahnutrition": {
    "g": 10.0,
    "neg": false,
-   "t": "2026-12-10T19:36:29.566958+05:30"
+   "t": "2026-12-10T20:06:42.124465+05:30"
   },
   "alpsdigitaldevices": {
    "g": 0.0,
