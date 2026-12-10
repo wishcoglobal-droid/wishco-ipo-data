@@ -203,7 +203,9 @@
   "incredholdings|eod|2026-12-10": "2026-12-10T17:31:10.061721+05:30",
   "sobofilmsholdings|eod|2026-12-10": "2026-12-10T17:31:10.061721+05:30",
   "veritasfinance|eod|2026-12-10": "2026-12-10T17:31:10.061721+05:30",
-  "socialworthtechnologiesfibe|gmp|121017": "2026-12-10T17:36:02.015003+05:30"
+  "socialworthtechnologiesfibe|gmp|121017": "2026-12-10T17:36:02.015003+05:30",
+  "lalbabaengineering|anchor": "2026-12-10T19:06:18.308754+05:30",
+  "socialworthtechnologiesfibe|anchor": "2026-12-10T19:06:18.308754+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -307,14 +309,14 @@
    "t": "2026-12-09T11:38:28.915986+05:30"
   },
   "lalbabaengineering": {
-   "g": 75.0,
+   "g": 72.0,
    "neg": false,
-   "t": "2026-12-10T10:33:52.181165+05:30"
+   "t": "2026-12-10T19:06:18.308754+05:30"
   },
   "socialworthtechnologiesfibe": {
    "g": 2.0,
    "neg": false,
-   "t": "2026-12-10T17:36:02.015003+05:30"
+   "t": "2026-12-10T19:06:18.308754+05:30"
   },
   "oravelstaysoyo": {
    "g": 0.9499999999999993,
