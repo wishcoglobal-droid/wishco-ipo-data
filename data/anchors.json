@@ -1,7 +1,7 @@
 {
- "updated": "10 Dec 2026, 10:38 IST",
+ "updated": "10 Dec 2026, 10:43 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 6,
+ "reads": 15,
  "log": [],
  "ipos": {
   "3247": {
@@ -4470,7 +4470,7 @@
    "board": "SME",
    "key": "shreebalajeetapespackaging",
    "url": "https://www.chittorgarh.com/ipo_subscription/shree-balajee-tapes-packaging-ipo/3232/",
-   "t": 1796878104,
+   "t": 1796879606,
    "open": "2026-12-04",
    "close": "2026-12-08",
    "found": false
@@ -4588,7 +4588,7 @@
    "board": "SME",
    "key": "cloudinteriors",
    "url": "https://www.chittorgarh.com/ipo_subscription/cloud-interiors-ipo/3146/",
-   "t": 1796878104,
+   "t": 1796879606,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "found": false
@@ -4600,7 +4600,7 @@
    "board": "SME",
    "key": "yogirajpowertech",
    "url": "https://www.chittorgarh.com/ipo_subscription/yogiraj-powertech-ipo/2996/",
-   "t": 1796878104,
+   "t": 1796879606,
    "open": "2026-12-07",
    "close": "2026-12-09",
    "found": false
@@ -5315,7 +5315,7 @@
    "board": "SME",
    "key": "sobofilmsholdings",
    "url": "https://www.chittorgarh.com/ipo_subscription/sobo-films-holdings-ipo/2717/",
-   "t": 1796878104,
+   "t": 1796879606,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "found": false
@@ -5516,7 +5516,7 @@
    "board": "Mainboard",
    "key": "socialworthtechnologies",
    "url": "https://www.chittorgarh.com/ipo_subscription/social-worth-technologies-ipo/3164/",
-   "t": 1796878104,
+   "t": 1796879606,
    "open": "2026-12-10",
    "close": "2026-12-14",
    "found": false
@@ -5528,10 +5528,253 @@
    "board": "Mainboard",
    "key": "lalbabaengineering",
    "url": "https://www.chittorgarh.com/ipo_subscription/lalbaba-engineering-ipo/2660/",
-   "t": 1796878104,
+   "t": 1796879606,
    "open": "2026-12-10",
    "close": "2026-12-14",
-   "found": false
+   "found": true,
+   "read": "10 Dec 2026, 10:43 IST",
+   "date": "9 Dec",
+   "bid": "2026-12-09",
+   "price": 422.0,
+   "lock30_shares": 3437202,
+   "lock90_shares": 3437203,
+   "ok": true,
+   "check": {
+    "rows": 28,
+    "shares": 6874405,
+    "cr": 290.14,
+    "total_shares": 6874405,
+    "total_cr": 290.1,
+    "shares_match": true,
+    "cr_match": true,
+    "rows_off": []
+   },
+   "n": 28,
+   "amt": 290.1,
+   "mf": 86.19,
+   "ins": 6.92,
+   "schemes": "12 AMCs · 23 schemes",
+   "tier": 17,
+   "tierWhy": "17 large names: 12 mutual fund houses, 4 insurers / pension funds, 1 global name (BlackRock)",
+   "flags": 18,
+   "flagWhy": "No small or little-known funds in the list.",
+   "weak_pct": 0.0,
+   "rows": [
+    [
+     "SBI BALANCED HYBRID FUND",
+     "m",
+     32.0,
+     758275,
+     "SBI MUTUAL FUND"
+    ],
+    [
+     "ICICI PRUDENTIAL RETIREMENT FUND-PURE EQUITY PLAN",
+     "m",
+     23.0,
+     545020,
+     "ICICI PRUDENTIAL MUTUAL FUND"
+    ],
+    [
+     "BLACKROCK GLOBAL FUNDS-INDIA FUND",
+     "f",
+     20.0,
+     473900,
+     "BLACKROCK"
+    ],
+    [
+     "ICICI PRUDENTIAL CONTRA FUND",
+     "m",
+     17.0,
+     402815,
+     "ICICI PRUDENTIAL MUTUAL FUND"
+    ],
+    [
+     "KOTAK MANUFACTURE IN INDIA FUND",
+     "m",
+     15.0,
+     355425,
+     "KOTAK MAHINDRA MUTUAL FUND"
+    ],
+    [
+     "KOTAK SMALL CAP FUND",
+     "m",
+     15.0,
+     355425,
+     "KOTAK MAHINDRA MUTUAL FUND"
+    ],
+    [
+     "AXIS INDIA MANUFACTURING FUND",
+     "m",
+     15.0,
+     355425,
+     "AXIS MUTUAL FUND"
+    ],
+    [
+     "MOTILAL OSWAL CONSUMPTION FUND",
+     "m",
+     15.0,
+     355425,
+     "MOTILAL OSWAL MUTUAL FUND"
+    ],
+    [
+     "HDFC MANUFACTURING FUND",
+     "m",
+     14.0,
+     331730,
+     "HDFC MUTUAL FUND"
+    ],
+    [
+     "HDFC INNOVATION FUND",
+     "m",
+     14.0,
+     331730,
+     "HDFC MUTUAL FUND"
+    ],
+    [
+     "BANDHAN MIDCAP FUND",
+     "m",
+     10.02,
+     237338,
+     "BANDHAN MUTUAL FUND"
+    ],
+    [
+     "CANARA ROBECO MANUFACTURING FUND",
+     "m",
+     10.02,
+     237338,
+     "CANARA ROBECO MUTUAL FUND"
+    ],
+    [
+     "HSIF HYBRID LONG SHORT FUND",
+     "m",
+     10.0,
+     236985,
+     "HDFC MUTUAL FUND"
+    ],
+    [
+     "DYNASIF EQUITY EX-TOP 100 LONG-SHORT FUND",
+     "m",
+     10.0,
+     236950,
+     "360 ONE MUTUAL FUND"
+    ],
+    [
+     "WHITEOAK CAPITAL FLEXI CAP FUND",
+     "m",
+     8.26,
+     195755,
+     "WHITEOAK CAPITAL MUTUAL FUND"
+    ],
+    [
+     "SBI INFRASTRUCTURE FUND",
+     "m",
+     8.0,
+     189560,
+     "SBI MUTUAL FUND"
+    ],
+    [
+     "ALTIVA EQUITY LONG-SHORT FUND",
+     "m",
+     7.0,
+     165833,
+     "EDELWEISS MUTUAL FUND"
+    ],
+    [
+     "WHITEOAK CAPITAL MID CAP FUND",
+     "m",
+     6.74,
+     159670,
+     "WHITEOAK CAPITAL MUTUAL FUND"
+    ],
+    [
+     "AXIS MAX LIFE INSURANCE LTD.",
+     "i",
+     5.02,
+     118863,
+     "AXIS MAX LIFE INSURANCE"
+    ],
+    [
+     "KOTAK MAHINDRA LIFE INSURANCE CO.LTD.",
+     "i",
+     5.02,
+     118863,
+     "KOTAK LIFE INSURANCE"
+    ],
+    [
+     "ADITYA BIRLA SUN LIFE INSURANCE CO.LTD.",
+     "i",
+     5.02,
+     118863,
+     "ADITYA BIRLA SUN LIFE INSURANCE"
+    ],
+    [
+     "EDELWEISS LIFE INSURANCE CO.LTD.",
+     "i",
+     5.02,
+     118862,
+     "EDELWEISS LIFE INSURANCE"
+    ],
+    [
+     "KOTAK ENERGY OPPORTUNITIES FUND",
+     "m",
+     5.0,
+     118510,
+     "KOTAK MAHINDRA MUTUAL FUND"
+    ],
+    [
+     "WHITEOAK CAPITAL EQUITY FUND-II",
+     "m",
+     5.0,
+     118475,
+     "WHITEOAK"
+    ],
+    [
+     "DYNA SIF EQUITY LONG SHORT FUND",
+     "m",
+     5.0,
+     118475,
+     "360 ONE MUTUAL FUND"
+    ],
+    [
+     "HDFC DIVIDEND YIELD FUND",
+     "m",
+     2.0,
+     47390,
+     "HDFC MUTUAL FUND"
+    ],
+    [
+     "EDELWEISS EQUITY SAVINGS FUND",
+     "m",
+     2.0,
+     47390,
+     "EDELWEISS MUTUAL FUND"
+    ],
+    [
+     "EDELWEISS RECENTLY LISTED IPO FUND",
+     "m",
+     1.02,
+     24115,
+     "EDELWEISS MUTUAL FUND"
+    ]
+   ],
+   "mfN": [
+    "SBI BALANCED HYBRID FUND",
+    "ICICI PRUDENTIAL RETIREMENT FUND-PURE EQUITY PLAN",
+    "ICICI PRUDENTIAL CONTRA FUND",
+    "KOTAK MANUFACTURE IN INDIA FUND",
+    "KOTAK SMALL CAP FUND",
+    "AXIS INDIA MANUFACTURING FUND",
+    "MOTILAL OSWAL CONSUMPTION FUND",
+    "HDFC MANUFACTURING FUND"
+   ],
+   "fo": [
+    "BLACKROCK GLOBAL FUNDS-INDIA FUND",
+    "AXIS MAX LIFE INSURANCE LTD.",
+    "KOTAK MAHINDRA LIFE INSURANCE CO.LTD.",
+    "ADITYA BIRLA SUN LIFE INSURANCE CO.LTD.",
+    "EDELWEISS LIFE INSURANCE CO.LTD."
+   ],
+   "more": 15
   },
   "3227": {
    "slug": "atomberg-technologies-ipo",
@@ -5540,7 +5783,7 @@
    "board": "Mainboard",
    "key": "atombergtechnologies",
    "url": "https://www.chittorgarh.com/ipo_subscription/atomberg-technologies-ipo/3227/",
-   "t": 1796878104,
+   "t": 1796879606,
    "open": "2026-12-11",
    "close": "2026-12-15",
    "found": false
@@ -5552,7 +5795,7 @@
    "board": "Mainboard",
    "key": "oravelstaysoyo",
    "url": "https://www.chittorgarh.com/ipo_subscription/oyo-ipo/2843/",
-   "t": 1796878104,
+   "t": 1796879606,
    "open": "2026-12-11",
    "close": "2026-12-15",
    "found": false
@@ -5564,7 +5807,7 @@
    "board": "SME",
    "key": "govindahnutrition",
    "url": "https://www.chittorgarh.com/ipo_subscription/govindah-nutrition-ipo/2744/",
-   "t": 1796878104,
+   "t": 1796879606,
    "open": "2026-12-11",
    "close": "2026-12-15",
    "found": false
@@ -5576,7 +5819,7 @@
    "board": "Mainboard",
    "key": "svatantramicrofin",
    "url": "https://www.chittorgarh.com/ipo_subscription/svatantra-microfin-ipo/3220/",
-   "t": 1796878104,
+   "t": 1796879606,
    "found": false
   },
   "3209": {
@@ -5586,7 +5829,7 @@
    "board": "SME",
    "key": "metatechventures",
    "url": "https://www.chittorgarh.com/ipo_subscription/meta-tech-ventures-ipo/3209/",
-   "t": 1796878104,
+   "t": 1796879606,
    "found": false,
    "open": "2026-12-15",
    "close": "2026-12-17"
@@ -5598,7 +5841,7 @@
    "board": "SME",
    "key": "alpsdigitaldevices",
    "url": "https://www.chittorgarh.com/ipo_subscription/alps-digital-devices-ipo/3362/",
-   "t": 1796878104,
+   "t": 1796879606,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "found": false
@@ -5615,76 +5858,40 @@
    "close": "2026-12-17",
    "found": false
   },
-  "3194": {
-   "slug": "omara-ventures-india-ipo",
-   "id": "3194",
-   "name": "Omara Ventures India",
+  "3216": {
+   "slug": "tna-solutions-ipo",
+   "id": "3216",
+   "name": "TNA Solutions",
    "board": "SME",
-   "key": "omaraventures",
-   "url": "https://www.chittorgarh.com/ipo_subscription/omara-ventures-india-ipo/3194/",
-   "t": 1796879306,
+   "key": "tnasolutions",
+   "url": "https://www.chittorgarh.com/ipo_subscription/tna-solutions-ipo/3216/",
+   "t": 1796879606,
+   "open": "2026-09-30",
+   "close": "2026-10-06",
+   "found": false
+  },
+  "3138": {
+   "slug": "rkfashion-accessories-ipo",
+   "id": "3138",
+   "name": "R.K.Fashion Accessories",
+   "board": "SME",
+   "key": "rkfashionaccessories",
+   "url": "https://www.chittorgarh.com/ipo_subscription/rkfashion-accessories-ipo/3138/",
+   "t": 1796879606,
+   "open": "2026-10-05",
+   "close": "2026-10-07",
+   "found": false
+  },
+  "3086": {
+   "slug": "sollfege-smart-electronics-ipo",
+   "id": "3086",
+   "name": "Sollfege Smart Electronics",
+   "board": "SME",
+   "key": "sollfegesmartelectronics",
+   "url": "https://www.chittorgarh.com/ipo_subscription/sollfege-smart-electronics-ipo/3086/",
+   "t": 1796879606,
    "open": "2026-09-30",
    "close": "2026-10-05",
-   "found": false
-  },
-  "3180": {
-   "slug": "vaibhav-vyapaar-ipo",
-   "id": "3180",
-   "name": "Vaibhav Vyapaar",
-   "board": "SME",
-   "key": "vaibhavvyapaar",
-   "url": "https://www.chittorgarh.com/ipo_subscription/vaibhav-vyapaar-ipo/3180/",
-   "t": 1796879306,
-   "open": "2026-10-13",
-   "close": "2026-10-15",
-   "found": false
-  },
-  "2966": {
-   "slug": "shellz-india-ipo",
-   "id": "2966",
-   "name": "Shellz India",
-   "board": "SME",
-   "key": "shellz",
-   "url": "https://www.chittorgarh.com/ipo_subscription/shellz-india-ipo/2966/",
-   "t": 1796879306,
-   "open": "2026-10-15",
-   "close": "2026-10-19",
-   "found": false
-  },
-  "2959": {
-   "slug": "ravita-engineering-services-ipo",
-   "id": "2959",
-   "name": "Ravita Engineering Services",
-   "board": "SME",
-   "key": "ravitaengineeringservices",
-   "url": "https://www.chittorgarh.com/ipo_subscription/ravita-engineering-services-ipo/2959/",
-   "t": 1796879306,
-   "open": "2026-10-14",
-   "close": "2026-10-16",
-   "found": false
-  },
-  "2748": {
-   "slug": "acme-india-industries-ipo",
-   "id": "2748",
-   "name": "Acme India Industries",
-   "board": "SME",
-   "key": "acmeindustries",
-   "url": "https://www.chittorgarh.com/ipo_subscription/acme-india-industries-ipo/2748/",
-   "t": 1796879306,
-   "open": "2026-09-30",
-   "close": "2026-10-06",
-   "found": false
-  },
-  "2743": {
-   "slug": "paramount-syntex-ipo",
-   "id": "2743",
-   "name": "Paramount Syntex",
-   "board": "SME",
-   "key": "paramountsyntex",
-   "url": "https://www.chittorgarh.com/ipo_subscription/paramount-syntex-ipo/2743/",
-   "t": 1796879306,
-   "open": "2026-09-30",
-   "close": "2026-10-06",
    "found": false
   }
  }
