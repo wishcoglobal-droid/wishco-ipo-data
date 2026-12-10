@@ -195,7 +195,8 @@
   "dasrahealthcare|new": "2026-12-10T10:33:52.181165+05:30",
   "milestonegears|gmp|121011": "2026-12-10T11:34:26.914688+05:30",
   "socialworthtechnologiesfibe|gmp|121011": "2026-12-10T11:34:26.914688+05:30",
-  "metatechventures|new": "2026-12-10T11:34:26.914688+05:30"
+  "metatechventures|new": "2026-12-10T11:34:26.914688+05:30",
+  "mehtahitechindustries|gmp|121013": "2026-12-10T13:34:44.435007+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -314,9 +315,9 @@
    "t": "2026-12-07T15:02:49.584027+05:30"
   },
   "mehtahitechindustries": {
-   "g": 24.0,
+   "g": 18.0,
    "neg": true,
-   "t": "2026-12-09T17:30:29.142135+05:30"
+   "t": "2026-12-10T13:34:44.435007+05:30"
   },
   "atombergtechnologies": {
    "g": 31.0,
