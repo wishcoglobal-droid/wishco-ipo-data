@@ -882,6 +882,69 @@
     "b": 1320.0
    },
    "src": "IPO Premium at close 09 Dec 17:50"
+  },
+  {
+   "name": "Mother Agri Food",
+   "board": "SME",
+   "close": "2026-12-10",
+   "issue": 26.57,
+   "gp": 0.0,
+   "totx": 3.79,
+   "x": {
+    "q": 1.8,
+    "b": 2.37,
+    "s": 4.24,
+    "r": 3.45
+   },
+   "bid": 67.28,
+   "forms": {
+    "r": 1214.0,
+    "s": 144.0,
+    "b": 161.0
+   },
+   "src": "IPO Premium at close 10 Dec 17:51"
+  },
+  {
+   "name": "Milestone Gears",
+   "board": "Mainboard",
+   "close": "2026-12-10",
+   "issue": 975.0,
+   "gp": 0.68,
+   "totx": 1.06,
+   "x": {
+    "q": 2.87,
+    "b": 0.04,
+    "s": 0.43,
+    "r": 0.24
+   },
+   "bid": 721.02,
+   "forms": {
+    "r": 55165.0,
+    "s": 1012.0,
+    "b": 209.0
+   },
+   "src": "IPO Premium at close 10 Dec 17:51"
+  },
+  {
+   "name": "Mehta Hitech Industries",
+   "board": "Mainboard",
+   "close": "2026-12-10",
+   "issue": 153.24,
+   "gp": 9.58,
+   "totx": 82.93,
+   "x": {
+    "q": 65.14,
+    "b": 53.52,
+    "s": 138.86,
+    "r": 29.96
+   },
+   "bid": 8983.19,
+   "forms": {
+    "r": 1096874.0,
+    "s": 51932.0,
+    "b": 39979.0
+   },
+   "src": "IPO Premium at close 10 Dec 17:51"
   }
  ]
 }
