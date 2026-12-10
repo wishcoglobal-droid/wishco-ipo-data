@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-10",
+ "ipos": {
+  "Vishwas Refoils & Consumer Ltd.": {
+   "board": "SME",
+   "price": 90.0,
+   "est": 92.5,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Encube Ethicals Ltd.": {
+   "board": "Mainboard",
+   "price": 657.0,
+   "est": 870.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  }
+ }
+}
