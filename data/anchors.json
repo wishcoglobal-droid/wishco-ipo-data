@@ -1,7 +1,7 @@
 {
- "updated": "10 Dec 2026, 09:28 IST",
+ "updated": "10 Dec 2026, 09:33 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 6,
+ "reads": 3,
  "log": [],
  "ipos": {
   "3247": {
@@ -5615,76 +5615,40 @@
    "close": "2026-12-17",
    "found": false
   },
-  "3194": {
-   "slug": "omara-ventures-india-ipo",
-   "id": "3194",
-   "name": "Omara Ventures India",
+  "3216": {
+   "slug": "tna-solutions-ipo",
+   "id": "3216",
+   "name": "TNA Solutions",
    "board": "SME",
-   "key": "omaraventures",
-   "url": "https://www.chittorgarh.com/ipo_subscription/omara-ventures-india-ipo/3194/",
-   "t": 1796875084,
+   "key": "tnasolutions",
+   "url": "https://www.chittorgarh.com/ipo_subscription/tna-solutions-ipo/3216/",
+   "t": 1796875388,
+   "open": "2026-09-30",
+   "close": "2026-10-06",
+   "found": false
+  },
+  "3138": {
+   "slug": "rkfashion-accessories-ipo",
+   "id": "3138",
+   "name": "R.K.Fashion Accessories",
+   "board": "SME",
+   "key": "rkfashionaccessories",
+   "url": "https://www.chittorgarh.com/ipo_subscription/rkfashion-accessories-ipo/3138/",
+   "t": 1796875388,
+   "open": "2026-10-05",
+   "close": "2026-10-07",
+   "found": false
+  },
+  "3086": {
+   "slug": "sollfege-smart-electronics-ipo",
+   "id": "3086",
+   "name": "Sollfege Smart Electronics",
+   "board": "SME",
+   "key": "sollfegesmartelectronics",
+   "url": "https://www.chittorgarh.com/ipo_subscription/sollfege-smart-electronics-ipo/3086/",
+   "t": 1796875388,
    "open": "2026-09-30",
    "close": "2026-10-05",
-   "found": false
-  },
-  "3180": {
-   "slug": "vaibhav-vyapaar-ipo",
-   "id": "3180",
-   "name": "Vaibhav Vyapaar",
-   "board": "SME",
-   "key": "vaibhavvyapaar",
-   "url": "https://www.chittorgarh.com/ipo_subscription/vaibhav-vyapaar-ipo/3180/",
-   "t": 1796875084,
-   "open": "2026-10-13",
-   "close": "2026-10-15",
-   "found": false
-  },
-  "2966": {
-   "slug": "shellz-india-ipo",
-   "id": "2966",
-   "name": "Shellz India",
-   "board": "SME",
-   "key": "shellz",
-   "url": "https://www.chittorgarh.com/ipo_subscription/shellz-india-ipo/2966/",
-   "t": 1796875084,
-   "open": "2026-10-15",
-   "close": "2026-10-19",
-   "found": false
-  },
-  "2959": {
-   "slug": "ravita-engineering-services-ipo",
-   "id": "2959",
-   "name": "Ravita Engineering Services",
-   "board": "SME",
-   "key": "ravitaengineeringservices",
-   "url": "https://www.chittorgarh.com/ipo_subscription/ravita-engineering-services-ipo/2959/",
-   "t": 1796875084,
-   "open": "2026-10-14",
-   "close": "2026-10-16",
-   "found": false
-  },
-  "2748": {
-   "slug": "acme-india-industries-ipo",
-   "id": "2748",
-   "name": "Acme India Industries",
-   "board": "SME",
-   "key": "acmeindustries",
-   "url": "https://www.chittorgarh.com/ipo_subscription/acme-india-industries-ipo/2748/",
-   "t": 1796875084,
-   "open": "2026-09-30",
-   "close": "2026-10-06",
-   "found": false
-  },
-  "2743": {
-   "slug": "paramount-syntex-ipo",
-   "id": "2743",
-   "name": "Paramount Syntex",
-   "board": "SME",
-   "key": "paramountsyntex",
-   "url": "https://www.chittorgarh.com/ipo_subscription/paramount-syntex-ipo/2743/",
-   "t": 1796875084,
-   "open": "2026-09-30",
-   "close": "2026-10-06",
    "found": false
   }
  }
