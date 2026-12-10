@@ -1,7 +1,7 @@
 {
- "updated": "10 Dec 2026, 06:31 IST",
- "updated_iso": "2026-12-10T06:31+05:30",
- "ipo_list_updated": "10 Dec 2026, 06:30 IST",
+ "updated": "10 Dec 2026, 06:46 IST",
+ "updated_iso": "2026-12-10T06:45+05:30",
+ "ipo_list_updated": "10 Dec 2026, 06:45 IST",
  "forms": 28,
  "rate": 9.0,
  "plan": "b",
@@ -19,10 +19,10 @@
    "gmp": 24.0,
    "gp": 10.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "10 Dec 2026, 06:30 IST",
+   "gmp_t": "10 Dec 2026, 06:45 IST",
    "gmp2": 24.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "10 Dec 2026, 6:00 AM IST",
+   "gmp2_t": "10 Dec 2026, 6:36 AM IST",
    "x": 5.83,
    "qib_x": 1.58,
    "qib_bid": 47.6,
@@ -113,10 +113,10 @@
    "gmp": 5.0,
    "gp": 2.2522522522522523,
    "gmp_src": "IPO Premium",
-   "gmp_t": "10 Dec 2026, 06:30 IST",
+   "gmp_t": "10 Dec 2026, 06:45 IST",
    "gmp2": 5.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "10 Dec 2026, 6:00 AM IST",
+   "gmp2_t": "10 Dec 2026, 6:36 AM IST",
    "x": 0.21,
    "qib_x": 0.54,
    "qib_bid": 104.53,
@@ -207,10 +207,10 @@
    "gmp": 0.0,
    "gp": 0.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "10 Dec 2026, 06:30 IST",
+   "gmp_t": "10 Dec 2026, 06:45 IST",
    "gmp2": 0.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "10 Dec 2026, 6:00 AM IST",
+   "gmp2_t": "10 Dec 2026, 6:36 AM IST",
    "x": 0.63,
    "qib_x": 0.0,
    "qib_bid": 0.0,
@@ -301,10 +301,10 @@
    "gmp": 2.0,
    "gp": 1.8867924528301887,
    "gmp_src": "IPO Premium",
-   "gmp_t": "10 Dec 2026, 06:30 IST",
+   "gmp_t": "10 Dec 2026, 06:45 IST",
    "gmp2": 2.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "10 Dec 2026, 6:00 AM IST",
+   "gmp2_t": "10 Dec 2026, 6:36 AM IST",
    "x": 0.43,
    "qib_x": 0.83,
    "qib_bid": 3.49,
@@ -395,10 +395,10 @@
    "gmp": 2.0,
    "gp": 1.5384615384615385,
    "gmp_src": "IPO Premium",
-   "gmp_t": "10 Dec 2026, 06:30 IST",
+   "gmp_t": "10 Dec 2026, 06:45 IST",
    "gmp2": 2.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "10 Dec 2026, 6:00 AM IST",
+   "gmp2_t": "10 Dec 2026, 6:36 AM IST",
    "x": 0.51,
    "qib_x": 1.68,
    "qib_bid": 500.0,
@@ -489,10 +489,10 @@
    "gmp": 7.0,
    "gp": 8.641975308641975,
    "gmp_src": "IPO Premium",
-   "gmp_t": "10 Dec 2026, 06:30 IST",
+   "gmp_t": "10 Dec 2026, 06:45 IST",
    "gmp2": 7.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "10 Dec 2026, 6:00 AM IST",
+   "gmp2_t": "10 Dec 2026, 6:36 AM IST",
    "x": 0.0,
    "qib_x": null,
    "qib_bid": null,
@@ -545,10 +545,10 @@
    "gmp": 3.0,
    "gp": 0.8547008547008548,
    "gmp_src": "IPO Premium",
-   "gmp_t": "10 Dec 2026, 06:30 IST",
+   "gmp_t": "10 Dec 2026, 06:45 IST",
    "gmp2": 3.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "10 Dec 2026, 6:00 AM IST",
+   "gmp2_t": "10 Dec 2026, 6:36 AM IST",
    "x": 0.05,
    "qib_x": 0.13,
    "qib_bid": 30.15,
@@ -639,10 +639,10 @@
    "gmp": 65.0,
    "gp": 15.402843601895736,
    "gmp_src": "IPO Premium",
-   "gmp_t": "10 Dec 2026, 06:30 IST",
+   "gmp_t": "10 Dec 2026, 06:45 IST",
    "gmp2": 65.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "10 Dec 2026, 6:00 AM IST",
+   "gmp2_t": "10 Dec 2026, 6:36 AM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -704,7 +704,20 @@
      "amt": 1004360.0
     }
    },
-   "prev": null,
+   "prev": {
+    "t": "2026-12-10T06:31+05:30",
+    "gmp": 65.0,
+    "net": {
+     "r": 3757.669530766347,
+     "s": 9356.336223279031,
+     "b": 39017.66902331467
+    },
+    "chance": {
+     "r": 15.623586153447446,
+     "s": 72.13749409273491,
+     "b": 16.656821735498855
+    }
+   },
    "url": "https://www.ipopremium.in/view/ipo/1472/lalbaba-engineering-ltd"
   },
   {
@@ -720,7 +733,7 @@
    "gmp": 7.0,
    "gp": 3.910614525139665,
    "gmp_src": "IPO Premium",
-   "gmp_t": "10 Dec 2026, 06:30 IST",
+   "gmp_t": "10 Dec 2026, 06:45 IST",
    "gmp2": null,
    "gmp2_src": null,
    "gmp2_t": null,
@@ -785,7 +798,20 @@
      "amt": 1010276.0
     }
    },
-   "prev": null,
+   "prev": {
+    "t": "2026-12-10T06:31+05:30",
+    "gmp": 7.0,
+    "net": {
+     "r": 2516.7953831888967,
+     "s": 8494.133073033394,
+     "b": 39399.59043424354
+    },
+    "chance": {
+     "r": 5.330046313551513,
+     "s": 19.135847106078426,
+     "b": 4.0769140515646605
+    }
+   },
    "url": "https://www.ipopremium.in/view/ipo/1469/social-worth-technologies-ltd"
   }
  ]
