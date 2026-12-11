@@ -235,7 +235,9 @@
   "atombergtechnologies|anchor": "2026-12-11T19:03:12.180310+05:30",
   "oravelstaysoyo|anchor": "2026-12-11T19:03:12.180310+05:30",
   "socialworthtechnologiesfibe|gmp|121119": "2026-12-11T19:47:48.837767+05:30",
-  "sillvertonindustries|gmp|121119": "2026-12-11T19:47:48.837767+05:30"
+  "sillvertonindustries|gmp|121119": "2026-12-11T19:47:48.837767+05:30",
+  "sillvertonindustries|gmp|121120": "2026-12-11T20:48:10.660136+05:30",
+  "svatantramicrofin|gmp|121120": "2026-12-11T20:48:10.660136+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -389,14 +391,14 @@
    "t": "2026-12-11T08:09:37.406001+05:30"
   },
   "sillvertonindustries": {
-   "g": 6.0,
-   "neg": true,
-   "t": "2026-12-11T19:47:48.837767+05:30"
+   "g": 10.0,
+   "neg": false,
+   "t": "2026-12-11T20:48:10.660136+05:30"
   },
   "svatantramicrofin": {
-   "g": 0.0,
-   "neg": true,
-   "t": "2026-12-11T08:09:37.406001+05:30"
+   "g": 6.0,
+   "neg": false,
+   "t": "2026-12-11T20:48:10.660136+05:30"
   },
   "applcontainers": {
    "g": 0.0,
