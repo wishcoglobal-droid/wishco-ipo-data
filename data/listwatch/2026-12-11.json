@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-11",
+ "ipos": {
+  "Integris Medtech Ltd": {
+   "board": "Mainboard",
+   "price": 473.0,
+   "est": 485.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Travelstack Tech Ltd": {
+   "board": "Mainboard",
+   "price": 175.0,
+   "est": 175.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Tmc Transformers (India) Ltd.": {
+   "board": "Mainboard",
+   "price": 642.0,
+   "est": 656.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Shree Balajee Tapes & Packaging Ltd": {
+   "board": "SME",
+   "price": 114.0,
+   "est": 114.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  }
+ }
+}
