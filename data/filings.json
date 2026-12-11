@@ -1,11 +1,11 @@
 {
- "updated": "11 Dec 2026, 14:15 IST",
+ "updated": "11 Dec 2026, 14:20 IST",
  "src": "nseindia.com RSS",
- "feed_items": {},
- "log": [
-  "NSE announcements: HTTP Error 403: Forbidden",
-  "NSE offer documents: HTTP Error 403: Forbidden"
- ],
+ "feed_items": {
+  "NSE announcements": 651,
+  "NSE offer documents": 16
+ },
+ "log": [],
  "items": [
   {
    "at": "2026-12-11 11:54",
@@ -49,6 +49,15 @@
    "text": "Travelstack Tech Limited has filled ADV for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE077301021_10DEC2026.pdf",
    "kind": "Advertisement",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-10 00:00",
+   "company": "Navi Technologies Limited",
+   "text": "Navi Technologies Limited has filled DP_DRHP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/NaviDRHP.zip",
+   "kind": "DRHP",
    "src": "NSE offer documents",
    "watch": false
   },
