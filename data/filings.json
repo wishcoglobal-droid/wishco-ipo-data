@@ -1,12 +1,21 @@
 {
- "updated": "11 Dec 2026, 11:49 IST",
+ "updated": "11 Dec 2026, 11:55 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 449,
+  "NSE announcements": 454,
   "NSE offer documents": 17
  },
  "log": [],
  "items": [
+  {
+   "at": "2026-12-11 11:54",
+   "company": "NDR INVIT Trust",
+   "text": "NDR INVIT Trust has informed the Exchange regarding 'Initial Public Offer of NDR InvIT Trust - Filing of Offer Document with Securities and Exchange Board of India'.",
+   "url": "https://nsearchives.nseindia.in/corporate/NDRINVIT_11122026115406_FINALINTIMATIONTONSE.pdf",
+   "kind": "IPO",
+   "src": "NSE announcements",
+   "watch": false
+  },
   {
    "at": "2026-12-10 00:00",
    "company": "Gujarat Victory Forgings Limited",
