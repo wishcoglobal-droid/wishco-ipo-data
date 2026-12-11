@@ -1,8 +1,13 @@
 {
- "updated": "11 Dec 2026, 12:45 IST",
+ "updated": "11 Dec 2026, 12:52 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 0,
- "log": [],
+ "reads": 5,
+ "log": [
+  "Chittorgarh dashboards did not answer (old file kept)",
+  "Paptech Corp: HTTP Error 522: <none>",
+  "NDR InvIT Trust: The read operation timed out",
+  "Dasra Healthcare: The read operation timed out"
+ ],
  "ipos": {
   "3247": {
    "slug": "mahanadi-coalfields-ipo",
@@ -6139,7 +6144,7 @@
    "board": "Mainboard",
    "key": "sillvertonindustries",
    "url": "https://www.chittorgarh.com/ipo_subscription/sillverton-industries-ipo/2499/",
-   "t": 1796972117,
+   "t": 1796973617,
    "open": "2026-12-16",
    "close": "2026-12-18",
    "found": false
@@ -6187,7 +6192,7 @@
    "board": "Mainboard",
    "key": "anjalilabtech",
    "url": "https://www.chittorgarh.com/ipo_subscription/anjali-labtech-ipo/2786/",
-   "t": 1796972117,
+   "t": 1796973617,
    "open": "2026-12-18",
    "close": "2026-12-22",
    "found": false
