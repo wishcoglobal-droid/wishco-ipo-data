@@ -1,8 +1,22 @@
 {
- "updated": "11 Dec 2026, 13:00 IST",
+ "updated": "11 Dec 2026, 13:05 IST",
  "src": "Chittorgarh buyback pages (company filings)",
- "max_id": 271,
+ "max_id": 272,
  "items": [
+  {
+   "id": 272,
+   "first": "2026-12-11",
+   "name": "Oricon Enterprises Ltd.",
+   "type": "tender",
+   "price": 61.0,
+   "fv": 2.0,
+   "listing": "BSE, NSE",
+   "shares": 27500000,
+   "amt": 167.75,
+   "mp": 52.93,
+   "mpDate": "2026-12-11",
+   "url": "https://www.chittorgarh.com/buyback/x/272/"
+  },
   {
    "id": 271,
    "first": "2026-12-07",
@@ -557,11 +571,11 @@
   "246": 1796974244,
   "245": 1796974244,
   "271": 1796974063,
-  "272": 1796974230,
-  "273": 1796974231,
-  "274": 1796974233,
-  "275": 1796974235
+  "272": 1796974536,
+  "273": 1796974536,
+  "274": 1796974537,
+  "275": 1796974538
  },
- "reads": 13,
+ "reads": 4,
  "history": []
 }
