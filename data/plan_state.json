@@ -230,7 +230,8 @@
   "govindahnutrition|gmp|121116": "2026-12-11T16:36:55.566907+05:30",
   "lalbabaengineering|eod|2026-12-11": "2026-12-11T17:32:04.260841+05:30",
   "socialworthtechnologiesfibe|eod|2026-12-11": "2026-12-11T17:32:04.260841+05:30",
-  "govindahnutrition|gmp|121117": "2026-12-11T17:47:44.701049+05:30"
+  "govindahnutrition|gmp|121117": "2026-12-11T17:47:44.701049+05:30",
+  "atombergtechnologies|gmp|121118": "2026-12-11T18:53:15.222075+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -354,9 +355,9 @@
    "t": "2026-12-10T14:34:57.304621+05:30"
   },
   "atombergtechnologies": {
-   "g": 45.0,
+   "g": 49.5,
    "neg": false,
-   "t": "2026-12-11T14:36:45.919196+05:30"
+   "t": "2026-12-11T18:53:15.222075+05:30"
   },
   "govindahnutrition": {
    "g": 20.0,
