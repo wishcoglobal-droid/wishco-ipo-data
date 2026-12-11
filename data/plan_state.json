@@ -227,7 +227,9 @@
   "sobofilmsholdings|gmp|121112": "2026-12-11T12:37:25.667661+05:30",
   "atombergtechnologies|gmp|121114": "2026-12-11T14:36:45.919196+05:30",
   "incredholdings|gmp|121115": "2026-12-11T15:41:57.887654+05:30",
-  "govindahnutrition|gmp|121116": "2026-12-11T16:36:55.566907+05:30"
+  "govindahnutrition|gmp|121116": "2026-12-11T16:36:55.566907+05:30",
+  "lalbabaengineering|eod|2026-12-11": "2026-12-11T17:32:04.260841+05:30",
+  "socialworthtechnologiesfibe|eod|2026-12-11": "2026-12-11T17:32:04.260841+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -331,14 +333,14 @@
    "t": "2026-12-09T11:38:28.915986+05:30"
   },
   "lalbabaengineering": {
-   "g": 83.0,
+   "g": 85.0,
    "neg": false,
-   "t": "2026-12-11T08:09:37.406001+05:30"
+   "t": "2026-12-11T17:32:04.260841+05:30"
   },
   "socialworthtechnologiesfibe": {
    "g": 2.0,
    "neg": false,
-   "t": "2026-12-10T19:06:18.308754+05:30"
+   "t": "2026-12-11T17:32:04.260841+05:30"
   },
   "oravelstaysoyo": {
    "g": 0.6,
