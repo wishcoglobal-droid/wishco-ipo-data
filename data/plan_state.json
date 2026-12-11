@@ -233,7 +233,9 @@
   "govindahnutrition|gmp|121117": "2026-12-11T17:47:44.701049+05:30",
   "atombergtechnologies|gmp|121118": "2026-12-11T18:53:15.222075+05:30",
   "atombergtechnologies|anchor": "2026-12-11T19:03:12.180310+05:30",
-  "oravelstaysoyo|anchor": "2026-12-11T19:03:12.180310+05:30"
+  "oravelstaysoyo|anchor": "2026-12-11T19:03:12.180310+05:30",
+  "socialworthtechnologiesfibe|gmp|121119": "2026-12-11T19:47:48.837767+05:30",
+  "sillvertonindustries|gmp|121119": "2026-12-11T19:47:48.837767+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -342,9 +344,9 @@
    "t": "2026-12-11T17:32:04.260841+05:30"
   },
   "socialworthtechnologiesfibe": {
-   "g": 2.0,
+   "g": 4.5,
    "neg": false,
-   "t": "2026-12-11T17:32:04.260841+05:30"
+   "t": "2026-12-11T19:47:48.837767+05:30"
   },
   "oravelstaysoyo": {
    "g": 0.45,
@@ -387,9 +389,9 @@
    "t": "2026-12-11T08:09:37.406001+05:30"
   },
   "sillvertonindustries": {
-   "g": 0.0,
+   "g": 6.0,
    "neg": true,
-   "t": "2026-12-11T08:09:37.406001+05:30"
+   "t": "2026-12-11T19:47:48.837767+05:30"
   },
   "svatantramicrofin": {
    "g": 0.0,
