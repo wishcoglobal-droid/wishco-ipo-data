@@ -1,9 +1,9 @@
 {
- "updated": "11 Dec 2026, 15:12 IST",
- "checked": "11 Dec 2026, 15:12 IST",
+ "updated": "11 Dec 2026, 15:15 IST",
+ "checked": "11 Dec 2026, 15:15 IST",
  "src": "ipopremium.in",
  "gmp_col": "listing price",
- "ig_rows": 40,
+ "ig_rows": 0,
  "log": [],
  "ipos": [
   {
@@ -24,11 +24,9 @@
     "listing": "2026-12-28"
    },
    "det_t": 1796982138,
-   "gmp": 0.0,
-   "gmp_src": "Investorgain",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp": null,
+   "gmp_src": "IPO Premium",
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Appl Containers Ltd.",
@@ -68,13 +66,11 @@
      }
     }
    },
-   "det_t": 1796979046,
+   "det_t": 1796982358,
    "gmp": 0.0,
    "est": 819.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Hotel Polo Towers Ltd (MAINBOARD)",
@@ -96,7 +92,7 @@
    "det_t": 1796979950,
    "gmp": null,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Svatantra Microfin Ltd",
@@ -140,9 +136,7 @@
    "gmp": 0.0,
    "est": 110.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Sillverton Industries Ltd",
@@ -186,9 +180,7 @@
    "gmp": 0.0,
    "est": 72.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Dasra Healthcare Ltd",
@@ -232,9 +224,7 @@
    "gmp": 0.0,
    "est": 194.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Paptech Corp Ltd",
@@ -278,9 +268,7 @@
    "gmp": 0.0,
    "est": 100.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Alps Digital Devices Ltd",
@@ -324,9 +312,7 @@
    "gmp": 0.0,
    "est": 118.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Meta Tech Ventures Ltd",
@@ -358,9 +344,7 @@
    "gmp": 0.0,
    "est": 77.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Atomberg Technologies Ltd",
@@ -404,9 +388,7 @@
    "gmp": 45.0,
    "est": 172.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 39.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Oravel Stays Ltd. (OYO)",
@@ -450,9 +432,7 @@
    "gmp": 0.35,
    "est": 13.35,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.4,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Govindah Nutrition Ltd",
@@ -496,9 +476,7 @@
    "gmp": 10.0,
    "est": 188.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 10.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Social Worth Technologies Ltd (Fibe)",
@@ -542,9 +520,7 @@
    "gmp": 2.0,
    "est": 181.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 2.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Lalbaba Engineering Ltd.",
@@ -588,9 +564,7 @@
    "gmp": 86.0,
    "est": 508.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 86.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Aditya Creative Ornaments Ltd",
@@ -634,9 +608,7 @@
    "gmp": 0.5,
    "est": 106.5,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.5,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "InCred Holdings Ltd.",
@@ -680,9 +652,7 @@
    "gmp": 0.0,
    "est": 130.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Veritas Finance Ltd",
@@ -726,9 +696,7 @@
    "gmp": 0.0,
    "est": 351.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Sobo Films Holdings Ltd",
@@ -760,9 +728,7 @@
    "gmp": 1.0,
    "est": 82.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 1.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Milestone Gears Ltd",
@@ -779,9 +745,7 @@
    "gmp": 1.0,
    "est": 223.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 1.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Mother Agri Food Ltd",
@@ -798,9 +762,7 @@
    "gmp": 0.0,
    "est": 42.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Mehta Hitech Industries Ltd",
@@ -817,9 +779,7 @@
    "gmp": 21.0,
    "est": 261.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 21.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Gujarat Victory Forging Ltd.",
@@ -836,9 +796,7 @@
    "gmp": 0.5,
    "est": 152.5,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.5,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Cloud Interiors Ltd",
@@ -855,9 +813,7 @@
    "gmp": 0.0,
    "est": 66.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Shreyas Fabtech Ltd",
@@ -874,9 +830,7 @@
    "gmp": 2.0,
    "est": 72.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 2.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Yogiraj Powertech Ltd",
@@ -893,9 +847,7 @@
    "gmp": 1.0,
    "est": 82.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 1.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Integris Medtech Ltd",
@@ -909,11 +861,9 @@
    "status": "listed",
    "id": "1443",
    "url": "https://www.ipopremium.in/view/ipo/1443/integris-medtech-ltd",
-   "gmp": 12.0,
-   "gmp_src": "Investorgain",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 12.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp": null,
+   "gmp_src": "IPO Premium",
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Travelstack Tech Ltd",
@@ -927,11 +877,9 @@
    "status": "listed",
    "id": "1457",
    "url": "https://www.ipopremium.in/view/ipo/1457/travelstack-tech-ltd",
-   "gmp": 0.0,
-   "gmp_src": "Investorgain",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp": null,
+   "gmp_src": "IPO Premium",
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Tmc Transformers (India) Ltd.",
@@ -945,11 +893,9 @@
    "status": "listed",
    "id": "1459",
    "url": "https://www.ipopremium.in/view/ipo/1459/tmc-transformers",
-   "gmp": 14.0,
-   "gmp_src": "Investorgain",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 14.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp": null,
+   "gmp_src": "IPO Premium",
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Shree Balajee Tapes & Packaging Ltd",
@@ -963,11 +909,9 @@
    "status": "listed",
    "id": "1460",
    "url": "https://www.ipopremium.in/view/ipo/1460/shree-balajee-tapes-packaging-ltd",
-   "gmp": 0.0,
-   "gmp_src": "Investorgain",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 0.0,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp": null,
+   "gmp_src": "IPO Premium",
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   },
   {
    "name": "Vishwas Refoils & Consumer Ltd.",
@@ -981,11 +925,9 @@
    "status": "listed",
    "id": "1456",
    "url": "https://www.ipopremium.in/view/ipo/1456/vishwas-refoils-consumer-ltd",
-   "gmp": 2.5,
-   "gmp_src": "Investorgain",
-   "gmp_t": "11 Dec 2026, 15:12 IST",
-   "gmp_ig": 2.5,
-   "gmp_ig_t": "11 Dec 2026, 15:12 IST"
+   "gmp": null,
+   "gmp_src": "IPO Premium",
+   "gmp_t": "11 Dec 2026, 15:15 IST"
   }
  ]
 }
