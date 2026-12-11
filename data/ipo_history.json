@@ -945,6 +945,90 @@
     "b": 39979.0
    },
    "src": "IPO Premium at close 10 Dec 17:51"
+  },
+  {
+   "name": "Aditya Creative Ornaments",
+   "board": "SME",
+   "close": "2026-12-11",
+   "issue": 55.08,
+   "gp": 0.47,
+   "totx": 1.43,
+   "x": {
+    "q": 5.61,
+    "b": 0.39,
+    "s": 0.52,
+    "r": 0.84
+   },
+   "bid": 65.58,
+   "forms": {
+    "r": 969.0,
+    "s": 57.0,
+    "b": 85.0
+   },
+   "src": "IPO Premium at close 11 Dec 17:47"
+  },
+  {
+   "name": "InCred Holdings",
+   "board": "Mainboard",
+   "close": "2026-12-11",
+   "issue": 1494.05,
+   "gp": 0.46,
+   "totx": 4.48,
+   "x": {
+    "q": 12.86,
+    "b": 0.27,
+    "s": 1.51,
+    "r": 0.39
+   },
+   "bid": 4701.58,
+   "forms": {
+    "r": 135128.0,
+    "s": 5365.0,
+    "b": 1950.0
+   },
+   "src": "IPO Premium at close 11 Dec 17:47"
+  },
+  {
+   "name": "Veritas Finance",
+   "board": "Mainboard",
+   "close": "2026-12-11",
+   "issue": 1183.57,
+   "gp": 0.0,
+   "totx": 1.1,
+   "x": {
+    "q": 3.13,
+    "b": 0.02,
+    "s": 0.23,
+    "r": 0.12
+   },
+   "bid": 910.55,
+   "forms": {
+    "r": 32438.0,
+    "s": 671.0,
+    "b": 119.0
+   },
+   "src": "IPO Premium at close 11 Dec 17:47"
+  },
+  {
+   "name": "Sobo Films Holdings",
+   "board": "SME",
+   "close": "2026-12-11",
+   "issue": 27.8,
+   "gp": 1.23,
+   "totx": 1.44,
+   "x": {
+    "q": null,
+    "b": null,
+    "s": 0.24,
+    "r": 2.54
+   },
+   "bid": 38.08,
+   "forms": {
+    "r": 1295.0,
+    "s": 80.0,
+    "b": null
+   },
+   "src": "IPO Premium at close 11 Dec 17:47"
   }
  ]
 }
