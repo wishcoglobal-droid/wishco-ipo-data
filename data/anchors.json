@@ -1,10 +1,9 @@
 {
- "updated": "11 Dec 2026, 12:09 IST",
+ "updated": "11 Dec 2026, 12:17 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 2,
+ "reads": 0,
  "log": [
-  "TNA Solutions: totals do not match ({'rows': 2, 'shares': 434000, 'cr': 3.04, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "Shellz India: totals do not match ({'rows': 2, 'shares': 672000, 'cr': 12.03, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})"
+  "Chittorgarh dashboards did not answer (old file kept)"
  ],
  "ipos": {
   "3247": {
@@ -6194,136 +6193,6 @@
    "open": "2026-12-18",
    "close": "2026-12-22",
    "found": false
-  },
-  "3216": {
-   "slug": "tna-solutions-ipo",
-   "id": "3216",
-   "name": "TNA Solutions",
-   "board": "SME",
-   "key": "tnasolutions",
-   "url": "https://www.chittorgarh.com/ipo_subscription/tna-solutions-ipo/3216/",
-   "t": 1796971199,
-   "open": "2026-09-30",
-   "close": "2026-10-06",
-   "found": true,
-   "read": "11 Dec 2026, 12:09 IST",
-   "date": "29 Sep",
-   "bid": "2026-09-29",
-   "price": 70.0,
-   "lock30_shares": 768000,
-   "lock90_shares": 768000,
-   "ok": false,
-   "check": {
-    "rows": 2,
-    "shares": 434000,
-    "cr": 3.04,
-    "total_shares": null,
-    "total_cr": null,
-    "shares_match": false,
-    "cr_match": false,
-    "rows_off": []
-   },
-   "n": 2,
-   "amt": 3.04,
-   "mf": 0.0,
-   "ins": 0.0,
-   "schemes": "No mutual fund",
-   "tier": 0,
-   "tierWhy": "No large mutual fund, insurer or global fund",
-   "flags": 6,
-   "flagWhy": "2 small funds (CP Capital, Generational Capital) got ₹3.04 cr (100.00%); they may sell early. The rest are known names.",
-   "weak_pct": 100.0,
-   "rows": [
-    [
-     "CP CAPITAL LTD.",
-     "f",
-     1.53,
-     218000,
-     "CP CAPITAL"
-    ],
-    [
-     "GENERATIONAL CAPITAL BREAKOUT TRUST",
-     "f",
-     1.51,
-     216000,
-     "GENERATIONAL"
-    ]
-   ],
-   "mfN": [],
-   "fo": [
-    "CP CAPITAL LTD.",
-    "GENERATIONAL CAPITAL BREAKOUT TRUST"
-   ],
-   "more": 0,
-   "lock": [
-    "7 Nov",
-    "6 Jan"
-   ]
-  },
-  "2966": {
-   "slug": "shellz-india-ipo",
-   "id": "2966",
-   "name": "Shellz India",
-   "board": "SME",
-   "key": "shellz",
-   "url": "https://www.chittorgarh.com/ipo_subscription/shellz-india-ipo/2966/",
-   "t": 1796971199,
-   "open": "2026-10-15",
-   "close": "2026-10-19",
-   "found": true,
-   "read": "11 Dec 2026, 12:09 IST",
-   "date": "14 Oct",
-   "bid": "2026-10-14",
-   "price": 179.0,
-   "lock30_shares": 452400,
-   "lock90_shares": 452400,
-   "ok": false,
-   "check": {
-    "rows": 2,
-    "shares": 672000,
-    "cr": 12.03,
-    "total_shares": null,
-    "total_cr": null,
-    "shares_match": false,
-    "cr_match": false,
-    "rows_off": []
-   },
-   "n": 2,
-   "amt": 12.03,
-   "mf": 0.0,
-   "ins": 0.0,
-   "schemes": "No mutual fund",
-   "tier": 0,
-   "tierWhy": "No large mutual fund, insurer or global fund",
-   "flags": 6,
-   "flagWhy": "2 small funds (Sanshi, India Max Investment) got ₹12.03 cr (100.00%); they may sell early. The rest are known names.",
-   "weak_pct": 100.0,
-   "rows": [
-    [
-     "SANSHI FUND-I",
-     "f",
-     7.02,
-     392000,
-     "SANSHI"
-    ],
-    [
-     "INDIA MAX INVESTMENT FUND LTD.",
-     "f",
-     5.01,
-     280000,
-     "INDIA MAX INVESTMENT FUND"
-    ]
-   ],
-   "mfN": [],
-   "fo": [
-    "SANSHI FUND-I",
-    "INDIA MAX INVESTMENT FUND LTD."
-   ],
-   "more": 0,
-   "lock": [
-    "19 Nov",
-    "18 Jan"
-   ]
   }
  }
 }
