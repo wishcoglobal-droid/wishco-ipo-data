@@ -199,7 +199,7 @@ a{color:var(--bl)}
 .pcstudy{display:flex;flex-direction:column;gap:2px}.pcsg{font-size:11px;font-weight:800;color:var(--mu);text-transform:uppercase;margin:8px 0 2px}
 .pcck{display:flex;gap:10px;align-items:flex-start;padding:7px 2px;border-bottom:1px solid var(--ln)}.pcck input{width:20px;height:20px;margin-top:2px;accent-color:var(--ac)}.pcck span{display:flex;flex-direction:column}.pcck small{color:var(--mu);font-size:11.5px}
 .pcfull{position:fixed;inset:0;z-index:60;background:var(--card);padding:8px 8px env(safe-area-inset-bottom,8px);overflow:hidden}
-.yoy td.up,.yoy b.up{color:var(--up)}.yoy td.dn,.yoy b.dn{color:var(--dn)}.yoy td.fl,.yoy td.na{color:var(--mu)}.yoy .tbl{margin-top:4px}.yoy svg{cursor:crosshair}
+.yoy .tbl th,.yoy .tbl td{white-space:nowrap;padding:6px 5px;font-size:12px}.yoy span.up{color:var(--up)}.yoy span.dn{color:var(--dn)}.yoy td.up,.yoy b.up{color:var(--up)}.yoy td.dn,.yoy b.dn{color:var(--dn)}.yoy td.fl,.yoy td.na{color:var(--mu)}.yoy .tbl{margin-top:4px}.yoy svg{cursor:crosshair}
 .chart text{font-family:var(--f);font-size:11px;fill:var(--mu)}
 .pick{font-size:12.5px;color:var(--mu);min-height:1.3em}
 .pick b{color:var(--fg)}
@@ -480,6 +480,29 @@ function toCandles(pts, iv) {
   return out;
 }
 function cssVar(n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim() || '#888'; }
+const KHARIF_K = ['Moongfali', 'Soybean', 'Guar', 'Moong', 'Moth', 'Urad', 'Tur', 'Til', 'Castor', 'Bajra', 'Maize', 'Jowar', 'Cotton', 'Lal Mirch', 'Haldi', 'Basmati', 'Sunflower'];
+function rainOf(c) { const R = D.rain; if (!R || !R.by[c.key]) return []; const b = R.by[c.key]; return R.weeks.map((w, i) => ({ w, r: b.r[i], n: b.n[i] })); }
+function rainSeasonCard(c) {
+  if (c.bullion) return null; const R = rainOf(c); if (!R.length) return null;
+  const kh = KHARIF_K.includes(c.key), ser = yoySeries(c);
+  const near = (d) => { const t = dayT(d); let b = null, bd = 1e18; for (const p of ser) { const dd = Math.abs(dayT(p.date) - t); if (dd < bd && dd <= 15 * 864e5) { bd = dd; b = p; } } return b; };
+  const now = new Date(), Y = now.getUTCFullYear(), rows = [];
+  for (let y = 2022; y <= Y; y++) {
+    const [r0, r1, p0, p1, lab] = kh ? [`${y}-06-01`, `${y}-09-30`, `${y}-10-01`, `${y}-12-31`, `${y}`] : [`${y}-10-01`, `${y + 1}-02-28`, `${y + 1}-03-01`, `${y + 1}-05-31`, `${y}-${String(y + 1).slice(2)}`];
+    if (r0 > iso10(Date.now())) break;
+    const wk = R.filter((x) => x.w >= r0 && x.w <= r1); if (!wk.length) continue;
+    const rain = wk.reduce((a, x) => a + (x.r || 0), 0), norm = wk.reduce((a, x) => a + (x.n || 0), 0), run = r1 > iso10(Date.now());
+    const a = near(p0), b = near(p1);
+    rows.push({ lab: lab + (run ? '*' : ''), rain, norm, a, b, run });
+  }
+  if (!rows.length) return null;
+  const tb = h('table', {}, h('tr', {}, h('th', { text: kh ? 'Kharif' : 'Rabi' }), h('th', { text: 'Rain mm' }), h('th', { text: kh ? '₹ 1 Oct' : '₹ 1 Mar' }), h('th', { text: kh ? '₹ 31 Dec' : '₹ 31 May' }), h('th', { text: 'Chg' })));
+  rows.reverse().forEach((x) => { const dv = x.norm ? x.rain / x.norm - 1 : null, ch = x.a && x.b ? x.b.price / x.a.price - 1 : null;
+    tb.append(h('tr', {}, h('td', { text: x.lab }), h('td', {}, inr(Math.round(x.rain)) + ' ', h('span', { class: chgCls(dv), style: 'font-weight:700', text: pct(dv, 0) })), h('td', { text: x.a ? inr(x.a.price) : '–' }), h('td', { text: x.b ? inr(x.b.price) : x.run ? 'running' : '–' }), h('td', { class: chgCls(ch), text: pct(ch) }))); });
+  return h('div', { class: 'card yoy' }, secHead('Rain vs price by season', kh ? 'Monsoon rain (Jun–Sep) and the price after harvest (Oct–Dec)' : 'Rabi rain (Oct–Feb) and the price after harvest (Mar–May)'), h('div', { class: 'tbl' }, tb),
+    h('p', { class: 'note', text: 'Rain in mm, ' + (kh ? 'Jun–Sep' : 'Oct–Feb') + '; price on ' + (kh ? '1 Oct and 31 Dec' : '1 Mar and 31 May') + '; * season still running. Rain: NASA POWER, average of the main growing districts, 10-year normal for the same weeks. Prices: benchmark series and weekly history; "–" where no price is recorded for that date yet. Study only, not advice.' }),
+    h('button', { type: 'button', class: 'rbtn', onclick: () => { const o = pcCfg(); o.ind.rain = true; o.p = '3Y'; pcSave(o); go('chart-' + c.id); } }, icon('pulse'), 'Open chart with rain'));
+}
 function proChartView(c) {
   const s = setScreen(false, c.name + ' · Chart');
   if (!D) return loadingView(s);
@@ -497,7 +520,7 @@ function proChartView(c) {
   const ICON = (d) => { const sv = S('svg', { viewBox: '0 0 24 24', class: 'ic', 'aria-hidden': 'true' }); sv.innerHTML = d; return sv; };
   const iconBtn = (title, d, fn) => { const b = h('button', { type: 'button', class: 'pcib', title, 'aria-label': title }, ICON(d)); b.addEventListener('click', fn); return b; };
   const STUDIES = [['Indicators', [['sma20', 'SMA 20', 'Simple average of the last 20 bars'], ['sma50', 'SMA 50', '50-bar average'], ['sma200', 'SMA 200', '200-bar average, long trend'], ['ema20', 'EMA 20', 'Exponential average, reacts faster'], ['bb', 'Bollinger bands', '20-bar average ± 2 standard deviations'], ['rsi', 'RSI 14', 'Momentum 0–100: above 70 stretched up, below 30 stretched down']]],
-    ['Levels and extras', [['msp', 'MSP lines', 'This season and next season MSP'], ['sr', 'Support / resistance', 'Lowest low and highest high of the last 10 bars'], ['hl', 'High / low markers', 'Highest and lowest point of the period'], ['yoy', 'Year-earlier line', 'Price on the same date a year before'], ['vol', c.bullion ? 'Volume' : 'Mandis reporting', c.bullion ? 'Contracts traded (MCX)' : 'How many mandis gave a price that day']]]];
+    ['Levels and extras', [['msp', 'MSP lines', 'This season and next season MSP'], ['sr', 'Support / resistance', 'Lowest low and highest high of the last 10 bars'], ['hl', 'High / low markers', 'Highest and lowest point of the period'], ['yoy', 'Year-earlier line', 'Price on the same date a year before'], ['vol', c.bullion ? 'Volume' : 'Mandis reporting', c.bullion ? 'Contracts traded (MCX)' : 'How many mandis gave a price that day']].concat(c.bullion ? [] : [['rain', 'Rain (weekly)', 'Weekly rain in the growing districts (bars) and the 10-year normal (line), NASA POWER']])]];
   function sheet(title, body) {
     const bg = h('div', { class: 'pcsbg' }), sh = h('div', { class: 'pcsheet', role: 'dialog', 'aria-label': title });
     const close = () => { bg.remove(); sh.remove(); };
@@ -585,6 +608,10 @@ function proChartView(c) {
     if (O.ind.ema20) ind['EMA20'] = [line(ema(cl, 20), T.up, '', true), ema(cl, 20), T.up];
     if (O.ind.bb) { const bb = bands(cl, 20, 2); ind['BB↑'] = [line(bb.map((x) => x && x[0]), T.mu, '', true, 1), bb.map((x) => x && x[0]), T.mu]; ind['BB↓'] = [line(bb.map((x) => x && x[1]), T.mu, '', true, 1), bb.map((x) => x && x[1]), T.mu]; }
     if (O.ind.yoy) { const by = {}; all.forEach((p) => { by[p.date] = p.price; }); const ys = base.map((x) => { const t = dayT(x.time) - 365 * 864e5; for (let k = 0; k <= 10; k++) { const a = by[iso10(t - k * 864e5)] ?? by[iso10(t + k * 864e5)]; if (a != null) return a; } return null; }); ind['Yr ago'] = [line(ys, T.gr, '', true, 1.5), ys, T.gr]; }
+    if (O.ind.rain && !c.bullion) { const R = rainOf(c); if (R.length) { const rs = chart.addHistogramSeries({ priceScaleId: 'rain', lastValueVisible: false, priceLineVisible: false, color: '#2A8BD066' }); const rn = chart.addLineSeries({ priceScaleId: 'rain', color: T.mu, lineWidth: 1, lineStyle: 2, lineType: LW.LineType.WithSteps, lastValueVisible: false, priceLineVisible: false, crosshairMarkerVisible: false });
+      chart.priceScale('rain').applyOptions({ scaleMargins: O.ind.vol ? { top: 0.6, bottom: 0.2 } : { top: 0.72, bottom: 0 } });
+      const rr = R.filter((x) => x.r != null); rs.setData(rr.map((x) => ({ time: x.w, value: x.r, color: x.n && x.r >= x.n ? '#2A8BD0AA' : '#2A8BD055' }))); rn.setData(R.map((x) => ({ time: x.w, value: x.n || 0 })));
+      ind['Rain wk'] = [null, base.map((x) => { const w = bucketKey(x.time, 'W'); const f = R.find((y) => y.w === w); return f ? f.r : null; }), '#2A8BD0']; } }
     if (O.ind.vol) { const vs = chart.addHistogramSeries({ priceScaleId: 'vol', priceFormat: { type: 'volume' }, lastValueVisible: false, priceLineVisible: false, color: T.gr + '66' }); chart.priceScale('vol').applyOptions({ scaleMargins: { top: 0.82, bottom: 0 } }); vs.setData(base.filter((x) => x.n).map((x) => ({ time: x.time, value: Math.round(x.n / (x.cnt || 1)) }))); }
     const m = mspOf(c);
     if (O.ind.msp && m && m.now) main.createPriceLine({ price: m.now, color: T.ac, lineWidth: 1, lineStyle: 2, axisLabelVisible: true, title: 'MSP' });
@@ -606,7 +633,7 @@ function proChartView(c) {
       const kids = [h('b', { text: fmtDate(x.time) + (isBar && iv !== 'D' ? (iv === 'W' ? ' (week)' : ' (month)') : '') })];
       if (isBar && O.t !== 'col') kids.push(` O ${inr(Math.round(x.open))} H ${inr(Math.round(x.high))} L ${inr(Math.round(x.low))} C ${inr(Math.round(x.close))}`); else kids.push(' ' + fmt(O.t === 'col' && x.cnt ? x.sum / x.cnt : x.close));
       if (prev) { const ch = x.close / prev.close - 1; kids.push(' ', h('span', { class: chgCls(ch), text: pct(ch, 2) })); }
-      Object.entries(ind).forEach(([k, [, vals, col]]) => { if (vals[i] != null) kids.push(' · ', h('span', { style: `color:${col}`, text: k + ' ' + inr(Math.round(vals[i])) })); });
+      Object.entries(ind).forEach(([k, [, vals, col]]) => { if (vals[i] != null) kids.push(' · ', h('span', { style: `color:${col}`, text: k + ' ' + (k === 'Rain wk' ? vals[i] + ' mm' : inr(Math.round(vals[i]))) })); });
       if (x.n) kids.push(' · ' + (c.bullion ? 'vol ' : 'mandis ') + inr(Math.round(x.n / (x.cnt || 1))) + (x.cnt > 1 ? ' avg' : ''));
       legend.replaceChildren(...kids); };
     const idx = {}; base.forEach((x, i) => { idx[x.time] = i; });
