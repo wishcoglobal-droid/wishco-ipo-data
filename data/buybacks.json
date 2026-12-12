@@ -1,8 +1,23 @@
 {
- "updated": "12 Dec 2026, 16:08 IST",
+ "updated": "12 Dec 2026, 16:23 IST",
  "src": "Chittorgarh buyback pages (company filings)",
- "max_id": 272,
+ "max_id": 273,
  "items": [
+  {
+   "id": 273,
+   "first": "2026-12-12",
+   "name": "Niit Learning Systems Ltd.",
+   "type": "tender",
+   "price": 220.0,
+   "fv": 10.0,
+   "listing": "BSE, NSE",
+   "shares": 8250000,
+   "pct": 5.99,
+   "amt": 181.5,
+   "mp": 199.9,
+   "mpDate": "2026-12-12",
+   "url": "https://www.chittorgarh.com/buyback/x/273/"
+  },
   {
    "id": 272,
    "first": "2026-12-11",
@@ -586,11 +601,11 @@
   "245": 1797071895,
   "271": 1797071891,
   "272": 1797071891,
-  "273": 1797071889,
-  "274": 1797071890,
-  "275": 1797071890,
-  "276": 1797071891
+  "273": 1797072794,
+  "274": 1797072795,
+  "275": 1797072795,
+  "276": 1797072796
  },
- "reads": 17,
+ "reads": 4,
  "history": []
 }
