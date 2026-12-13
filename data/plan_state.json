@@ -254,7 +254,8 @@
   "socialworthtechnologiesfibe|gmp|121310": "2026-12-13T10:38:40.882201+05:30",
   "svatantramicrofin|gmp|121310": "2026-12-13T10:38:40.882201+05:30",
   "socialworthtechnologiesfibe|gmp|121312": "2026-12-13T12:38:52.921653+05:30",
-  "svatantramicrofin|gmp|121312": "2026-12-13T12:38:52.921653+05:30"
+  "svatantramicrofin|gmp|121312": "2026-12-13T12:38:52.921653+05:30",
+  "govindahnutrition|gmp|121316": "2026-12-13T16:39:38.975617+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -383,9 +384,9 @@
    "t": "2026-12-12T17:38:37.949224+05:30"
   },
   "govindahnutrition": {
-   "g": 20.0,
+   "g": 25.0,
    "neg": false,
-   "t": "2026-12-12T17:38:37.949224+05:30"
+   "t": "2026-12-13T16:39:38.975617+05:30"
   },
   "alpsdigitaldevices": {
    "g": 0.0,
