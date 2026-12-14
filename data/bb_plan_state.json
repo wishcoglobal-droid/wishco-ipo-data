@@ -26,7 +26,8 @@
   "263|close": "2026-12-06T14:08:04.313458+05:30",
   "272|new": "2026-12-11T13:06:06.520415+05:30",
   "273|new": "2026-12-12T16:23:32.826597+05:30",
-  "267|open": "2026-12-14T10:04:31.664583+05:30"
+  "267|open": "2026-12-14T10:04:31.664583+05:30",
+  "270|new": "2026-12-14T16:51:44.545888+05:30"
  },
  "offset": 456681994,
  "chats": [
@@ -39,7 +40,8 @@
   "sukhjit starch & chemicals ltd.": "SUKHJITS.NS",
   "supriya lifescience ltd.": "SUPRIYA.NS",
   "oricon enterprises ltd.": "ORICONENT.NS",
-  "niit learning systems ltd.": "NIITMTS.NS"
+  "niit learning systems ltd.": "NIITMTS.NS",
+  "bluechip tex industries ltd.": null
  },
  "menu": 1,
  "owner": 9149037975,
