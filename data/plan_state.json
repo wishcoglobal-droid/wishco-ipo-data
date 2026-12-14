@@ -262,7 +262,8 @@
   "govindahnutrition|eod|2026-12-13": "2026-12-13T17:39:54.426570+05:30",
   "oravelstaysoyo|eod|2026-12-13": "2026-12-13T17:39:54.426570+05:30",
   "govindahnutrition|gmp|121318": "2026-12-13T18:54:38.010819+05:30",
-  "socialworthtechnologiesfibe|gmp|121320": "2026-12-13T20:43:31.979486+05:30"
+  "socialworthtechnologiesfibe|gmp|121320": "2026-12-13T20:43:31.979486+05:30",
+  "govindahnutrition|gmp|121408": "2026-12-14T08:04:25.433429+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -391,9 +392,9 @@
    "t": "2026-12-13T17:39:54.426570+05:30"
   },
   "govindahnutrition": {
-   "g": 30.0,
+   "g": 34.0,
    "neg": false,
-   "t": "2026-12-13T18:54:38.010819+05:30"
+   "t": "2026-12-14T08:04:25.433429+05:30"
   },
   "alpsdigitaldevices": {
    "g": 0.0,
