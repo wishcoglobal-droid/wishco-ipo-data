@@ -1,11 +1,11 @@
 {
- "updated": "14 Dec 2026, 15:00 IST",
+ "updated": "14 Dec 2026, 15:05 IST",
  "src": "nseindia.com RSS",
- "feed_items": {},
- "log": [
-  "NSE announcements: HTTP Error 403: Forbidden",
-  "NSE offer documents: HTTP Error 403: Forbidden"
- ],
+ "feed_items": {
+  "NSE announcements": 610,
+  "NSE offer documents": 17
+ },
+ "log": [],
  "items": [
   {
    "at": "2026-12-14 00:00",
@@ -48,6 +48,15 @@
    "company": "Ask Food And Beverages Limited",
    "text": "Ask Food And Beverages Limited has filled DP_DRHP for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/Registration_12122026002702_DRHP.pdf",
+   "kind": "DRHP",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-11 00:00",
+   "company": "Ask Food And Beverages Limited",
+   "text": "Ask Food And Beverages Limited has filled DP_DRHP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/AD_IPO_8112_14122026145121.zip",
    "kind": "DRHP",
    "src": "NSE offer documents",
    "watch": false
