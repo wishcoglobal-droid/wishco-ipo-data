@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-14",
+ "ipos": {
+  "Gujarat Victory Forging Ltd.": {
+   "board": "Mainboard",
+   "price": 152.0,
+   "est": 152.5,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Shreyas Fabtech Ltd": {
+   "board": "SME",
+   "price": 70.0,
+   "est": 73.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Cloud Interiors Ltd": {
+   "board": "SME",
+   "price": 66.0,
+   "est": 66.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Yogiraj Powertech Ltd": {
+   "board": "SME",
+   "price": 81.0,
+   "est": 82.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  }
+ }
+}
