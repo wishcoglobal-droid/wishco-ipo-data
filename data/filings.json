@@ -1,12 +1,21 @@
 {
- "updated": "14 Dec 2026, 11:34 IST",
+ "updated": "14 Dec 2026, 11:39 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 274,
+  "NSE announcements": 281,
   "NSE offer documents": 16
  },
  "log": [],
  "items": [
+  {
+   "at": "2026-12-14 00:00",
+   "company": "Mehta Hitech Industries Limited",
+   "text": "Mehta Hitech Industries Limited has filled PROSP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/FP_INE1FZX01016_14DEC2026.pdf",
+   "kind": "Prospectus",
+   "src": "NSE offer documents",
+   "watch": false
+  },
   {
    "at": "2026-12-11 11:54",
    "company": "NDR INVIT Trust",
