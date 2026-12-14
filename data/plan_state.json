@@ -270,7 +270,8 @@
   "socialworthtechnologiesfibe|gmp|121410": "2026-12-14T10:39:46.069897+05:30",
   "aparadvertisers|new": "2026-12-14T10:39:46.069897+05:30",
   "atombergtechnologies|gmp|121411": "2026-12-14T11:39:45.563724+05:30",
-  "haritindustries|new": "2026-12-14T11:39:45.563724+05:30"
+  "haritindustries|new": "2026-12-14T11:39:45.563724+05:30",
+  "socialworthtechnologiesfibe|gmp|121411": "2026-12-14T11:45:03.655402+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -379,9 +380,9 @@
    "t": "2026-12-13T17:39:54.426570+05:30"
   },
   "socialworthtechnologiesfibe": {
-   "g": 4.5,
+   "g": 2.5,
    "neg": false,
-   "t": "2026-12-14T10:39:46.069897+05:30"
+   "t": "2026-12-14T11:45:03.655402+05:30"
   },
   "oravelstaysoyo": {
    "g": 0.5,
