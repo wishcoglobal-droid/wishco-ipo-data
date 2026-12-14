@@ -1029,6 +1029,48 @@
     "b": null
    },
    "src": "IPO Premium at close 11 Dec 17:47"
+  },
+  {
+   "name": "Lalbaba Engineering",
+   "board": "Mainboard",
+   "close": "2026-12-14",
+   "issue": 967.0,
+   "gp": 22.27,
+   "totx": 66.16,
+   "x": {
+    "q": 148.87,
+    "b": 15.8,
+    "s": 55.42,
+    "r": 14.9
+   },
+   "bid": 44784.85,
+   "forms": {
+    "r": 3413418.0,
+    "s": 129571.0,
+    "b": 73893.0
+   },
+   "src": "IPO Premium at close 14 Dec 17:51"
+  },
+  {
+   "name": "Social Worth Technologies Ltd (Fibe)",
+   "board": "Mainboard",
+   "close": "2026-12-14",
+   "issue": 1418.39,
+   "gp": 1.01,
+   "totx": 2.84,
+   "x": {
+    "q": 7.3,
+    "b": 0.41,
+    "s": 1.15,
+    "r": 0.29
+   },
+   "bid": 2826.71,
+   "forms": {
+    "r": 96376.0,
+    "s": 3920.0,
+    "b": 2760.0
+   },
+   "src": "IPO Premium at close 14 Dec 17:51"
   }
  ]
 }
