@@ -1,12 +1,21 @@
 {
- "updated": "14 Dec 2026, 16:10 IST",
+ "updated": "14 Dec 2026, 16:15 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 842,
+  "NSE announcements": 849,
   "NSE offer documents": 17
  },
  "log": [],
  "items": [
+  {
+   "at": "2026-12-14 16:11",
+   "company": "Shreyas Fabtech Limited",
+   "text": "Shreyas Fabtech Limited has informed the Exchange about Copy of Newspaper Publication of Basis of Allotment Advertisement pursuant to Initial Public Offer of the company",
+   "url": "https://nsearchives.nseindia.in/corporate/SHREYASINC_14122026161109_AdBOA.pdf",
+   "kind": "IPO",
+   "src": "NSE announcements",
+   "watch": false
+  },
   {
    "at": "2026-12-14 00:00",
    "company": "Mehta Hitech Industries Limited",
