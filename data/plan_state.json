@@ -271,7 +271,8 @@
   "aparadvertisers|new": "2026-12-14T10:39:46.069897+05:30",
   "atombergtechnologies|gmp|121411": "2026-12-14T11:39:45.563724+05:30",
   "haritindustries|new": "2026-12-14T11:39:45.563724+05:30",
-  "socialworthtechnologiesfibe|gmp|121411": "2026-12-14T11:45:03.655402+05:30"
+  "socialworthtechnologiesfibe|gmp|121411": "2026-12-14T11:45:03.655402+05:30",
+  "sillvertonindustries|gmp|121414": "2026-12-14T14:40:48.514369+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -425,9 +426,9 @@
    "t": "2026-12-11T08:09:37.406001+05:30"
   },
   "sillvertonindustries": {
-   "g": 7.0,
+   "g": 5.0,
    "neg": true,
-   "t": "2026-12-12T10:39:41.827095+05:30"
+   "t": "2026-12-14T14:40:48.514369+05:30"
   },
   "svatantramicrofin": {
    "g": 9.0,
