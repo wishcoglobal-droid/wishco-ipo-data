@@ -1,8 +1,8 @@
 {
- "updated": "14 Dec 2026, 21:21 IST",
+ "updated": "14 Dec 2026, 21:36 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 1417,
+  "NSE announcements": 1419,
   "NSE offer documents": 17
  },
  "log": [],
@@ -49,6 +49,15 @@
    "text": "Milestone Gears Limited has filled ADV for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE1V5E01021_14DEC2026.pdf",
    "kind": "Advertisement",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-14 00:00",
+   "company": "Incred Holdings Limited",
+   "text": "Incred Holdings Limited has filled PROSP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/FP_INE732W01014_14DEC2026.pdf",
+   "kind": "Prospectus",
    "src": "NSE offer documents",
    "watch": false
   },
