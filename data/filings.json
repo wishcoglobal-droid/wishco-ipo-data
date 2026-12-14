@@ -1,8 +1,8 @@
 {
- "updated": "14 Dec 2026, 19:36 IST",
+ "updated": "14 Dec 2026, 19:51 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 1328,
+  "NSE announcements": 1357,
   "NSE offer documents": 17
  },
  "log": [],
@@ -31,6 +31,24 @@
    "text": "Veritas Finance Limited has filled PROSP for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/FP_INE448U01011_14DEC2026.pdf",
    "kind": "Prospectus",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-14 00:00",
+   "company": "Mehta Hitech Industries Limited",
+   "text": "Mehta Hitech Industries Limited has filled ADV for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/ADV_INE1FZX01016_14DEC2026.pdf",
+   "kind": "Advertisement",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-14 00:00",
+   "company": "Milestone Gears Limited",
+   "text": "Milestone Gears Limited has filled ADV for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/ADV_INE1V5E01021_14DEC2026.pdf",
+   "kind": "Advertisement",
    "src": "NSE offer documents",
    "watch": false
   },
