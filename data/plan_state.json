@@ -290,7 +290,9 @@
   "translinetechnologies|new": "2026-12-15T16:51:30.928582+05:30",
   "svatantramicrofin|gmp|121518": "2026-12-15T18:05:02.035860+05:30",
   "translinetechnologies|gmp|121518": "2026-12-15T18:05:02.035860+05:30",
-  "alpsdigitaldevices|anchor": "2026-12-15T19:04:41.433513+05:30"
+  "alpsdigitaldevices|anchor": "2026-12-15T19:04:41.433513+05:30",
+  "sillvertonindustries|gmp|121519": "2026-12-15T19:51:07.011614+05:30",
+  "anjalilabtech|gmp|121519": "2026-12-15T19:51:07.011614+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -444,9 +446,9 @@
    "t": "2026-12-15T16:51:30.928582+05:30"
   },
   "sillvertonindustries": {
-   "g": 8.5,
-   "neg": true,
-   "t": "2026-12-15T16:51:30.928582+05:30"
+   "g": 10.0,
+   "neg": false,
+   "t": "2026-12-15T19:51:07.011614+05:30"
   },
   "svatantramicrofin": {
    "g": 3.0,
@@ -484,9 +486,9 @@
    "t": "2026-12-14T11:39:45.563724+05:30"
   },
   "anjalilabtech": {
-   "g": 250.0,
+   "g": 275.0,
    "neg": false,
-   "t": "2026-12-15T16:51:30.928582+05:30"
+   "t": "2026-12-15T19:51:07.011614+05:30"
   },
   "translinetechnologies": {
    "g": 15.0,

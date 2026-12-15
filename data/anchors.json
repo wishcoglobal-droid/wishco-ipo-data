@@ -1,8 +1,37 @@
 {
- "updated": "15 Dec 2026, 19:34 IST",
+ "updated": "15 Dec 2026, 19:50 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 0,
- "log": [],
+ "reads": 28,
+ "log": [
+  "Carver Roboweld: totals do not match ({'rows': 2, 'shares': 556800, 'cr': 4.45, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "TNA Solutions: The read operation timed out",
+  "Wiscon Industries: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Vaibhav Vyapaar: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "R.K.Fashion Accessories: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Core4 Engineers: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Shellz India: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Ravita Engineering Services: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Ajwa Projects: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Acme India Industries: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Paptech Corp: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "NDR InvIT Trust: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Shree Balajee Tapes & Packaging: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Svatantra Microfin: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Meta Tech Ventures: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Apar Advertisers: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Carlsberg India: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Ujin Pharma: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Cloud Interiors: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Yogiraj Powertech: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Harit Industries: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Anjali Labtech: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Govindah Nutrition: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Sobo Films Holdings: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Hotel Polo Towers: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Appl Containers: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Sillverton Industries: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Dasra Healthcare: <urlopen error Chittorgarh skipped for this run (not answering)>"
+ ],
  "ipos": {
   "3247": {
    "slug": "mahanadi-coalfields-ipo",
@@ -6134,6 +6163,139 @@
    "open": "2026-12-17",
    "close": "2026-12-21",
    "found": false
+  },
+  "3239": {
+   "slug": "carver-roboweld-ipo",
+   "id": "3239",
+   "name": "Carver Roboweld",
+   "board": "SME",
+   "key": "carverroboweld",
+   "url": "https://www.chittorgarh.com/ipo_subscription/carver-roboweld-ipo/3239/",
+   "t": 1797344383,
+   "open": "2026-10-28",
+   "close": "2026-10-30",
+   "found": true,
+   "read": "15 Dec 2026, 19:49 IST",
+   "date": "27 Oct",
+   "bid": "2026-10-27",
+   "price": 80.0,
+   "lock30_shares": 498400,
+   "lock90_shares": 498400,
+   "ok": false,
+   "check": {
+    "rows": 2,
+    "shares": 556800,
+    "cr": 4.45,
+    "total_shares": null,
+    "total_cr": null,
+    "shares_match": false,
+    "cr_match": false,
+    "rows_off": []
+   },
+   "n": 2,
+   "amt": 4.45,
+   "mf": 0.0,
+   "ins": 0.0,
+   "schemes": "No mutual fund",
+   "tier": 0,
+   "tierWhy": "No large mutual fund, insurer or global fund",
+   "flags": 6,
+   "flagWhy": "2 small funds (31 Degrees, Smart Horizon) got ₹4.45 cr (100.00%); they may sell early. The rest are known names.",
+   "weak_pct": 100.0,
+   "rows": [
+    [
+     "31 DEGREES NORTH INDIA OPPORTUNITIES FUND",
+     "f",
+     2.44,
+     305600,
+     "31 DEGREES"
+    ],
+    [
+     "SMART HORIZON OPPORTUNITY FUND",
+     "f",
+     2.01,
+     251200,
+     "SMART HORIZON"
+    ]
+   ],
+   "mfN": [],
+   "fo": [
+    "31 DEGREES NORTH INDIA OPPORTUNITIES FUND",
+    "SMART HORIZON OPPORTUNITY FUND"
+   ],
+   "more": 0
+  },
+  "3216": {
+   "slug": "tna-solutions-ipo",
+   "id": "3216",
+   "name": "TNA Solutions",
+   "board": "SME",
+   "key": "tnasolutions",
+   "url": "https://www.chittorgarh.com/ipo_subscription/tna-solutions-ipo/3216/"
+  },
+  "3202": {
+   "slug": "wiscon-industries-ipo",
+   "id": "3202",
+   "name": "Wiscon Industries",
+   "board": "SME",
+   "key": "wisconindustries",
+   "url": "https://www.chittorgarh.com/ipo_subscription/wiscon-industries-ipo/3202/"
+  },
+  "3180": {
+   "slug": "vaibhav-vyapaar-ipo",
+   "id": "3180",
+   "name": "Vaibhav Vyapaar",
+   "board": "SME",
+   "key": "vaibhavvyapaar",
+   "url": "https://www.chittorgarh.com/ipo_subscription/vaibhav-vyapaar-ipo/3180/"
+  },
+  "3138": {
+   "slug": "rkfashion-accessories-ipo",
+   "id": "3138",
+   "name": "R.K.Fashion Accessories",
+   "board": "SME",
+   "key": "rkfashionaccessories",
+   "url": "https://www.chittorgarh.com/ipo_subscription/rkfashion-accessories-ipo/3138/"
+  },
+  "2969": {
+   "slug": "core4-engineers-ipo",
+   "id": "2969",
+   "name": "Core4 Engineers",
+   "board": "SME",
+   "key": "core4engineers",
+   "url": "https://www.chittorgarh.com/ipo_subscription/core4-engineers-ipo/2969/"
+  },
+  "2966": {
+   "slug": "shellz-india-ipo",
+   "id": "2966",
+   "name": "Shellz India",
+   "board": "SME",
+   "key": "shellz",
+   "url": "https://www.chittorgarh.com/ipo_subscription/shellz-india-ipo/2966/"
+  },
+  "2959": {
+   "slug": "ravita-engineering-services-ipo",
+   "id": "2959",
+   "name": "Ravita Engineering Services",
+   "board": "SME",
+   "key": "ravitaengineeringservices",
+   "url": "https://www.chittorgarh.com/ipo_subscription/ravita-engineering-services-ipo/2959/"
+  },
+  "2761": {
+   "slug": "ajwa-projects-ipo",
+   "id": "2761",
+   "name": "Ajwa Projects",
+   "board": "SME",
+   "key": "ajwaprojects",
+   "url": "https://www.chittorgarh.com/ipo_subscription/ajwa-projects-ipo/2761/"
+  },
+  "2748": {
+   "slug": "acme-india-industries-ipo",
+   "id": "2748",
+   "name": "Acme India Industries",
+   "board": "SME",
+   "key": "acmeindustries",
+   "url": "https://www.chittorgarh.com/ipo_subscription/acme-india-industries-ipo/2748/"
   }
  }
 }
