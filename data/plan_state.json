@@ -289,7 +289,8 @@
   "anjalilabtech|new": "2026-12-15T16:51:30.928582+05:30",
   "translinetechnologies|new": "2026-12-15T16:51:30.928582+05:30",
   "svatantramicrofin|gmp|121518": "2026-12-15T18:05:02.035860+05:30",
-  "translinetechnologies|gmp|121518": "2026-12-15T18:05:02.035860+05:30"
+  "translinetechnologies|gmp|121518": "2026-12-15T18:05:02.035860+05:30",
+  "alpsdigitaldevices|anchor": "2026-12-15T19:04:41.433513+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -425,7 +426,7 @@
   "alpsdigitaldevices": {
    "g": 0.0,
    "neg": true,
-   "t": "2026-12-15T16:51:30.928582+05:30"
+   "t": "2026-12-15T19:04:41.433513+05:30"
   },
   "dasrahealthcare": {
    "g": 25.0,
