@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-15",
+ "ipos": {
+  "Milestone Gears Ltd": {
+   "board": "Mainboard",
+   "price": 222.0,
+   "est": 228.0,
+   "pre": [],
+   "live": [],
+   "sent": [],
+   "peak_q": 0
+  },
+  "Mother Agri Food Ltd": {
+   "board": "SME",
+   "price": 42.0,
+   "est": 42.0,
+   "pre": [],
+   "live": [],
+   "sent": [],
+   "peak_q": 0
+  },
+  "Mehta Hitech Industries Ltd": {
+   "board": "Mainboard",
+   "price": 240.0,
+   "est": 266.0,
+   "pre": [],
+   "live": [],
+   "sent": [],
+   "peak_q": 0
+  }
+ }
+}
