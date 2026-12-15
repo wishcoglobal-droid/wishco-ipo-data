@@ -1,12 +1,21 @@
 {
- "updated": "15 Dec 2026, 19:19 IST",
+ "updated": "15 Dec 2026, 19:34 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 1147,
+  "NSE announcements": 1166,
   "NSE offer documents": 17
  },
  "log": [],
  "items": [
+  {
+   "at": "2026-12-15 00:00",
+   "company": "Lalbaba Engineering Limited",
+   "text": "Lalbaba Engineering Limited has filled PROSP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/FP_INE1EEP01028_15DEC2026.pdf",
+   "kind": "Prospectus",
+   "src": "NSE offer documents",
+   "watch": false
+  },
   {
    "at": "2026-12-14 16:11",
    "company": "Shreyas Fabtech Limited",
