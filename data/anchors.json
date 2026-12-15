@@ -1,9 +1,19 @@
 {
- "updated": "15 Dec 2026, 21:35 IST",
+ "updated": "15 Dec 2026, 21:52 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 17,
+ "reads": 27,
  "log": [
-  "Paptech Corp: The read operation timed out",
+  "Carver Roboweld: The read operation timed out",
+  "TNA Solutions: totals do not match ({'rows': 2, 'shares': 434000, 'cr': 3.04, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Wiscon Industries: totals do not match ({'rows': 2, 'shares': 1078200, 'cr': 22.0, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Vaibhav Vyapaar: The read operation timed out",
+  "R.K.Fashion Accessories: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Core4 Engineers: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Shellz India: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Ravita Engineering Services: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Ajwa Projects: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Acme India Industries: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Paptech Corp: <urlopen error Chittorgarh skipped for this run (not answering)>",
   "NDR InvIT Trust: <urlopen error Chittorgarh skipped for this run (not answering)>",
   "Shree Balajee Tapes & Packaging: <urlopen error Chittorgarh skipped for this run (not answering)>",
   "Svatantra Microfin: <urlopen error Chittorgarh skipped for this run (not answering)>",
@@ -6282,6 +6292,192 @@
    "open": "2026-12-17",
    "close": "2026-12-21",
    "found": false
+  },
+  "3239": {
+   "slug": "carver-roboweld-ipo",
+   "id": "3239",
+   "name": "Carver Roboweld",
+   "board": "SME",
+   "key": "carverroboweld",
+   "url": "https://www.chittorgarh.com/ipo_subscription/carver-roboweld-ipo/3239/"
+  },
+  "3216": {
+   "slug": "tna-solutions-ipo",
+   "id": "3216",
+   "name": "TNA Solutions",
+   "board": "SME",
+   "key": "tnasolutions",
+   "url": "https://www.chittorgarh.com/ipo_subscription/tna-solutions-ipo/3216/",
+   "t": 1797351672,
+   "open": "2026-09-30",
+   "close": "2026-10-06",
+   "found": true,
+   "read": "15 Dec 2026, 21:51 IST",
+   "date": "29 Sep",
+   "bid": "2026-09-29",
+   "price": 70.0,
+   "lock30_shares": 768000,
+   "lock90_shares": 768000,
+   "ok": false,
+   "check": {
+    "rows": 2,
+    "shares": 434000,
+    "cr": 3.04,
+    "total_shares": null,
+    "total_cr": null,
+    "shares_match": false,
+    "cr_match": false,
+    "rows_off": []
+   },
+   "n": 2,
+   "amt": 3.04,
+   "mf": 0.0,
+   "ins": 0.0,
+   "schemes": "No mutual fund",
+   "tier": 0,
+   "tierWhy": "No large mutual fund, insurer or global fund",
+   "flags": 6,
+   "flagWhy": "2 small funds (CP Capital, Generational Capital) got ₹3.04 cr (100.00%); they may sell early. The rest are known names.",
+   "weak_pct": 100.0,
+   "rows": [
+    [
+     "CP CAPITAL LTD.",
+     "f",
+     1.53,
+     218000,
+     "CP CAPITAL"
+    ],
+    [
+     "GENERATIONAL CAPITAL BREAKOUT TRUST",
+     "f",
+     1.51,
+     216000,
+     "GENERATIONAL"
+    ]
+   ],
+   "mfN": [],
+   "fo": [
+    "CP CAPITAL LTD.",
+    "GENERATIONAL CAPITAL BREAKOUT TRUST"
+   ],
+   "more": 0
+  },
+  "3202": {
+   "slug": "wiscon-industries-ipo",
+   "id": "3202",
+   "name": "Wiscon Industries",
+   "board": "SME",
+   "key": "wisconindustries",
+   "url": "https://www.chittorgarh.com/ipo_subscription/wiscon-industries-ipo/3202/",
+   "t": 1797351672,
+   "open": "2026-10-27",
+   "close": "2026-10-29",
+   "found": true,
+   "read": "15 Dec 2026, 21:51 IST",
+   "date": "26 Oct",
+   "bid": "2026-10-26",
+   "price": 204.0,
+   "lock30_shares": 612900,
+   "lock90_shares": 612900,
+   "ok": false,
+   "check": {
+    "rows": 2,
+    "shares": 1078200,
+    "cr": 22.0,
+    "total_shares": null,
+    "total_cr": null,
+    "shares_match": false,
+    "cr_match": false,
+    "rows_off": []
+   },
+   "n": 2,
+   "amt": 22.0,
+   "mf": 0.0,
+   "ins": 0.0,
+   "schemes": "No mutual fund",
+   "tier": 0,
+   "tierWhy": "No large mutual fund, insurer or global fund",
+   "flags": 6,
+   "flagWhy": "2 small funds (Rajasthan Global Group, Pesb Alpha) got ₹22.00 cr (100.00%); they may sell early. The rest are known names.",
+   "weak_pct": 100.0,
+   "rows": [
+    [
+     "LRSD CAPITAL PVT.LTD.",
+     "f",
+     20.0,
+     980400,
+     "RAJASTHAN GLOBAL GROUP"
+    ],
+    [
+     "PESB ALPHA FUND",
+     "f",
+     2.0,
+     97800,
+     "PESB"
+    ]
+   ],
+   "mfN": [],
+   "fo": [
+    "LRSD CAPITAL PVT.LTD.",
+    "PESB ALPHA FUND"
+   ],
+   "more": 0
+  },
+  "3180": {
+   "slug": "vaibhav-vyapaar-ipo",
+   "id": "3180",
+   "name": "Vaibhav Vyapaar",
+   "board": "SME",
+   "key": "vaibhavvyapaar",
+   "url": "https://www.chittorgarh.com/ipo_subscription/vaibhav-vyapaar-ipo/3180/"
+  },
+  "3138": {
+   "slug": "rkfashion-accessories-ipo",
+   "id": "3138",
+   "name": "R.K.Fashion Accessories",
+   "board": "SME",
+   "key": "rkfashionaccessories",
+   "url": "https://www.chittorgarh.com/ipo_subscription/rkfashion-accessories-ipo/3138/"
+  },
+  "2969": {
+   "slug": "core4-engineers-ipo",
+   "id": "2969",
+   "name": "Core4 Engineers",
+   "board": "SME",
+   "key": "core4engineers",
+   "url": "https://www.chittorgarh.com/ipo_subscription/core4-engineers-ipo/2969/"
+  },
+  "2966": {
+   "slug": "shellz-india-ipo",
+   "id": "2966",
+   "name": "Shellz India",
+   "board": "SME",
+   "key": "shellz",
+   "url": "https://www.chittorgarh.com/ipo_subscription/shellz-india-ipo/2966/"
+  },
+  "2959": {
+   "slug": "ravita-engineering-services-ipo",
+   "id": "2959",
+   "name": "Ravita Engineering Services",
+   "board": "SME",
+   "key": "ravitaengineeringservices",
+   "url": "https://www.chittorgarh.com/ipo_subscription/ravita-engineering-services-ipo/2959/"
+  },
+  "2761": {
+   "slug": "ajwa-projects-ipo",
+   "id": "2761",
+   "name": "Ajwa Projects",
+   "board": "SME",
+   "key": "ajwaprojects",
+   "url": "https://www.chittorgarh.com/ipo_subscription/ajwa-projects-ipo/2761/"
+  },
+  "2748": {
+   "slug": "acme-india-industries-ipo",
+   "id": "2748",
+   "name": "Acme India Industries",
+   "board": "SME",
+   "key": "acmeindustries",
+   "url": "https://www.chittorgarh.com/ipo_subscription/acme-india-industries-ipo/2748/"
   }
  }
 }
