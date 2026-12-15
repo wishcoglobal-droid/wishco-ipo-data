@@ -1071,6 +1071,69 @@
     "b": 2760.0
    },
    "src": "IPO Premium at close 14 Dec 17:51"
+  },
+  {
+   "name": "Atomberg Technologies",
+   "board": "Mainboard",
+   "close": "2026-12-15",
+   "issue": 1329.56,
+   "gp": 36.22,
+   "totx": 132.57,
+   "x": {
+    "q": 143.64,
+    "b": 32.79,
+    "s": 111.78,
+    "r": 63.73
+   },
+   "bid": 97194.21,
+   "forms": {
+    "r": 5635618.0,
+    "s": 353014.0,
+    "b": 207124.0
+   },
+   "src": "IPO Premium at close 15 Dec 17:49"
+  },
+  {
+   "name": "Oravel Stays Ltd. (OYO)",
+   "board": "Mainboard",
+   "close": "2026-12-15",
+   "issue": 3350.0,
+   "gp": 0.38,
+   "totx": 1.89,
+   "x": {
+    "q": 1.71,
+    "b": 0.21,
+    "s": 1.92,
+    "r": 2.07
+   },
+   "bid": 3482.32,
+   "forms": {
+    "r": 462220.0,
+    "s": 15355.0,
+    "b": 3298.0
+   },
+   "src": "IPO Premium at close 15 Dec 17:49"
+  },
+  {
+   "name": "Govindah Nutrition",
+   "board": "SME",
+   "close": "2026-12-15",
+   "issue": 72.08,
+   "gp": 0.56,
+   "totx": 2.18,
+   "x": {
+    "q": 3.88,
+    "b": 0.32,
+    "s": 1.82,
+    "r": 2.18
+   },
+   "bid": 149.55,
+   "forms": {
+    "r": 3874.0,
+    "s": 244.0,
+    "b": 85.0
+   },
+   "src": "IPO Premium at close 15 Dec 17:49"
   }
  ]
 }
