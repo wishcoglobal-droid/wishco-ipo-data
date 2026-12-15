@@ -1,8 +1,8 @@
 {
- "updated": "15 Dec 2026, 19:49 IST",
+ "updated": "15 Dec 2026, 20:04 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 1216,
+  "NSE announcements": 1228,
   "NSE offer documents": 17
  },
  "log": [],
@@ -12,6 +12,15 @@
    "company": "Lalbaba Engineering Limited",
    "text": "Lalbaba Engineering Limited has filled PROSP for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/FP_INE1EEP01028_15DEC2026.pdf",
+   "kind": "Prospectus",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-15 00:00",
+   "company": "Social Worth Technologies Limited",
+   "text": "Social Worth Technologies Limited has filled PROSP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/FP_INE563X01029_15DEC2026.pdf",
    "kind": "Prospectus",
    "src": "NSE offer documents",
    "watch": false
