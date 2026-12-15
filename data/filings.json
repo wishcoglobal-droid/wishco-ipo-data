@@ -1,5 +1,5 @@
 {
- "updated": "15 Dec 2026, 08:07 IST",
+ "updated": "15 Dec 2026, 08:22 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
   "NSE announcements": 183,
@@ -58,6 +58,15 @@
    "text": "Incred Holdings Limited has filled PROSP for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/FP_INE732W01014_14DEC2026.pdf",
    "kind": "Prospectus",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-14 00:00",
+   "company": "Prasaditya Arc Limited",
+   "text": "Prasaditya Arc Limited has filled DP_DRHP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/Registration_15122026080407_PrasadityaARCLimitedDRHP.pdf",
+   "kind": "DRHP",
    "src": "NSE offer documents",
    "watch": false
   },
