@@ -7,8 +7,13 @@
    "est": 228.0,
    "pre": [],
    "live": [],
-   "sent": [],
-   "peak_q": 0
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
   },
   "Mother Agri Food Ltd": {
    "board": "SME",
@@ -16,8 +21,13 @@
    "est": 42.0,
    "pre": [],
    "live": [],
-   "sent": [],
-   "peak_q": 0
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
   },
   "Mehta Hitech Industries Ltd": {
    "board": "Mainboard",
@@ -25,8 +35,13 @@
    "est": 266.0,
    "pre": [],
    "live": [],
-   "sent": [],
-   "peak_q": 0
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
   }
  }
 }
