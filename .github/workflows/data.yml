@@ -14,7 +14,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 22   # 15 Dec 2026: each slow source step has its own limit below, so Save always runs
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,12 +27,20 @@ jobs:
       - name: Market
         run: python engine/market.py || true
       - name: IPO list
+        timeout-minutes: 4
+        continue-on-error: true
         run: python engine/ipos.py || true
       - name: Anchor books
+        timeout-minutes: 2
+        continue-on-error: true
         run: python engine/anchors.py || true
       - name: Buybacks
+        timeout-minutes: 2
+        continue-on-error: true
         run: python engine/buyback.py || true
       - name: Closing-day live data for the prototype (TEST, owner 5 Dec 2026)
+        timeout-minutes: 3
+        continue-on-error: true
         run: python engine/closing.py || true
       - name: Picture tool for alert cards
         run: pip install -q pillow || true
@@ -47,14 +55,20 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python engine/bbalerts.py || true
       - name: Telegram IPO planning cards
+        timeout-minutes: 2
+        continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python engine/plancard.py || true
       - name: Telegram closing card (LIVE, owner 5 Dec 2026)
+        timeout-minutes: 2
+        continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python engine/closingcard.py || true
       - name: Buyback Desk bot (separate bot)
+        timeout-minutes: 2
+        continue-on-error: true
         env:
           TELEGRAM_BUYBACK_TOKEN: ${{ secrets.TELEGRAM_BUYBACK_TOKEN }}
         run: python engine/bbcard.py || true

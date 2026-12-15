@@ -12,7 +12,8 @@ IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 
 # 15 Dec 2026 (owner OK 16:35): Chittorgarh sits behind Cloudflare and today answered with 522 errors and
 # 301 redirect loops (a cookie set on the redirect is needed to get through). For that site only, fetch with a
-# cookie jar and retry a few times; after 3 failures in one run the site is skipped quickly for the rest of the run.
+# cookie jar and retry a few times (12 s limit per read); when it keeps failing or hangs, it is skipped for the rest
+# of the run so the other data steps are not held up.
 # Every other site is read exactly as before.
 import http.cookiejar, time, urllib.error
 _JAR = http.cookiejar.CookieJar()
@@ -34,10 +35,12 @@ def get(url, headers=None, timeout=25):
         req = urllib.request.Request(url, headers=h)
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return _read(r)
-    tries = 1 if _CG_FAILS[0] >= 3 else 3
+    if _CG_FAILS[0] >= 4:
+        raise urllib.error.URLError('Chittorgarh skipped for this run (not answering)')
+    tries = 1 if _CG_FAILS[0] >= 2 else 3
     for i in range(tries):
         try:
-            with _CG_OPENER.open(urllib.request.Request(url, headers=h), timeout=timeout) as r:
+            with _CG_OPENER.open(urllib.request.Request(url, headers=h), timeout=min(timeout, 12)) as r:
                 _CG_FAILS[0] = 0
                 return _read(r)
         except urllib.error.HTTPError as e:
@@ -45,9 +48,8 @@ def get(url, headers=None, timeout=25):
                 _CG_FAILS[0] += 1
                 raise
         except (urllib.error.URLError, TimeoutError, ConnectionError):
-            if i == tries - 1:
-                _CG_FAILS[0] += 1
-                raise
+            _CG_FAILS[0] += 2          # a hanging site is not retried; two hangs and the site is skipped for this run
+            raise
         time.sleep(3 * (i + 1))
 
 
