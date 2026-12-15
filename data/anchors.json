@@ -1,8 +1,26 @@
 {
- "updated": "15 Dec 2026, 21:19 IST",
+ "updated": "15 Dec 2026, 21:35 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 0,
- "log": [],
+ "reads": 17,
+ "log": [
+  "Paptech Corp: The read operation timed out",
+  "NDR InvIT Trust: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Shree Balajee Tapes & Packaging: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Svatantra Microfin: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Meta Tech Ventures: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Apar Advertisers: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Carlsberg India: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Ujin Pharma: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Cloud Interiors: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Yogiraj Powertech: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Harit Industries: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Anjali Labtech: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Govindah Nutrition: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Sobo Films Holdings: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Hotel Polo Towers: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Appl Containers: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Dasra Healthcare: <urlopen error Chittorgarh skipped for this run (not answering)>"
+ ],
  "ipos": {
   "3247": {
    "slug": "mahanadi-coalfields-ipo",
