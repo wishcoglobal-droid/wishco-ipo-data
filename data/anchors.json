@@ -1,12 +1,12 @@
 {
- "updated": "15 Dec 2026, 22:05 IST",
+ "updated": "15 Dec 2026, 22:20 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 25,
+ "reads": 23,
  "log": [
-  "Paptech Corp: The read operation timed out",
-  "Carver Roboweld: totals do not match ({'rows': 2, 'shares': 556800, 'cr': 4.45, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "Shree Balajee Tapes & Packaging: The read operation timed out",
-  "Svatantra Microfin: The read operation timed out",
+  "Chittorgarh dashboards did not answer (old file kept)",
+  "Paptech Corp: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Shree Balajee Tapes & Packaging: <urlopen error Chittorgarh skipped for this run (not answering)>",
+  "Svatantra Microfin: <urlopen error Chittorgarh skipped for this run (not answering)>",
   "Meta Tech Ventures: <urlopen error Chittorgarh skipped for this run (not answering)>",
   "Apar Advertisers: <urlopen error Chittorgarh skipped for this run (not answering)>",
   "Carlsberg India: <urlopen error Chittorgarh skipped for this run (not answering)>",
@@ -6289,71 +6289,6 @@
    "open": "2026-12-17",
    "close": "2026-12-21",
    "found": false
-  },
-  "3239": {
-   "slug": "carver-roboweld-ipo",
-   "id": "3239",
-   "name": "Carver Roboweld",
-   "board": "SME",
-   "key": "carverroboweld",
-   "url": "https://www.chittorgarh.com/ipo_subscription/carver-roboweld-ipo/3239/",
-   "t": 1797352486,
-   "open": "2026-10-28",
-   "close": "2026-10-30",
-   "found": true,
-   "read": "15 Dec 2026, 22:05 IST",
-   "date": "27 Oct",
-   "bid": "2026-10-27",
-   "price": 80.0,
-   "lock30_shares": 498400,
-   "lock90_shares": 498400,
-   "ok": false,
-   "check": {
-    "rows": 2,
-    "shares": 556800,
-    "cr": 4.45,
-    "total_shares": null,
-    "total_cr": null,
-    "shares_match": false,
-    "cr_match": false,
-    "rows_off": []
-   },
-   "n": 2,
-   "amt": 4.45,
-   "mf": 0.0,
-   "ins": 0.0,
-   "schemes": "No mutual fund",
-   "tier": 0,
-   "tierWhy": "No large mutual fund, insurer or global fund",
-   "flags": 6,
-   "flagWhy": "2 small funds (31 Degrees, Smart Horizon) got ₹4.45 cr (100.00%); they may sell early. The rest are known names.",
-   "weak_pct": 100.0,
-   "rows": [
-    [
-     "31 DEGREES NORTH INDIA OPPORTUNITIES FUND",
-     "f",
-     2.44,
-     305600,
-     "31 DEGREES"
-    ],
-    [
-     "SMART HORIZON OPPORTUNITY FUND",
-     "f",
-     2.01,
-     251200,
-     "SMART HORIZON"
-    ]
-   ],
-   "mfN": [],
-   "fo": [
-    "31 DEGREES NORTH INDIA OPPORTUNITIES FUND",
-    "SMART HORIZON OPPORTUNITY FUND"
-   ],
-   "more": 0,
-   "lock": [
-    "1 Dec",
-    "30 Jan"
-   ]
   },
   "3180": {
    "slug": "vaibhav-vyapaar-ipo",
