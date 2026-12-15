@@ -10,14 +10,45 @@ UA = {
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 
 
+# 15 Dec 2026 (owner OK 16:35): Chittorgarh sits behind Cloudflare and today answered with 522 errors and
+# 301 redirect loops (a cookie set on the redirect is needed to get through). For that site only, fetch with a
+# cookie jar and retry a few times; after 3 failures in one run the site is skipped quickly for the rest of the run.
+# Every other site is read exactly as before.
+import http.cookiejar, time, urllib.error
+_JAR = http.cookiejar.CookieJar()
+_CG_OPENER = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(_JAR))
+_CG_FAILS = [0]
+_RETRY_CODES = (301, 302, 403, 429, 500, 502, 503, 520, 521, 522, 523, 524)
+
+
+def _read(r):
+    b = r.read()
+    if r.headers.get('Content-Encoding') == 'gzip':
+        b = gzip.decompress(b)
+    return b.decode('utf-8', 'replace')
+
+
 def get(url, headers=None, timeout=25):
     h = dict(UA); h.update(headers or {})
-    req = urllib.request.Request(url, headers=h)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        b = r.read()
-        if r.headers.get('Content-Encoding') == 'gzip':
-            b = gzip.decompress(b)
-        return b.decode('utf-8', 'replace')
+    if 'chittorgarh.com' not in url:
+        req = urllib.request.Request(url, headers=h)
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return _read(r)
+    tries = 1 if _CG_FAILS[0] >= 3 else 3
+    for i in range(tries):
+        try:
+            with _CG_OPENER.open(urllib.request.Request(url, headers=h), timeout=timeout) as r:
+                _CG_FAILS[0] = 0
+                return _read(r)
+        except urllib.error.HTTPError as e:
+            if e.code not in _RETRY_CODES or i == tries - 1:
+                _CG_FAILS[0] += 1
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if i == tries - 1:
+                _CG_FAILS[0] += 1
+                raise
+        time.sleep(3 * (i + 1))
 
 
 def rows(html):

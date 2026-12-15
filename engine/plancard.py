@@ -196,6 +196,8 @@ def hold_score(det):
     if min(len(rev), len(pat), len(nw), len(debt)) < 3:
         return None
     rev, pat, nw, debt = rev[-3:], pat[-3:], nw[-3:], debt[-3:]
+    if any(x is None for x in rev + pat + nw + debt):   # 15 Dec 2026: a blank year crashed every run -> no score instead
+        return None
     roe = det['kpi'].get('roe') or {}
     ro = next((v for k, v in sorted(roe.items(), key=lambda kv: -int(kv[0][-2:]) if kv[0][-2:].isdigit() else 0)
                if k.lower().startswith('mar') and v is not None), 0) or 0
