@@ -1,8 +1,8 @@
 {
- "updated": "15 Dec 2026, 09:46 IST",
+ "updated": "15 Dec 2026, 09:51 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 233,
+  "NSE announcements": 284,
   "NSE offer documents": 17
  },
  "log": [],
@@ -66,6 +66,15 @@
    "company": "Prasaditya Arc Limited",
    "text": "Prasaditya Arc Limited has filled DP_DRHP for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/Registration_15122026080407_PrasadityaARCLimitedDRHP.pdf",
+   "kind": "DRHP",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-14 00:00",
+   "company": "Prasaditya Arc Limited",
+   "text": "Prasaditya Arc Limited has filled DP_DRHP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/AD_IPO_8123_15122026094542.zip",
    "kind": "DRHP",
    "src": "NSE offer documents",
    "watch": false
