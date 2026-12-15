@@ -1,8 +1,8 @@
 {
- "updated": "15 Dec 2026, 20:34 IST",
+ "updated": "15 Dec 2026, 20:49 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 1241,
+  "NSE announcements": 1255,
   "NSE offer documents": 17
  },
  "log": [],
@@ -22,6 +22,24 @@
    "text": "Social Worth Technologies Limited has filled PROSP for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/FP_INE563X01029_15DEC2026.pdf",
    "kind": "Prospectus",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-15 00:00",
+   "company": "Veritas Finance Limited",
+   "text": "Veritas Finance Limited has filled ADV for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/ADV_INE448U01011_15DEC2026.pdf",
+   "kind": "Advertisement",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-15 00:00",
+   "company": "InCred Holdings Limited",
+   "text": "InCred Holdings Limited has filled ADV for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/ADV_INE732W01014_15DEC2026.pdf",
+   "kind": "Advertisement",
    "src": "NSE offer documents",
    "watch": false
   },
