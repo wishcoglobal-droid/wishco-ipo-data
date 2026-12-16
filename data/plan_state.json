@@ -299,7 +299,8 @@
   "translinetechnologies|gmp|121608": "2026-12-16T08:07:41.044175+05:30",
   "market|2026-12-16": "2026-12-16T09:07:42.205990+05:30",
   "sillvertonindustries|open": "2026-12-16T10:32:56.114740+05:30",
-  "svatantramicrofin|open": "2026-12-16T10:32:56.114740+05:30"
+  "svatantramicrofin|open": "2026-12-16T10:32:56.114740+05:30",
+  "sillvertonindustries|gmp|121611": "2026-12-16T11:33:11.337954+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -453,9 +454,9 @@
    "t": "2026-12-15T16:51:30.928582+05:30"
   },
   "sillvertonindustries": {
-   "g": 10.0,
+   "g": 9.0,
    "neg": false,
-   "t": "2026-12-16T10:32:56.114740+05:30"
+   "t": "2026-12-16T11:33:11.337954+05:30"
   },
   "svatantramicrofin": {
    "g": 2.0,
