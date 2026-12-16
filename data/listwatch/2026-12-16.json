@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-16",
+ "ipos": {
+  "Aditya Creative Ornaments Ltd": {
+   "board": "SME",
+   "price": 106.0,
+   "est": 106.5,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "InCred Holdings Ltd.": {
+   "board": "Mainboard",
+   "price": 130.0,
+   "est": 127.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Veritas Finance Ltd": {
+   "board": "Mainboard",
+   "price": 351.0,
+   "est": 351.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Sobo Films Holdings Ltd": {
+   "board": "SME",
+   "price": 81.0,
+   "est": 82.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  }
+ }
+}
