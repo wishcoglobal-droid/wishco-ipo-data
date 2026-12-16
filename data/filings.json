@@ -1,8 +1,8 @@
 {
- "updated": "16 Dec 2026, 20:37 IST",
+ "updated": "16 Dec 2026, 20:52 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 1248,
+  "NSE announcements": 1260,
   "NSE offer documents": 17
  },
  "log": [],
@@ -31,6 +31,15 @@
    "text": "Social Worth Technologies Limited has filled ADV for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE563X01029_16DEC2026.pdf",
    "kind": "Advertisement",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-16 00:00",
+   "company": "Oravel Stays Limited",
+   "text": "Oravel Stays Limited has filled PROSP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/FP_INE561T01021_16DEC2026.pdf",
+   "kind": "Prospectus",
    "src": "NSE offer documents",
    "watch": false
   },
