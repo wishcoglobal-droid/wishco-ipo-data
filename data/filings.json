@@ -1,8 +1,8 @@
 {
- "updated": "16 Dec 2026, 19:22 IST",
+ "updated": "16 Dec 2026, 19:37 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 1199,
+  "NSE announcements": 1204,
   "NSE offer documents": 17
  },
  "log": [],
@@ -12,6 +12,24 @@
    "company": "Lalbaba Engineering Limited",
    "text": "Lalbaba Engineering Limited has filled ADV for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE1EEP01028_16DEC2026.pdf",
+   "kind": "Advertisement",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-16 00:00",
+   "company": "Atomberg Technologies Limited",
+   "text": "Atomberg Technologies Limited has filled PROSP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/FP_INE0PF101013_16DEC2026.pdf",
+   "kind": "Prospectus",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-16 00:00",
+   "company": "Social Worth Technologies Limited",
+   "text": "Social Worth Technologies Limited has filled ADV for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/ADV_INE563X01029_16DEC2026.pdf",
    "kind": "Advertisement",
    "src": "NSE offer documents",
    "watch": false

@@ -316,7 +316,8 @@
   "sagardefenceengineering|new": "2026-12-16T18:53:33.076448+05:30",
   "sillvertonindustries|anchor": "2026-12-16T19:07:57.080422+05:30",
   "svatantramicrofin|anchor": "2026-12-16T19:07:57.080422+05:30",
-  "ujinpharma|anchor": "2026-12-16T19:07:57.080422+05:30"
+  "ujinpharma|anchor": "2026-12-16T19:07:57.080422+05:30",
+  "applcontainers|anchor": "2026-12-16T19:38:11.681051+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -480,9 +481,9 @@
    "t": "2026-12-16T19:07:57.080422+05:30"
   },
   "applcontainers": {
-   "g": 24.0,
+   "g": 26.0,
    "neg": false,
-   "t": "2026-12-15T16:51:30.928582+05:30"
+   "t": "2026-12-16T19:38:11.681051+05:30"
   },
   "hotelpolotowers": {
    "g": 0.0,
