@@ -302,7 +302,8 @@
   "svatantramicrofin|open": "2026-12-16T10:32:56.114740+05:30",
   "sillvertonindustries|gmp|121611": "2026-12-16T11:33:11.337954+05:30",
   "anjalilabtech|gmp|121611": "2026-12-16T11:43:13.619906+05:30",
-  "ecofuelsystems|new": "2026-12-16T11:43:13.619906+05:30"
+  "ecofuelsystems|new": "2026-12-16T11:43:13.619906+05:30",
+  "neptuneholidays|new": "2026-12-16T13:38:58.184648+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -509,6 +510,11 @@
    "g": 0.0,
    "neg": true,
    "t": "2026-12-16T11:43:13.619906+05:30"
+  },
+  "neptuneholidays": {
+   "g": 0.0,
+   "neg": true,
+   "t": "2026-12-16T13:38:58.184648+05:30"
   }
  },
  "offset": 684628608,
