@@ -1,12 +1,21 @@
 {
- "updated": "16 Dec 2026, 18:52 IST",
+ "updated": "16 Dec 2026, 19:07 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 1167,
+  "NSE announcements": 1182,
   "NSE offer documents": 17
  },
  "log": [],
  "items": [
+  {
+   "at": "2026-12-16 00:00",
+   "company": "Lalbaba Engineering Limited",
+   "text": "Lalbaba Engineering Limited has filled ADV for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/ADV_INE1EEP01028_16DEC2026.pdf",
+   "kind": "Advertisement",
+   "src": "NSE offer documents",
+   "watch": false
+  },
   {
    "at": "2026-12-15 00:00",
    "company": "Lalbaba Engineering Limited",

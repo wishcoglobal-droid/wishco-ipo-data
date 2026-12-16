@@ -313,7 +313,10 @@
   "dasrahealthcare|eod|2026-12-16": "2026-12-16T17:30:23.916434+05:30",
   "metatechventures|eod|2026-12-16": "2026-12-16T17:30:23.916434+05:30",
   "paptechcorp|eod|2026-12-16": "2026-12-16T17:30:23.916434+05:30",
-  "sagardefenceengineering|new": "2026-12-16T18:53:33.076448+05:30"
+  "sagardefenceengineering|new": "2026-12-16T18:53:33.076448+05:30",
+  "sillvertonindustries|anchor": "2026-12-16T19:07:57.080422+05:30",
+  "svatantramicrofin|anchor": "2026-12-16T19:07:57.080422+05:30",
+  "ujinpharma|anchor": "2026-12-16T19:07:57.080422+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -469,12 +472,12 @@
   "sillvertonindustries": {
    "g": 6.0,
    "neg": true,
-   "t": "2026-12-16T15:39:23.495196+05:30"
+   "t": "2026-12-16T19:07:57.080422+05:30"
   },
   "svatantramicrofin": {
    "g": 1.0,
    "neg": false,
-   "t": "2026-12-16T15:39:23.495196+05:30"
+   "t": "2026-12-16T19:07:57.080422+05:30"
   },
   "applcontainers": {
    "g": 24.0,
@@ -494,7 +497,7 @@
   "ujinpharma": {
    "g": 5.0,
    "neg": false,
-   "t": "2026-12-15T16:51:30.928582+05:30"
+   "t": "2026-12-16T19:07:57.080422+05:30"
   },
   "aparadvertisers": {
    "g": 0.0,
