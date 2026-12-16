@@ -317,7 +317,8 @@
   "sillvertonindustries|anchor": "2026-12-16T19:07:57.080422+05:30",
   "svatantramicrofin|anchor": "2026-12-16T19:07:57.080422+05:30",
   "ujinpharma|anchor": "2026-12-16T19:07:57.080422+05:30",
-  "applcontainers|anchor": "2026-12-16T19:38:11.681051+05:30"
+  "applcontainers|anchor": "2026-12-16T19:38:11.681051+05:30",
+  "sagardefenceengineering|gmp|121619": "2026-12-16T19:53:35.739221+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -531,9 +532,9 @@
    "t": "2026-12-16T13:38:58.184648+05:30"
   },
   "sagardefenceengineering": {
-   "g": 28.0,
+   "g": 25.0,
    "neg": false,
-   "t": "2026-12-16T18:53:33.076448+05:30"
+   "t": "2026-12-16T19:53:35.739221+05:30"
   }
  },
  "offset": 684628608,
