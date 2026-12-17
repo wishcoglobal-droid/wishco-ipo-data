@@ -1134,6 +1134,90 @@
     "b": 85.0
    },
    "src": "IPO Premium at close 15 Dec 17:49"
+  },
+  {
+   "name": "Paptech Corp",
+   "board": "SME",
+   "close": "2026-12-17",
+   "issue": 39.96,
+   "gp": 0.0,
+   "totx": 1.14,
+   "x": {
+    "q": 1.06,
+    "b": 0.2,
+    "s": 0.2,
+    "r": 0.33
+   },
+   "bid": 43.2,
+   "forms": {
+    "r": 235.0,
+    "s": 31.0,
+    "b": 63.0
+   },
+   "src": "IPO Premium at close 17 Dec 17:47"
+  },
+  {
+   "name": "Alps Digital Devices",
+   "board": "SME",
+   "close": "2026-12-17",
+   "issue": 56.75,
+   "gp": 0.0,
+   "totx": 21.92,
+   "x": {
+    "q": 24.7,
+    "b": 14.13,
+    "s": 19.73,
+    "r": 15.15
+   },
+   "bid": 827.89,
+   "forms": {
+    "r": 10087.0,
+    "s": 1263.0,
+    "b": 1795.0
+   },
+   "src": "IPO Premium at close 17 Dec 17:47"
+  },
+  {
+   "name": "Meta Tech Ventures",
+   "board": "SME",
+   "close": "2026-12-17",
+   "issue": 16.18,
+   "gp": 10.39,
+   "totx": 64.57,
+   "x": {
+    "q": null,
+    "b": null,
+    "s": 47.51,
+    "r": 70.44
+   },
+   "bid": 992.04,
+   "forms": {
+    "r": 21976.0,
+    "s": 9882.0,
+    "b": null
+   },
+   "src": "IPO Premium at close 17 Dec 17:47"
+  },
+  {
+   "name": "Dasra Healthcare",
+   "board": "SME",
+   "close": "2026-12-17",
+   "issue": 72.75,
+   "gp": 1.03,
+   "totx": 2.12,
+   "x": {
+    "q": 3.76,
+    "b": 0.4,
+    "s": 1.61,
+    "r": 2.1
+   },
+   "bid": 146.76,
+   "forms": {
+    "r": 4514.0,
+    "s": 282.0,
+    "b": 140.0
+   },
+   "src": "IPO Premium at close 17 Dec 17:47"
   }
  ]
 }
