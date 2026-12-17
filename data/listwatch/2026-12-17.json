@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-17",
+ "ipos": {
+  "Lalbaba Engineering Ltd.": {
+   "board": "Mainboard",
+   "price": 422.0,
+   "est": 536.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Social Worth Technologies Ltd (Fibe)": {
+   "board": "Mainboard",
+   "price": 179.0,
+   "est": 182.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  }
+ }
+}
