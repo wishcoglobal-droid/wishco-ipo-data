@@ -1,10 +1,8 @@
 {
- "updated": "17 Dec 2026, 14:21 IST",
+ "updated": "17 Dec 2026, 14:25 IST",
  "src": "chittorgarh.com anchor allocation tables",
  "reads": 1,
- "log": [
-  "Maharaja Polyfab: The read operation timed out"
- ],
+ "log": [],
  "ipos": {
   "3247": {
    "slug": "mahanadi-coalfields-ipo",
@@ -8106,7 +8104,7 @@
    "board": "SME",
    "key": "maharajapolyfab",
    "url": "https://www.chittorgarh.com/ipo_subscription/maharaja-polyfab-ipo/3263/",
-   "t": 1797495948,
+   "t": 1797497741,
    "found": false
   }
  }
