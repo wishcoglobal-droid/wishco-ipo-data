@@ -1,7 +1,7 @@
 {
- "updated": "17 Dec 2026, 21:47 IST",
- "updated_iso": "2026-12-17T21:46+05:30",
- "ipo_list_updated": "17 Dec 2026, 21:45 IST",
+ "updated": "17 Dec 2026, 22:01 IST",
+ "updated_iso": "2026-12-17T22:01+05:30",
+ "ipo_list_updated": "17 Dec 2026, 22:00 IST",
  "forms": 28,
  "rate": 9.0,
  "plan": "b",
@@ -19,7 +19,7 @@
    "gmp": 2.0,
    "gp": 1.694915254237288,
    "gmp_src": "IPO Premium",
-   "gmp_t": "17 Dec 2026, 21:45 IST",
+   "gmp_t": "17 Dec 2026, 22:00 IST",
    "gmp2": 0.0,
    "gmp2_src": "IPO Guru",
    "gmp2_t": "17 Dec 2026, 9:00 AM IST",
@@ -85,7 +85,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-17T20:46+05:30",
+    "t": "2026-12-17T21:00+05:30",
     "gmp": 2.0,
     "net": {
      "r": 167.5755396970908,
@@ -113,26 +113,26 @@
    "gmp": 2.0,
    "gp": 1.0309278350515463,
    "gmp_src": "IPO Premium",
-   "gmp_t": "17 Dec 2026, 21:45 IST",
+   "gmp_t": "17 Dec 2026, 22:00 IST",
    "gmp2": 35.0,
    "gmp2_src": "IPO Guru",
    "gmp2_t": "17 Dec 2026, 9:00 AM IST",
-   "x": null,
-   "qib_x": null,
-   "qib_bid": null,
-   "off_cr": null,
-   "bid_cr": null,
+   "x": 2.14,
+   "qib_x": 3.76,
+   "qib_bid": 2.76,
+   "off_cr": 69.08,
+   "bid_cr": 147.65,
    "total_apps": null,
    "issue_cr": 72.75,
-   "ok": false,
+   "ok": true,
    "cats": {
     "r": {
      "lab": "Individual",
-     "x": null,
-     "seats": null,
-     "applied": null,
-     "fx": null,
-     "bid_cr": null,
+     "x": 2.12,
+     "seats": 2150.0,
+     "applied": 4551.0,
+     "fx": 2.12,
+     "bid_cr": 105.95,
      "inv": 6518400.0,
      "ea": 10.644859102922412,
      "chance": 2.630377699627133,
@@ -145,11 +145,11 @@
     },
     "s": {
      "lab": "S-HNI",
-     "x": null,
-     "seats": null,
-     "applied": null,
-     "fx": null,
-     "bid_cr": null,
+     "x": 2.44,
+     "seats": 175.0,
+     "applied": 283.0,
+     "fx": 1.62,
+     "bid_cr": 14.9,
      "inv": 9777600.0,
      "ea": 13.241762977285669,
      "chance": 2.1145220653798105,
@@ -162,11 +162,11 @@
     },
     "b": {
      "lab": "B-HNI",
-     "x": null,
-     "seats": null,
-     "applied": null,
-     "fx": null,
-     "bid_cr": null,
+     "x": 1.97,
+     "seats": 349.0,
+     "applied": 140.0,
+     "fx": 0.4,
+     "bid_cr": 24.05,
      "inv": 29332800.0,
      "ea": 26.88402204640069,
      "chance": 1.041510825711762,
@@ -179,7 +179,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-17T20:46+05:30",
+    "t": "2026-12-17T21:00+05:30",
     "gmp": 2.0,
     "net": {
      "r": 14881.306722731417,
@@ -207,7 +207,7 @@
    "gmp": 8.0,
    "gp": 10.38961038961039,
    "gmp_src": "IPO Premium",
-   "gmp_t": "17 Dec 2026, 21:45 IST",
+   "gmp_t": "17 Dec 2026, 22:00 IST",
    "gmp2": 8.0,
    "gmp2_src": "IPO Guru",
    "gmp2_t": "17 Dec 2026, 9:00 AM IST",
@@ -239,7 +239,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-17T20:46+05:30",
+    "t": "2026-12-17T21:00+05:30",
     "gmp": 8.0,
     "net": {
      "r": 3165.5702766351587
@@ -263,26 +263,26 @@
    "gmp": 0.0,
    "gp": 0.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "17 Dec 2026, 21:45 IST",
+   "gmp_t": "17 Dec 2026, 22:00 IST",
    "gmp2": 0.0,
    "gmp2_src": "IPO Guru",
    "gmp2_t": "17 Dec 2026, 9:00 AM IST",
-   "x": null,
-   "qib_x": null,
-   "qib_bid": null,
-   "off_cr": null,
-   "bid_cr": null,
+   "x": 1.14,
+   "qib_x": 1.06,
+   "qib_bid": 4.01,
+   "off_cr": 37.92,
+   "bid_cr": 43.2,
    "total_apps": null,
    "issue_cr": 39.96,
-   "ok": false,
+   "ok": true,
    "cats": {
     "r": {
      "lab": "Individual",
-     "x": null,
-     "seats": null,
-     "applied": null,
-     "fx": null,
-     "bid_cr": null,
+     "x": 0.33,
+     "seats": 711.0,
+     "applied": 235.0,
+     "fx": 0.33,
+     "bid_cr": 5.64,
      "inv": 6720000.0,
      "ea": 13.027540373716725,
      "chance": 2.149292897720774,
@@ -295,11 +295,11 @@
     },
     "s": {
      "lab": "S-HNI",
-     "x": null,
-     "seats": null,
-     "applied": null,
-     "fx": null,
-     "bid_cr": null,
+     "x": 0.27,
+     "seats": 158.0,
+     "applied": 31.0,
+     "fx": 0.2,
+     "bid_cr": 1.54,
      "inv": 10080000.0,
      "ea": 18.38858598980298,
      "chance": 1.522683691694774,
@@ -312,11 +312,11 @@
     },
     "b": {
      "lab": "B-HNI",
-     "x": null,
-     "seats": null,
-     "applied": null,
-     "fx": null,
-     "bid_cr": null,
+     "x": 2.81,
+     "seats": 316.0,
+     "applied": 63.0,
+     "fx": 0.2,
+     "bid_cr": 32.02,
      "inv": 30240000.0,
      "ea": 28.0,
      "chance": 1.0,
@@ -329,7 +329,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-17T20:46+05:30",
+    "t": "2026-12-17T21:00+05:30",
     "gmp": 0.0,
     "net": {
      "r": -11924.687838748374,
@@ -357,7 +357,7 @@
    "gmp": 3.0,
    "gp": 4.166666666666666,
    "gmp_src": "IPO Premium",
-   "gmp_t": "17 Dec 2026, 21:45 IST",
+   "gmp_t": "17 Dec 2026, 22:00 IST",
    "gmp2": 6.0,
    "gmp2_src": "IPO Guru",
    "gmp2_t": "17 Dec 2026, 9:00 AM IST",
@@ -423,7 +423,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-17T20:46+05:30",
+    "t": "2026-12-17T21:00+05:30",
     "gmp": 3.0,
     "net": {
      "r": 1230.7829446978901,
@@ -451,7 +451,7 @@
    "gmp": 1.0,
    "gp": 0.9090909090909091,
    "gmp_src": "IPO Premium",
-   "gmp_t": "17 Dec 2026, 21:45 IST",
+   "gmp_t": "17 Dec 2026, 22:00 IST",
    "gmp2": 1.0,
    "gmp2_src": "IPO Guru",
    "gmp2_t": "17 Dec 2026, 9:00 AM IST",
@@ -517,7 +517,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-17T20:46+05:30",
+    "t": "2026-12-17T21:00+05:30",
     "gmp": 1.0,
     "net": {
      "r": 1643.4468277996716,
@@ -545,7 +545,7 @@
    "gmp": 24.0,
    "gp": 2.93040293040293,
    "gmp_src": "IPO Premium",
-   "gmp_t": "17 Dec 2026, 21:45 IST",
+   "gmp_t": "17 Dec 2026, 22:00 IST",
    "gmp2": 26.0,
    "gmp2_src": "IPO Guru",
    "gmp2_t": "17 Dec 2026, 9:00 AM IST",
@@ -611,7 +611,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-17T20:46+05:30",
+    "t": "2026-12-17T21:00+05:30",
     "gmp": 24.0,
     "net": {
      "r": 1443.4395494492926,
@@ -639,7 +639,7 @@
    "gmp": 104.0,
    "gp": 24.47058823529412,
    "gmp_src": "IPO Premium",
-   "gmp_t": "17 Dec 2026, 21:45 IST",
+   "gmp_t": "17 Dec 2026, 22:00 IST",
    "gmp2": 90.0,
    "gmp2_src": "IPO Guru",
    "gmp2_t": "17 Dec 2026, 9:00 AM IST",
@@ -705,7 +705,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-17T20:46+05:30",
+    "t": "2026-12-17T21:00+05:30",
     "gmp": 100.0,
     "net": {
      "r": 13783.64114966871,
@@ -733,7 +733,7 @@
    "gmp": 0.0,
    "gp": 0.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "17 Dec 2026, 21:45 IST",
+   "gmp_t": "17 Dec 2026, 22:00 IST",
    "gmp2": 0.0,
    "gmp2_src": "IPO Guru",
    "gmp2_t": "17 Dec 2026, 9:00 AM IST",
@@ -799,7 +799,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-17T20:46+05:30",
+    "t": "2026-12-17T21:00+05:30",
     "gmp": 0.0,
     "net": {
      "r": -10229.862549015772,
@@ -827,7 +827,7 @@
    "gmp": 0.0,
    "gp": 0.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "17 Dec 2026, 21:45 IST",
+   "gmp_t": "17 Dec 2026, 22:00 IST",
    "gmp2": 0.0,
    "gmp2_src": "IPO Guru",
    "gmp2_t": "17 Dec 2026, 9:00 AM IST",
@@ -893,7 +893,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-17T20:46+05:30",
+    "t": "2026-12-17T21:00+05:30",
     "gmp": 0.0,
     "net": {
      "r": -1629.6061620948751,
@@ -921,7 +921,7 @@
    "gmp": 5.25,
    "gp": 3.431372549019608,
    "gmp_src": "IPO Premium",
-   "gmp_t": "17 Dec 2026, 21:45 IST",
+   "gmp_t": "17 Dec 2026, 22:00 IST",
    "gmp2": 5.0,
    "gmp2_src": "IPO Guru",
    "gmp2_t": "17 Dec 2026, 9:00 AM IST",
@@ -987,7 +987,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-17T20:46+05:30",
+    "t": "2026-12-17T21:00+05:30",
     "gmp": 5.25,
     "net": {
      "r": 1201.4895633793806,
