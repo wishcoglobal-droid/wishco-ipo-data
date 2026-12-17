@@ -1,7 +1,7 @@
 {
- "updated": "17 Dec 2026, 22:00 IST",
+ "updated": "17 Dec 2026, 22:15 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 1,
+ "reads": 16,
  "log": [],
  "ipos": {
   "3247": {
@@ -4399,7 +4399,7 @@
    "board": "SME",
    "key": "sobofilmsholdings",
    "url": "https://www.chittorgarh.com/ipo_subscription/sobo-films-holdings-ipo/2717/",
-   "t": 1797524147,
+   "t": 1797525944,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "found": false
@@ -5848,7 +5848,7 @@
    "board": "SME",
    "key": "govindahnutrition",
    "url": "https://www.chittorgarh.com/ipo_subscription/govindah-nutrition-ipo/2744/",
-   "t": 1797524147,
+   "t": 1797525944,
    "open": "2026-12-11",
    "close": "2026-12-15",
    "found": false
@@ -6189,7 +6189,7 @@
    "board": "SME",
    "key": "metatechventures",
    "url": "https://www.chittorgarh.com/ipo_subscription/meta-tech-ventures-ipo/3209/",
-   "t": 1797524147,
+   "t": 1797525944,
    "found": false,
    "open": "2026-12-15",
    "close": "2026-12-17"
@@ -6327,7 +6327,7 @@
    "board": "SME",
    "key": "dasrahealthcare",
    "url": "https://www.chittorgarh.com/ipo_subscription/dasra-healthcare-ipo/2185/",
-   "t": 1797524147,
+   "t": 1797525944,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "found": false
@@ -6595,7 +6595,7 @@
    "board": "SME",
    "key": "paptechcorp",
    "url": "https://www.chittorgarh.com/ipo_subscription/paptech-corp-ipo/3250/",
-   "t": 1797524147,
+   "t": 1797525944,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "found": false
@@ -6607,7 +6607,7 @@
    "board": "Mainboard",
    "key": "ndrinvittrust",
    "url": "https://www.chittorgarh.com/ipo_subscription/ndr-invit-trust-invit/3236/",
-   "t": 1797524147,
+   "t": 1797525944,
    "found": false,
    "open": "2026-12-18",
    "close": "2026-12-22"
@@ -6619,10 +6619,302 @@
    "board": "Mainboard",
    "key": "anjalilabtech",
    "url": "https://www.chittorgarh.com/ipo_subscription/anjali-labtech-ipo/2786/",
-   "t": 1797524147,
+   "t": 1797525944,
    "open": "2026-12-18",
    "close": "2026-12-22",
-   "found": false
+   "found": true,
+   "read": "17 Dec 2026, 22:15 IST",
+   "date": "17 Dec",
+   "bid": "2026-12-17",
+   "price": 539.0,
+   "lock30_shares": 3061223,
+   "lock90_shares": 3061224,
+   "ok": true,
+   "check": {
+    "rows": 35,
+    "shares": 6122447,
+    "cr": 330.0,
+    "total_shares": 6122447,
+    "total_cr": 330.0,
+    "shares_match": true,
+    "cr_match": true,
+    "rows_off": []
+   },
+   "n": 35,
+   "amt": 330.0,
+   "mf": 70.61,
+   "ins": 7.58,
+   "schemes": "13 AMCs · 24 schemes",
+   "tier": 20,
+   "tierWhy": "20 large names: 13 mutual fund houses, 3 insurers / pension funds, 4 global names (Goldman Sachs, Nomura, ADIA, Eastspring)",
+   "flags": 18,
+   "flagWhy": "1 small fund (Blackstone CSP) got ₹5.00 cr (1.52%); they may sell early. The rest went to large institutions.",
+   "weak_pct": 1.52,
+   "rows": [
+    [
+     "NIPPON INDIA SMALL CAP FUND",
+     "m",
+     25.0,
+     463806,
+     "NIPPON INDIA MUTUAL FUND"
+    ],
+    [
+     "ICICI PRUDENTIAL ELSS TAX SAVER FUND",
+     "m",
+     19.87,
+     368658,
+     "ICICI PRUDENTIAL MUTUAL FUND"
+    ],
+    [
+     "ICICI PRUDENTIAL ACTIVE MOMENTUM FUND",
+     "m",
+     19.87,
+     368658,
+     "ICICI PRUDENTIAL MUTUAL FUND"
+    ],
+    [
+     "NOMURA TRUST & BANKING CO.LTD.,THE AS THE TRUSTEE OF NOMURA INDIA STOCK MOTHER FUND",
+     "f",
+     17.0,
+     315387,
+     "NOMURA"
+    ],
+    [
+     "MIRAE ASSET GREAT CONSUMER FUND",
+     "m",
+     17.0,
+     315387,
+     "MIRAE ASSET MUTUAL FUND"
+    ],
+    [
+     "NIPPON INDIA CONSUMPTION FUND",
+     "m",
+     15.0,
+     278289,
+     "NIPPON INDIA MUTUAL FUND"
+    ],
+    [
+     "KOTAK MULTI ASSET ALLOCATION FUND",
+     "m",
+     15.0,
+     278289,
+     "KOTAK MAHINDRA MUTUAL FUND"
+    ],
+    [
+     "INFINITY HYBRID LONG-SHORT FUND",
+     "m",
+     15.0,
+     278289,
+     "KOTAK MAHINDRA MUTUAL FUND"
+    ],
+    [
+     "SBI RESURGENT INDIA OPPORTUNITIES FUND",
+     "m",
+     14.0,
+     259821,
+     "SBI"
+    ],
+    [
+     "ADITYA BIRLA SUN LIFE MANUFACTURING EQUITY FUND",
+     "m",
+     14.0,
+     259740,
+     "ADITYA BIRLA SUN LIFE MUTUAL FUND"
+    ],
+    [
+     "GOLDMAN SACHS COLLECTIVE TRUST-EMERGING MARKETS EQUITY EX.CHINA FUND",
+     "f",
+     12.0,
+     222615,
+     "GOLDMAN SACHS"
+    ],
+    [
+     "ABU DHABI INVESTMENT AUTHORITY-MONSOON",
+     "f",
+     10.0,
+     185544,
+     "ABU DHABI INVESTMENT"
+    ],
+    [
+     "AL MEHWAR COMMERCIAL INVESTMENTS LLC-(WANDA)",
+     "f",
+     10.0,
+     185544,
+     "AL MEHWAR COMMERCIAL INVESTMENTS LLC"
+    ],
+    [
+     "SBI LIFE INSURANCE CO.LTD.",
+     "i",
+     10.0,
+     185544,
+     "SBI LIFE INSURANCE"
+    ],
+    [
+     "ADITYA BIRLA SUN LIFE INSURANCE CO.LTD.",
+     "i",
+     10.0,
+     185544,
+     "ADITYA BIRLA SUN LIFE INSURANCE"
+    ],
+    [
+     "MOTILAL OSWAL CONSUMPTION FUND",
+     "m",
+     10.0,
+     185544,
+     "MOTILAL OSWAL MUTUAL FUND"
+    ],
+    [
+     "WHITEOAK CAPITAL EQUITY FUND",
+     "m",
+     9.27,
+     172025,
+     "WHITEOAK CAPITAL MUTUAL FUND"
+    ],
+    [
+     "SBI CONSUMPTION OPPORTUNITIES FUND",
+     "m",
+     8.0,
+     148392,
+     "SBI MUTUAL FUND"
+    ],
+    [
+     "SBI QUALITY FUND",
+     "m",
+     8.0,
+     148392,
+     "SBI MUTUAL FUND"
+    ],
+    [
+     "MAGNUM HYBRID LONG SHORT FUND",
+     "m",
+     8.0,
+     148392,
+     "SBI MUTUAL FUND"
+    ],
+    [
+     "ALTIVA HYBRID LONG-SHORT FUND",
+     "f",
+     8.0,
+     148446,
+     "EDELWEISS"
+    ],
+    [
+     "WHITEOAK CAPITAL EQUITY FUND-II",
+     "m",
+     7.73,
+     143362,
+     "WHITEOAK"
+    ],
+    [
+     "BAYERNINVEST KAPITALVERWALTUNGSGESELLSCHAFT MBH ON BEHALF OF ERI-BAYERNINVEST-FONDS AKTIEN ASIEN",
+     "f",
+     5.0,
+     92772,
+     "BAYERNINVEST"
+    ],
+    [
+     "BANDHAN FOCUSED FUND",
+     "m",
+     5.0,
+     92772,
+     "BANDHAN MUTUAL FUND"
+    ],
+    [
+     "BANDHAN BUSINESS CYCLE FUND",
+     "m",
+     5.0,
+     92772,
+     "BANDHAN MUTUAL FUND"
+    ],
+    [
+     "HSBC CONSUMPTION FUND",
+     "m",
+     5.0,
+     92772,
+     "HSBC MUTUAL FUND"
+    ],
+    [
+     "HSBC FLEXI CAP FUND",
+     "m",
+     5.0,
+     92772,
+     "HSBC MUTUAL FUND"
+    ],
+    [
+     "EASTSPRING INVESTMENTS-INDIA CONSUMER EQUITY OPEN LTD.",
+     "f",
+     5.0,
+     92765,
+     "EASTSPRING"
+    ],
+    [
+     "BLACKSTONE CSP-MST FMAP FUND MANAGED BY AURIGIN CAPITAL MANAGEMENT PTE.LTD.",
+     "f",
+     5.0,
+     92765,
+     "BLACKSTONE"
+    ],
+    [
+     "EDELWEISS LIFE INSURANCE CO.LTD.",
+     "i",
+     5.0,
+     92767,
+     "EDELWEISS LIFE INSURANCE"
+    ],
+    [
+     "SBI CHILDREN'S FUND-SAVINGS PLAN",
+     "m",
+     2.0,
+     37098,
+     "SBI MUTUAL FUND"
+    ],
+    [
+     "APEX EQUITY EX-TOP 100 LONG-SHORT FUND",
+     "m",
+     2.0,
+     37098,
+     "ADITYA BIRLA SUN LIFE MUTUAL FUND"
+    ],
+    [
+     "ALTIVA EQUITY LONG-SHORT FUND",
+     "m",
+     2.0,
+     37098,
+     "EDELWEISS MUTUAL FUND"
+    ],
+    [
+     "APEX EQUITY LONG-SHORT FUND",
+     "m",
+     1.0,
+     18549,
+     "ADITYA BIRLA SUN LIFE MUTUAL FUND"
+    ],
+    [
+     "ICICI PRUDENTIAL LIFE CYCLE FUND 2036",
+     "m",
+     0.26,
+     4779,
+     "ICICI PRUDENTIAL MUTUAL FUND"
+    ]
+   ],
+   "mfN": [
+    "NIPPON INDIA SMALL CAP FUND",
+    "ICICI PRUDENTIAL ELSS TAX SAVER FUND",
+    "ICICI PRUDENTIAL ACTIVE MOMENTUM FUND",
+    "MIRAE ASSET GREAT CONSUMER FUND",
+    "NIPPON INDIA CONSUMPTION FUND",
+    "KOTAK MULTI ASSET ALLOCATION FUND",
+    "INFINITY HYBRID LONG-SHORT FUND",
+    "SBI RESURGENT INDIA OPPORTUNITIES FUND"
+   ],
+   "fo": [
+    "NOMURA TRUST & BANKING CO.LTD.,THE AS THE TRUSTEE OF NOMURA INDIA STOCK MOTHER FUND",
+    "GOLDMAN SACHS COLLECTIVE TRUST-EMERGING MARKETS EQUITY EX.CHINA FUND",
+    "ABU DHABI INVESTMENT AUTHORITY-MONSOON",
+    "AL MEHWAR COMMERCIAL INVESTMENTS LLC-(WANDA)",
+    "SBI LIFE INSURANCE CO.LTD."
+   ],
+   "more": 22
   },
   "2649": {
    "slug": "hotel-polo-towers-ipo",
@@ -7711,7 +8003,7 @@
    "board": "SME",
    "key": "haritindustries",
    "url": "https://www.chittorgarh.com/ipo_subscription/harit-industries-ipo/2960/",
-   "t": 1797524147,
+   "t": 1797525944,
    "open": "2026-12-17",
    "close": "2026-12-21",
    "found": false
@@ -7723,7 +8015,7 @@
    "board": "SME",
    "key": "ecofuelsystems",
    "url": "https://www.chittorgarh.com/ipo_subscription/ecofuel-systems-india-ipo/2060/",
-   "t": 1797524147,
+   "t": 1797525944,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "found": false
@@ -7735,7 +8027,7 @@
    "board": "SME",
    "key": "neptuneholidays",
    "url": "https://www.chittorgarh.com/ipo_subscription/neptune-holidays-ipo/2044/",
-   "t": 1797524147,
+   "t": 1797525944,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "found": false
@@ -7747,7 +8039,7 @@
    "board": "Mainboard",
    "key": "translinetechnologies",
    "url": "https://www.chittorgarh.com/ipo_subscription/transline-technologies-ipo/2575/",
-   "t": 1797524147,
+   "t": 1797525944,
    "found": false
   },
   "2839": {
@@ -7757,7 +8049,7 @@
    "board": "Mainboard",
    "key": "krishnabuildspace",
    "url": "https://www.chittorgarh.com/ipo_subscription/krishna-buildspace-ipo/2839/",
-   "t": 1797524147,
+   "t": 1797525944,
    "found": false,
    "open": "2026-12-22",
    "close": "2026-12-24"
@@ -7769,7 +8061,7 @@
    "board": "Mainboard",
    "key": "supreetchemicals",
    "url": "https://www.chittorgarh.com/ipo_subscription/supreet-chemicals-ipo/2598/",
-   "t": 1797524147,
+   "t": 1797525944,
    "found": false,
    "open": "2026-12-22",
    "close": "2026-12-24"
@@ -7970,7 +8262,7 @@
    "board": "SME",
    "key": "rkfashionaccessories",
    "url": "https://www.chittorgarh.com/ipo_subscription/rkfashion-accessories-ipo/3138/",
-   "t": 1797524147,
+   "t": 1797525944,
    "found": false
   },
   "2969": {
@@ -8169,7 +8461,7 @@
    "board": "SME",
    "key": "ajwaprojects",
    "url": "https://www.chittorgarh.com/ipo_subscription/ajwa-projects-ipo/2761/",
-   "t": 1797524147,
+   "t": 1797525944,
    "found": false
   },
   "3233": {
@@ -8179,7 +8471,7 @@
    "board": "Mainboard",
    "key": "sagardefenceengineering",
    "url": "https://www.chittorgarh.com/ipo_subscription/sagar-defence-engineering-ipo/3233/",
-   "t": 1797524147,
+   "t": 1797525944,
    "found": false
   },
   "3263": {
