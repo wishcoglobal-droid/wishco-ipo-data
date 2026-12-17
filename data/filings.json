@@ -1,8 +1,8 @@
 {
- "updated": "17 Dec 2026, 10:19 IST",
+ "updated": "17 Dec 2026, 10:24 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 383,
+  "NSE announcements": 385,
   "NSE offer documents": 17
  },
  "log": [],
@@ -76,6 +76,15 @@
    "text": "InCred Holdings Limited has filled ADV for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/ADV_INE732W01014_15DEC2026.pdf",
    "kind": "Advertisement",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-15 00:00",
+   "company": "Chandan Steel Limited",
+   "text": "Chandan Steel Limited has filled DP_DRHP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/UDRHP_Chandan.zip",
+   "kind": "DRHP",
    "src": "NSE offer documents",
    "watch": false
   },
