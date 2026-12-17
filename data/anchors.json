@@ -1,8 +1,15 @@
 {
- "updated": "17 Dec 2026, 02:43 IST",
+ "updated": "17 Dec 2026, 06:22 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 33,
- "log": [],
+ "reads": 25,
+ "log": [
+  "Carver Roboweld: totals do not match ({'rows': 2, 'shares': 556800, 'cr': 4.45, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Wiscon Industries: totals do not match ({'rows': 2, 'shares': 1078200, 'cr': 22.0, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Vaibhav Vyapaar: totals do not match ({'rows': 2, 'shares': 1084000, 'cr': 5.85, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Core4 Engineers: totals do not match ({'rows': 2, 'shares': 1112400, 'cr': 10.35, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Shellz India: totals do not match ({'rows': 2, 'shares': 672000, 'cr': 12.03, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Ravita Engineering Services: totals do not match ({'rows': 2, 'shares': 892800, 'cr': 10.0, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})"
+ ],
  "ipos": {
   "3247": {
    "slug": "mahanadi-coalfields-ipo",
@@ -4399,7 +4406,7 @@
    "board": "SME",
    "key": "sobofilmsholdings",
    "url": "https://www.chittorgarh.com/ipo_subscription/sobo-films-holdings-ipo/2717/",
-   "t": 1797455579,
+   "t": 1797468758,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "found": false
@@ -5848,7 +5855,7 @@
    "board": "SME",
    "key": "govindahnutrition",
    "url": "https://www.chittorgarh.com/ipo_subscription/govindah-nutrition-ipo/2744/",
-   "t": 1797455579,
+   "t": 1797468758,
    "open": "2026-12-11",
    "close": "2026-12-15",
    "found": false
@@ -6189,7 +6196,7 @@
    "board": "SME",
    "key": "metatechventures",
    "url": "https://www.chittorgarh.com/ipo_subscription/meta-tech-ventures-ipo/3209/",
-   "t": 1797455579,
+   "t": 1797468758,
    "found": false,
    "open": "2026-12-15",
    "close": "2026-12-17"
@@ -6327,7 +6334,7 @@
    "board": "SME",
    "key": "dasrahealthcare",
    "url": "https://www.chittorgarh.com/ipo_subscription/dasra-healthcare-ipo/2185/",
-   "t": 1797455579,
+   "t": 1797468758,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "found": false
@@ -6591,7 +6598,7 @@
    "board": "SME",
    "key": "paptechcorp",
    "url": "https://www.chittorgarh.com/ipo_subscription/paptech-corp-ipo/3250/",
-   "t": 1797455579,
+   "t": 1797468758,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "found": false
@@ -6603,7 +6610,7 @@
    "board": "Mainboard",
    "key": "ndrinvittrust",
    "url": "https://www.chittorgarh.com/ipo_subscription/ndr-invit-trust-invit/3236/",
-   "t": 1797455579,
+   "t": 1797468758,
    "found": false,
    "open": "2026-12-18",
    "close": "2026-12-22"
@@ -6615,7 +6622,7 @@
    "board": "Mainboard",
    "key": "anjalilabtech",
    "url": "https://www.chittorgarh.com/ipo_subscription/anjali-labtech-ipo/2786/",
-   "t": 1797455579,
+   "t": 1797468758,
    "open": "2026-12-18",
    "close": "2026-12-22",
    "found": false
@@ -6627,11 +6634,11 @@
    "board": "Mainboard",
    "key": "hotelpolotowers",
    "url": "https://www.chittorgarh.com/ipo_subscription/hotel-polo-towers-ipo/2649/",
-   "t": 1797442677,
+   "t": 1797468758,
    "found": true,
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "read": "16 Dec 2026, 23:08 IST",
+   "read": "17 Dec 2026, 06:22 IST",
    "date": "16 Dec",
    "bid": "2026-12-16",
    "price": 268.0,
@@ -6861,10 +6868,743 @@
    "board": "Mainboard",
    "key": "carlsberg",
    "url": "https://www.chittorgarh.com/ipo_subscription/carlsberg-india-ipo/3190/",
-   "t": 1797455579,
+   "t": 1797468758,
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "found": false
+   "found": true,
+   "read": "17 Dec 2026, 06:22 IST",
+   "date": "16 Dec",
+   "bid": "2026-12-16",
+   "price": 425.0,
+   "lock30_shares": 2226945,
+   "lock90_shares": 2226945,
+   "ok": true,
+   "check": {
+    "rows": 98,
+    "shares": 25925665,
+    "cr": 1101.81,
+    "total_shares": 25925665,
+    "total_cr": 1101.84,
+    "shares_match": true,
+    "cr_match": true,
+    "rows_off": []
+   },
+   "n": 98,
+   "amt": 1101.84,
+   "mf": 51.23,
+   "ins": 15.69,
+   "schemes": "25 AMCs · 50 schemes",
+   "tier": 48,
+   "tierWhy": "48 large names: 25 mutual fund houses, 13 insurers / pension funds, 10 global names (BlackRock, Franklin Templeton, Ashoka, ADIA, Goldman Sachs, T. Rowe Price, Schroders, Morgan Stanley, Allianz, Eastspring)",
+   "flags": 18,
+   "flagWhy": "2 small funds (TCW White, Invisage Capital) got ₹15.00 cr (1.36%); they may sell early. The rest went to large institutions.",
+   "weak_pct": 1.36,
+   "rows": [
+    [
+     "ICICI PRUDENTIAL BHARAT CONSUMPTION FUND",
+     "m",
+     35.33,
+     831390,
+     "ICICI PRUDENTIAL MUTUAL FUND"
+    ],
+    [
+     "BLACKROCK GLOBAL FUNDS-INDIA FUND",
+     "f",
+     33.0,
+     776475,
+     "BLACKROCK"
+    ],
+    [
+     "MIRAE ASSET MULTICAP FUND",
+     "m",
+     33.0,
+     776475,
+     "MIRAE ASSET MUTUAL FUND"
+    ],
+    [
+     "ABU DHABI INVESTMENT AUTHORITY-MONSOON",
+     "f",
+     33.0,
+     776475,
+     "ABU DHABI INVESTMENT"
+    ],
+    [
+     "GOVERNMENT PENSION FUND GLOBAL",
+     "i",
+     33.0,
+     776475,
+     "GOVERNMENT PENSION FUND GLOBAL"
+    ],
+    [
+     "HDFC AGGRESSIVE HYBRID FUND",
+     "m",
+     30.88,
+     726635,
+     "HDFC MUTUAL FUND"
+    ],
+    [
+     "NIPPON INDIA FLEXI CAP FUND",
+     "m",
+     30.29,
+     712635,
+     "NIPPON INDIA MUTUAL FUND"
+    ],
+    [
+     "SBI CONSERVATIVE HYBRID FUND",
+     "m",
+     30.0,
+     705950,
+     "SBI MUTUAL FUND"
+    ],
+    [
+     "TATA MULTI ASSET ALLOCATION FUND",
+     "m",
+     28.0,
+     658840,
+     "TATA MUTUAL FUND"
+    ],
+    [
+     "DSP MULTI ASSET ALLOCATION FUND",
+     "m",
+     24.62,
+     579390,
+     "DSP MUTUAL FUND"
+    ],
+    [
+     "ABU DHABI INVESTMENT AUTHORITY-STABLE",
+     "f",
+     24.62,
+     579390,
+     "ABU DHABI INVESTMENT"
+    ],
+    [
+     "SBI LIFE INSURANCE CO.LTD.",
+     "i",
+     24.62,
+     579390,
+     "SBI LIFE INSURANCE"
+    ],
+    [
+     "ICICI PRUDENTIAL LIFE INSURANCE CO.LTD.",
+     "i",
+     24.62,
+     579390,
+     "ICICI PRUDENTIAL LIFE INSURANCE"
+    ],
+    [
+     "HDFC LIFE INSURANCE CO.LTD.",
+     "i",
+     24.62,
+     579390,
+     "HDFC LIFE INSURANCE"
+    ],
+    [
+     "FRANKLIN INDIA LARGE & MID CAP FUND",
+     "m",
+     23.14,
+     544390,
+     "FRANKLIN TEMPLETON MUTUAL FUND"
+    ],
+    [
+     "ASHOKA WHITEOAK ICAV-ASHOKA WHITEOAK EMERGING MARKETS EQUITY FUND",
+     "f",
+     23.0,
+     541135,
+     "ASHOKA WHITEOAK"
+    ],
+    [
+     "GOLDMAN SACHS FUNDS-GOLDMAN SACHS INDIA EQUITY PORTFOLIO",
+     "f",
+     23.0,
+     541135,
+     "GOLDMAN SACHS"
+    ],
+    [
+     "NIPPON INDIA CONSUMPTION FUND",
+     "m",
+     22.71,
+     534450,
+     "NIPPON INDIA MUTUAL FUND"
+    ],
+    [
+     "T.ROWE PRICE INTERNATIONAL DISCOVERY FUND",
+     "f",
+     18.51,
+     435610,
+     "T.ROWE PRICE"
+    ],
+    [
+     "CANARA ROBECO FLEXI CAP FUND",
+     "m",
+     18.02,
+     424060,
+     "CANARA ROBECO MUTUAL FUND"
+    ],
+    [
+     "EASTSPRING INVESTMENTS-DRAGON PEACOCK FUND",
+     "f",
+     18.02,
+     424060,
+     "EASTSPRING"
+    ],
+    [
+     "BAJAJ LIFE INSURANCE LTD.",
+     "i",
+     18.02,
+     424060,
+     "BAJAJ LIFE INSURANCE"
+    ],
+    [
+     "ADITYA BIRLA SUN LIFE MNC FUND",
+     "m",
+     18.0,
+     423535,
+     "ADITYA BIRLA SUN LIFE MUTUAL FUND"
+    ],
+    [
+     "ICICI PRUDENTIAL FMCG FUND",
+     "m",
+     17.67,
+     415695,
+     "ICICI PRUDENTIAL MUTUAL FUND"
+    ],
+    [
+     "FRANKLIN TEMPLETON INVESTMENT FUNDS-TEMPLETON ASIAN SMALLER COMPANIES FUND",
+     "f",
+     15.37,
+     361655,
+     "FRANKLIN TEMPLETON"
+    ],
+    [
+     "MORGAN STANLEY INDIA INVESTMENT FUND,INC.",
+     "f",
+     14.64,
+     344435,
+     "MORGAN STANLEY"
+    ],
+    [
+     "T.ROWE PRICE NEW ASIA FUND",
+     "f",
+     14.49,
+     340865,
+     "T.ROWE PRICE"
+    ],
+    [
+     "UTI MULTI CAP FUND",
+     "m",
+     14.0,
+     329420,
+     "UTI MUTUAL FUND"
+    ],
+    [
+     "UTI MNC FUND",
+     "m",
+     14.0,
+     329420,
+     "UTI MUTUAL FUND"
+    ],
+    [
+     "AXIS ELSS TAX SAVER FUND",
+     "m",
+     13.86,
+     326130,
+     "AXIS MUTUAL FUND"
+    ],
+    [
+     "SCHRODER INTERNATIONAL SELECTION FUND-BIC (BRAZIL, INDIA, CHINA)",
+     "f",
+     13.73,
+     323015,
+     "SCHRODER"
+    ],
+    [
+     "MOTILAL OSWAL CONSUMPTION FUND",
+     "m",
+     13.63,
+     320600,
+     "MOTILAL OSWAL MUTUAL FUND"
+    ],
+    [
+     "AXIS SMALL CAP FUND",
+     "m",
+     13.2,
+     310590,
+     "AXIS MUTUAL FUND"
+    ],
+    [
+     "INVESCO INDIA CONSUMPTION FUND",
+     "m",
+     13.02,
+     306250,
+     "INVESCO MUTUAL FUND"
+    ],
+    [
+     "SBI CONSUMPTION OPPORTUNITIES FUND",
+     "m",
+     13.0,
+     305865,
+     "SBI MUTUAL FUND"
+    ],
+    [
+     "SUNDARAM CONSUMPTION FUND",
+     "m",
+     12.76,
+     300335,
+     "SUNDARAM MUTUAL FUND"
+    ],
+    [
+     "SCHRODER INTERNATIONAL SELECTION FUND-GLOBAL SMALLER COMPANIES",
+     "f",
+     12.44,
+     292810,
+     "SCHRODER"
+    ],
+    [
+     "ALTIVA HYBRID LONG-SHORT FUND",
+     "f",
+     12.0,
+     282345,
+     "EDELWEISS"
+    ],
+    [
+     "HDFC CONSUMPTION FUND",
+     "m",
+     10.02,
+     235655,
+     "HDFC MUTUAL FUND"
+    ],
+    [
+     "HDFC MULTI CAP FUND",
+     "m",
+     10.02,
+     235655,
+     "HDFC MUTUAL FUND"
+    ],
+    [
+     "MAGNUM HYBRID LONG SHORT FUND",
+     "m",
+     10.0,
+     235270,
+     "SBI MUTUAL FUND"
+    ],
+    [
+     "NHIT: GLOBAL EMERGING MARKETS EQUITY TRUST",
+     "f",
+     10.0,
+     235305,
+     "NHIT: GLOBAL"
+    ],
+    [
+     "BARODA BNP PARIBAS FOCUSED FUND",
+     "m",
+     10.0,
+     235305,
+     "BARODA BNP PARIBAS MUTUAL FUND"
+    ],
+    [
+     "INVISAGE CAPITAL INDIA EQUITY FUND",
+     "f",
+     10.0,
+     235305,
+     "INVISAGE"
+    ],
+    [
+     "GREATER INDIA PORTFOLIO",
+     "f",
+     9.38,
+     220675,
+     "GREATER INDIA"
+    ],
+    [
+     "BANDHAN BUSINESS CYCLE FUND",
+     "m",
+     9.01,
+     212030,
+     "BANDHAN MUTUAL FUND"
+    ],
+    [
+     "BANDHAN BALANCED ADVANTAGE FUND",
+     "m",
+     9.01,
+     212030,
+     "BANDHAN MUTUAL FUND"
+    ],
+    [
+     "ADITYA BIRLA SUN LIFE BALANCED ADVANTAGE FUND",
+     "m",
+     9.0,
+     211750,
+     "ADITYA BIRLA SUN LIFE MUTUAL FUND"
+    ],
+    [
+     "MOTILAL OSWAL SPECIAL OPPORTUNITIES FUND",
+     "m",
+     9.0,
+     211750,
+     "MOTILAL OSWAL MUTUAL FUND"
+    ],
+    [
+     "MORGAN STANLEY INVESTMENT FUNDS INDIAN EQUITY FUND",
+     "f",
+     8.98,
+     211365,
+     "MORGAN STANLEY"
+    ],
+    [
+     "ALLIANZ GLOBAL INVESTORS FUND-ALLIANZ TOTAL RETURN ASIAN EQUITY",
+     "f",
+     8.02,
+     188720,
+     "ALLIANZ"
+    ],
+    [
+     "TEMPLETON GLOBAL INVESTMENT TRUST-TEMPLETON EMERGING MARKETS SMALL CAP FUND",
+     "f",
+     6.83,
+     160685,
+     "TEMPLETON"
+    ],
+    [
+     "SCHRODER SMALL CAP DISCOVERY FUND",
+     "f",
+     6.83,
+     160650,
+     "SCHRODER"
+    ],
+    [
+     "OPTIMIX WHOLESALE GLOBAL EMERGING MARKETS SHARE TRUST",
+     "f",
+     6.38,
+     150168,
+     "OPTIMIX"
+    ],
+    [
+     "FLORIDA RETIREMENT SYSTEM-ALLSPRING GLOBAL INVESTMENTS,LLC (EMSC)",
+     "f",
+     6.38,
+     150167,
+     "FLORIDA RETIREMENT SYSTEM"
+    ],
+    [
+     "AXIS FLEXI CAP FUND",
+     "m",
+     5.94,
+     139755,
+     "AXIS MUTUAL FUND"
+    ],
+    [
+     "FRANKLIN TEMPLETON INVESTMENT FUNDS-TEMPLETON EMERGING MARKETS SMALLER COMPANIES FUND",
+     "f",
+     5.8,
+     136465,
+     "FRANKLIN TEMPLETON"
+    ],
+    [
+     "INVESCO INDIA MANUFACTURING FUND",
+     "m",
+     5.01,
+     117810,
+     "INVESCO MUTUAL FUND"
+    ],
+    [
+     "AXIS MAX LIFE INSURANCE LTD.",
+     "i",
+     5.01,
+     117950,
+     "AXIS MAX LIFE INSURANCE"
+    ],
+    [
+     "AXIS MAX LIFE INSURANCE LTD.-UEGFH-HIGH GROWTH FUND II",
+     "i",
+     5.01,
+     117950,
+     "AXIS MAX LIFE INSURANCE"
+    ],
+    [
+     "FUNDPARTNER SOLUTIONS (SUISSE) SA-MIGROS-PENSIONSKASSE FONDS-AKTIEN WELT",
+     "i",
+     5.0,
+     117670,
+     "FUNDPARTNER SOLUTIONS (SUISSE) SA"
+    ],
+    [
+     "ASHOKA WHITEOAK EMERGING MARKETS TRUST PLC",
+     "f",
+     5.0,
+     117670,
+     "ASHOKA WHITEOAK"
+    ],
+    [
+     "TCW WHITE OAK EMERGING MARKETS EQUITY FUND",
+     "f",
+     5.0,
+     117670,
+     "TCW"
+    ],
+    [
+     "NEW YORK STATE TEACHERS RETIREMENT SYSTEM-MANAGED BY GOLDMAN SACHS ASSET MANAGEMENT,LP",
+     "f",
+     5.0,
+     117670,
+     "NEW YORK STATE TEACHERS RETIREMENT SYSTEM"
+    ],
+    [
+     "GOLDMAN SACHS ETF TRUST-GOLDMAN SACHS INDIA EQUITY ETF",
+     "f",
+     5.0,
+     117670,
+     "GOLDMAN SACHS"
+    ],
+    [
+     "TITANIUM HYBRID LONG-SHORT FUND",
+     "m",
+     5.0,
+     117635,
+     "TATA MUTUAL FUND"
+    ],
+    [
+     "UTI INDIA CONSUMER FUND",
+     "m",
+     5.0,
+     117635,
+     "UTI MUTUAL FUND"
+    ],
+    [
+     "ALLIANZ GLOBAL INVESTORS FUND-ALLIANZ ASIA EX-CHINA EQUITY",
+     "f",
+     5.0,
+     117670,
+     "ALLIANZ"
+    ],
+    [
+     "ALLIANZ TOTAL RETURN ASIAN EQUITY FUND",
+     "f",
+     5.0,
+     117670,
+     "ALLIANZ"
+    ],
+    [
+     "BANK OF INDIA CONSUMPTION FUND",
+     "m",
+     5.0,
+     117670,
+     "BANK OF INDIA MUTUAL FUND"
+    ],
+    [
+     "CANARA HSBC LIFE INSURANCE CO.LTD.",
+     "i",
+     5.0,
+     117680,
+     "CANARA HSBC"
+    ],
+    [
+     "INDUSIND GENERAL INSURANCE CO.LTD.",
+     "i",
+     5.0,
+     117670,
+     "INDUSIND GENERAL INSURANCE"
+    ],
+    [
+     "DYNASIF EQUITY EX-TOP 100 LONG-SHORT FUND",
+     "m",
+     5.0,
+     117670,
+     "360 ONE MUTUAL FUND"
+    ],
+    [
+     "DSP INDIA FUND IFSC",
+     "m",
+     5.0,
+     117670,
+     "DSP"
+    ],
+    [
+     "KOTAK MAHINDRA LIFE INSURANCE CO.LTD.",
+     "i",
+     5.0,
+     117670,
+     "KOTAK LIFE INSURANCE"
+    ],
+    [
+     "BHARTI AXA LIFE INSURANCE CO.LTD.",
+     "i",
+     5.0,
+     117670,
+     "BHARTI AXA LIFE INSURANCE"
+    ],
+    [
+     "EDELWEISS LIFE INSURANCE CO.LTD.",
+     "i",
+     5.0,
+     117670,
+     "EDELWEISS LIFE INSURANCE"
+    ],
+    [
+     "UNION CONSUMPTION FUND",
+     "m",
+     5.0,
+     117670,
+     "UNION MUTUAL FUND"
+    ],
+    [
+     "BAJAJ FINSERV CONSUMPTION FUND",
+     "m",
+     5.0,
+     117670,
+     "BAJAJ FINSERV MUTUAL FUND"
+    ],
+    [
+     "AXIS MAX LIFE INSURANCE CO.LTD.-ULIF 00225/06/04 LIFEBALANC 104-BALANCED FUND",
+     "i",
+     3.0,
+     70595,
+     "AXIS MAX LIFE INSURANCE"
+    ],
+    [
+     "WHITEOAK CAPITAL DIVIDEND YIELD FUND",
+     "m",
+     2.5,
+     58826,
+     "WHITEOAK CAPITAL MUTUAL FUND"
+    ],
+    [
+     "JM FOCUSED FUND",
+     "m",
+     2.5,
+     58835,
+     "JM FINANCIAL MUTUAL FUND"
+    ],
+    [
+     "JM ELSS TAX SAVER FUND",
+     "m",
+     2.5,
+     58835,
+     "JM FINANCIAL MUTUAL FUND"
+    ],
+    [
+     "HDFC MNC FUND",
+     "m",
+     2.09,
+     49140,
+     "HDFC MUTUAL FUND"
+    ],
+    [
+     "ADITYA BIRLA SUN LIFE EQUITY SAVINGS FUND",
+     "m",
+     2.0,
+     47075,
+     "ADITYA BIRLA SUN LIFE MUTUAL FUND"
+    ],
+    [
+     "APEX HYBRID LONG-SHORT FUND",
+     "m",
+     2.0,
+     47075,
+     "ADITYA BIRLA SUN LIFE MUTUAL FUND"
+    ],
+    [
+     "MOTILAL OSWAL QUALITY FUND",
+     "m",
+     2.0,
+     47040,
+     "MOTILAL OSWAL MUTUAL FUND"
+    ],
+    [
+     "AXIS MAX LIFE INSURANCE LTD.-ULIF 01715/02/13 PENSMAXIMI 104-PENSION MAXIMISER FUND",
+     "i",
+     1.9,
+     44695,
+     "AXIS MAX LIFE INSURANCE"
+    ],
+    [
+     "ALTIVA EQUITY LONG-SHORT FUND",
+     "m",
+     1.77,
+     41545,
+     "EDELWEISS MUTUAL FUND"
+    ],
+    [
+     "AXIS MAX LIFE INSURANCE LTD.-UAIGF-RISING INDIA MANUFACTURING FUND",
+     "i",
+     1.7,
+     39970,
+     "AXIS MAX LIFE INSURANCE"
+    ],
+    [
+     "FRANKLIN ASIAN EQUITY FUND",
+     "m",
+     1.49,
+     35000,
+     "FRANKLIN TEMPLETON MUTUAL FUND"
+    ],
+    [
+     "WHITEOAK CAPITAL CONSUMPTION OPPORTUNITIES FUND",
+     "m",
+     1.25,
+     29422,
+     "WHITEOAK CAPITAL MUTUAL FUND"
+    ],
+    [
+     "WHITEOAK CAPITAL EQUITY SAVINGS FUND",
+     "m",
+     1.25,
+     29422,
+     "WHITEOAK CAPITAL MUTUAL FUND"
+    ],
+    [
+     "APEX EQUITY LONG-SHORT FUND",
+     "m",
+     1.0,
+     23520,
+     "ADITYA BIRLA SUN LIFE MUTUAL FUND"
+    ],
+    [
+     "APEX EQUITY EX-TOP 100 LONG-SHORT FUND",
+     "m",
+     1.0,
+     23520,
+     "ADITYA BIRLA SUN LIFE MUTUAL FUND"
+    ],
+    [
+     "AXIS MAX LIFE INSURANCE LTD.-ULGF 00217/04/06 GRATBALANC 104-GROUP GRATUITY BALANCED FUND",
+     "i",
+     0.5,
+     11760,
+     "AXIS MAX LIFE INSURANCE"
+    ],
+    [
+     "MAX LIFE INSURANCE CO.LTD.-ULIF 00117/04/06 GRATGROWTH 104-GROUP GRATUITY GROWTH FUND",
+     "i",
+     0.5,
+     11760,
+     "MAX LIFE INSURANCE"
+    ],
+    [
+     "AXIS MAX LIFE INSURANCE LTD.-UFCPF-FLEXI CAP FUND",
+     "i",
+     0.4,
+     9380,
+     "AXIS MAX LIFE INSURANCE"
+    ]
+   ],
+   "mfN": [
+    "ICICI PRUDENTIAL BHARAT CONSUMPTION FUND",
+    "MIRAE ASSET MULTICAP FUND",
+    "HDFC AGGRESSIVE HYBRID FUND",
+    "NIPPON INDIA FLEXI CAP FUND",
+    "SBI CONSERVATIVE HYBRID FUND",
+    "TATA MULTI ASSET ALLOCATION FUND",
+    "DSP MULTI ASSET ALLOCATION FUND",
+    "FRANKLIN INDIA LARGE & MID CAP FUND"
+   ],
+   "fo": [
+    "BLACKROCK GLOBAL FUNDS-INDIA FUND",
+    "ABU DHABI INVESTMENT AUTHORITY-MONSOON",
+    "GOVERNMENT PENSION FUND GLOBAL",
+    "ABU DHABI INVESTMENT AUTHORITY-STABLE",
+    "SBI LIFE INSURANCE CO.LTD."
+   ],
+   "more": 85
   },
   "3196": {
    "slug": "apar-advertisers-ipo",
@@ -6873,7 +7613,7 @@
    "board": "SME",
    "key": "aparadvertisers",
    "url": "https://www.chittorgarh.com/ipo_subscription/apar-advertisers-ipo/3196/",
-   "t": 1797455579,
+   "t": 1797468758,
    "open": "2026-12-18",
    "close": "2026-12-22",
    "found": false
@@ -6885,7 +7625,7 @@
    "board": "SME",
    "key": "haritindustries",
    "url": "https://www.chittorgarh.com/ipo_subscription/harit-industries-ipo/2960/",
-   "t": 1797455579,
+   "t": 1797468758,
    "open": "2026-12-17",
    "close": "2026-12-21",
    "found": false
@@ -6897,7 +7637,7 @@
    "board": "SME",
    "key": "ecofuelsystems",
    "url": "https://www.chittorgarh.com/ipo_subscription/ecofuel-systems-india-ipo/2060/",
-   "t": 1797455579,
+   "t": 1797468758,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "found": false
@@ -6909,7 +7649,7 @@
    "board": "SME",
    "key": "neptuneholidays",
    "url": "https://www.chittorgarh.com/ipo_subscription/neptune-holidays-ipo/2044/",
-   "t": 1797455579,
+   "t": 1797468758,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "found": false
@@ -6921,7 +7661,7 @@
    "board": "Mainboard",
    "key": "translinetechnologies",
    "url": "https://www.chittorgarh.com/ipo_subscription/transline-technologies-ipo/2575/",
-   "t": 1797455579,
+   "t": 1797468758,
    "found": false
   },
   "2839": {
@@ -6931,7 +7671,7 @@
    "board": "Mainboard",
    "key": "krishnabuildspace",
    "url": "https://www.chittorgarh.com/ipo_subscription/krishna-buildspace-ipo/2839/",
-   "t": 1797455579,
+   "t": 1797468758,
    "found": false,
    "open": "2026-12-22",
    "close": "2026-12-24"
@@ -6943,7 +7683,7 @@
    "board": "Mainboard",
    "key": "supreetchemicals",
    "url": "https://www.chittorgarh.com/ipo_subscription/supreet-chemicals-ipo/2598/",
-   "t": 1797455579,
+   "t": 1797468758,
    "found": false,
    "open": "2026-12-22",
    "close": "2026-12-24"
@@ -6955,9 +7695,9 @@
    "board": "SME",
    "key": "carverroboweld",
    "url": "https://www.chittorgarh.com/ipo_subscription/carver-roboweld-ipo/3239/",
-   "t": 1797442677,
+   "t": 1797468758,
    "found": true,
-   "read": "16 Dec 2026, 23:08 IST",
+   "read": "17 Dec 2026, 06:22 IST",
    "date": "27 Oct",
    "bid": "2026-10-27",
    "price": 80.0,
@@ -7018,9 +7758,9 @@
    "board": "SME",
    "key": "wisconindustries",
    "url": "https://www.chittorgarh.com/ipo_subscription/wiscon-industries-ipo/3202/",
-   "t": 1797442677,
+   "t": 1797468758,
    "found": true,
-   "read": "16 Dec 2026, 23:08 IST",
+   "read": "17 Dec 2026, 06:22 IST",
    "date": "26 Oct",
    "bid": "2026-10-26",
    "price": 204.0,
@@ -7081,9 +7821,9 @@
    "board": "SME",
    "key": "vaibhavvyapaar",
    "url": "https://www.chittorgarh.com/ipo_subscription/vaibhav-vyapaar-ipo/3180/",
-   "t": 1797442677,
+   "t": 1797468758,
    "found": true,
-   "read": "16 Dec 2026, 23:08 IST",
+   "read": "17 Dec 2026, 06:22 IST",
    "date": "12 Oct",
    "bid": "2026-10-12",
    "price": 54.0,
@@ -7144,7 +7884,7 @@
    "board": "SME",
    "key": "rkfashionaccessories",
    "url": "https://www.chittorgarh.com/ipo_subscription/rkfashion-accessories-ipo/3138/",
-   "t": 1797455579,
+   "t": 1797468758,
    "found": false
   },
   "2969": {
@@ -7154,9 +7894,9 @@
    "board": "SME",
    "key": "core4engineers",
    "url": "https://www.chittorgarh.com/ipo_subscription/core4-engineers-ipo/2969/",
-   "t": 1797442677,
+   "t": 1797468758,
    "found": true,
-   "read": "16 Dec 2026, 23:08 IST",
+   "read": "17 Dec 2026, 06:22 IST",
    "date": "22 Oct",
    "bid": "2026-10-22",
    "price": 93.0,
@@ -7217,9 +7957,9 @@
    "board": "SME",
    "key": "shellz",
    "url": "https://www.chittorgarh.com/ipo_subscription/shellz-india-ipo/2966/",
-   "t": 1797442677,
+   "t": 1797468758,
    "found": true,
-   "read": "16 Dec 2026, 23:08 IST",
+   "read": "17 Dec 2026, 06:22 IST",
    "date": "14 Oct",
    "bid": "2026-10-14",
    "price": 179.0,
@@ -7280,9 +8020,9 @@
    "board": "SME",
    "key": "ravitaengineeringservices",
    "url": "https://www.chittorgarh.com/ipo_subscription/ravita-engineering-services-ipo/2959/",
-   "t": 1797442677,
+   "t": 1797468758,
    "found": true,
-   "read": "16 Dec 2026, 23:08 IST",
+   "read": "17 Dec 2026, 06:22 IST",
    "date": "13 Oct",
    "bid": "2026-10-13",
    "price": 112.0,
@@ -7343,7 +8083,7 @@
    "board": "SME",
    "key": "ajwaprojects",
    "url": "https://www.chittorgarh.com/ipo_subscription/ajwa-projects-ipo/2761/",
-   "t": 1797455579,
+   "t": 1797468758,
    "found": false
   },
   "3233": {
@@ -7353,7 +8093,7 @@
    "board": "Mainboard",
    "key": "sagardefenceengineering",
    "url": "https://www.chittorgarh.com/ipo_subscription/sagar-defence-engineering-ipo/3233/",
-   "t": 1797455579,
+   "t": 1797468758,
    "found": false
   }
  }
