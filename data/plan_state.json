@@ -352,7 +352,8 @@
   "alpsdigitaldevices|gmp|121718": "2026-12-17T18:47:41.373344+05:30",
   "applcontainers|gmp|121718": "2026-12-17T18:47:41.373344+05:30",
   "carlsberg|anchor": "2026-12-17T19:02:41.828345+05:30",
-  "hotelpolotowers|anchor": "2026-12-17T19:02:41.828345+05:30"
+  "hotelpolotowers|anchor": "2026-12-17T19:02:41.828345+05:30",
+  "translinetechnologies|gmp|121719": "2026-12-17T19:46:39.116888+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -551,9 +552,9 @@
    "t": "2026-12-16T11:43:13.619906+05:30"
   },
   "translinetechnologies": {
-   "g": 7.0,
+   "g": 8.0,
    "neg": false,
-   "t": "2026-12-16T15:39:23.495196+05:30"
+   "t": "2026-12-17T19:46:39.116888+05:30"
   },
   "ecofuelsystems": {
    "g": 0.0,
