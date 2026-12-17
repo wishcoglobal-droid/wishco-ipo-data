@@ -1,7 +1,7 @@
 {
- "updated": "17 Dec 2026, 22:30 IST",
+ "updated": "17 Dec 2026, 22:46 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 1,
+ "reads": 15,
  "log": [],
  "ipos": {
   "3247": {
@@ -4399,7 +4399,7 @@
    "board": "SME",
    "key": "sobofilmsholdings",
    "url": "https://www.chittorgarh.com/ipo_subscription/sobo-films-holdings-ipo/2717/",
-   "t": 1797525944,
+   "t": 1797527756,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "found": false
@@ -5848,7 +5848,7 @@
    "board": "SME",
    "key": "govindahnutrition",
    "url": "https://www.chittorgarh.com/ipo_subscription/govindah-nutrition-ipo/2744/",
-   "t": 1797525944,
+   "t": 1797527756,
    "open": "2026-12-11",
    "close": "2026-12-15",
    "found": false
@@ -6189,7 +6189,7 @@
    "board": "SME",
    "key": "metatechventures",
    "url": "https://www.chittorgarh.com/ipo_subscription/meta-tech-ventures-ipo/3209/",
-   "t": 1797525944,
+   "t": 1797527756,
    "found": false,
    "open": "2026-12-15",
    "close": "2026-12-17"
@@ -6327,7 +6327,7 @@
    "board": "SME",
    "key": "dasrahealthcare",
    "url": "https://www.chittorgarh.com/ipo_subscription/dasra-healthcare-ipo/2185/",
-   "t": 1797525944,
+   "t": 1797527756,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "found": false
@@ -6595,7 +6595,7 @@
    "board": "SME",
    "key": "paptechcorp",
    "url": "https://www.chittorgarh.com/ipo_subscription/paptech-corp-ipo/3250/",
-   "t": 1797525944,
+   "t": 1797527756,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "found": false
@@ -6607,10 +6607,197 @@
    "board": "Mainboard",
    "key": "ndrinvittrust",
    "url": "https://www.chittorgarh.com/ipo_subscription/ndr-invit-trust-invit/3236/",
-   "t": 1797525944,
-   "found": false,
+   "t": 1797527756,
+   "found": true,
    "open": "2026-12-18",
-   "close": "2026-12-22"
+   "close": "2026-12-22",
+   "read": "17 Dec 2026, 22:46 IST",
+   "date": "NA",
+   "bid": "",
+   "price": 145.0,
+   "lock30_shares": 11637867,
+   "lock90_shares": null,
+   "ok": true,
+   "check": {
+    "rows": 20,
+    "shares": 23275734,
+    "cr": 337.5,
+    "total_shares": 23275734,
+    "total_cr": 337.5,
+    "shares_match": true,
+    "cr_match": true,
+    "rows_off": []
+   },
+   "n": 20,
+   "amt": 337.5,
+   "mf": 79.56,
+   "ins": 17.48,
+   "schemes": "7 AMCs · 10 schemes",
+   "tier": 14,
+   "tierWhy": "14 large names: 7 mutual fund houses, 7 insurers / pension funds",
+   "flags": 18,
+   "flagWhy": "No small or little-known funds in the list.",
+   "weak_pct": 0.0,
+   "rows": [
+    [
+     "KOTAK EQUITY SAVINGS FUND",
+     "m",
+     65.0,
+     4482759,
+     "KOTAK MAHINDRA MUTUAL FUND"
+    ],
+    [
+     "SUNDARAM AGGRESSIVE HYBRID FUND",
+     "m",
+     44.5,
+     3068967,
+     "SUNDARAM MUTUAL FUND"
+    ],
+    [
+     "DSP MULTI ASSET ALLOCATION FUND",
+     "m",
+     37.5,
+     2586207,
+     "DSP MUTUAL FUND"
+    ],
+    [
+     "WHITEOAK CAPITAL REIT & INVIT ALTERNATES FUND 2",
+     "m",
+     29.0,
+     2000000,
+     "WHITEOAK"
+    ],
+    [
+     "QSIF HYBRID LONG-SHORT FUND",
+     "m",
+     25.0,
+     1724138,
+     "QUANT MUTUAL FUND"
+    ],
+    [
+     "HDFC AGGRESSIVE HYBRID FUND",
+     "m",
+     22.0,
+     1517242,
+     "HDFC MUTUAL FUND"
+    ],
+    [
+     "SUNDARAM MULTI ASSET ALLOCATION FUND",
+     "m",
+     15.3,
+     1055172,
+     "SUNDARAM MUTUAL FUND"
+    ],
+    [
+     "EDELWEISS EQUITY SAVINGS FUND",
+     "m",
+     15.0,
+     1034483,
+     "EDELWEISS MUTUAL FUND"
+    ],
+    [
+     "INDUSIND GENERAL INSURANCE CO.LTD.",
+     "i",
+     11.5,
+     793104,
+     "INDUSIND GENERAL INSURANCE"
+    ],
+    [
+     "WHITEOAK CAPITAL REIT & INVIT ALTERNATES FUND I",
+     "m",
+     11.0,
+     758621,
+     "WHITEOAK"
+    ],
+    [
+     "AXIS REIT AND INVIT AIF",
+     "f",
+     10.0,
+     689656,
+     "AXIS"
+    ],
+    [
+     "BAJAJ LIFE INSURANCE LTD.",
+     "i",
+     10.0,
+     689656,
+     "BAJAJ LIFE INSURANCE"
+    ],
+    [
+     "BHARTI AXA LIFE INSURANCE CO.LTD.",
+     "i",
+     10.0,
+     689656,
+     "BHARTI AXA LIFE INSURANCE"
+    ],
+    [
+     "EDELWEISS LIFE INSURANCE CO.LTD.",
+     "i",
+     10.0,
+     689656,
+     "EDELWEISS LIFE INSURANCE"
+    ],
+    [
+     "STAR UNION DAI-ICHI LIFE INSURANCE CO.LTD.",
+     "i",
+     7.5,
+     517106,
+     "STAR UNION DAI-ICHI LIFE INSURANCE"
+    ],
+    [
+     "UNIVERSAL SOMPO GENERAL INSURANCE CO.LTD.",
+     "i",
+     5.0,
+     344828,
+     "UNIVERSAL SOMPO GENERAL INSURANCE"
+    ],
+    [
+     "SUNDARAM EQUITY SAVINGS FUND",
+     "m",
+     4.2,
+     289655,
+     "SUNDARAM MUTUAL FUND"
+    ],
+    [
+     "SHRIRAM LIFE INSURANCE CO.LTD.-POLICY HOLDERS FUND",
+     "i",
+     2.0,
+     137932,
+     "SHRIRAM LIFE INSURANCE"
+    ],
+    [
+     "SLIC- POLICY HOLDERS-II",
+     "i",
+     2.0,
+     137931,
+     "SHRIRAM LIFE INSURANCE"
+    ],
+    [
+     "SHRIRAM LIFE INSURANCE CO.LTD.",
+     "i",
+     1.0,
+     68965,
+     "SHRIRAM LIFE INSURANCE"
+    ]
+   ],
+   "mfN": [
+    "KOTAK EQUITY SAVINGS FUND",
+    "SUNDARAM AGGRESSIVE HYBRID FUND",
+    "DSP MULTI ASSET ALLOCATION FUND",
+    "WHITEOAK CAPITAL REIT & INVIT ALTERNATES FUND 2",
+    "QSIF HYBRID LONG-SHORT FUND",
+    "HDFC AGGRESSIVE HYBRID FUND",
+    "SUNDARAM MULTI ASSET ALLOCATION FUND",
+    "EDELWEISS EQUITY SAVINGS FUND"
+   ],
+   "fo": [
+    "INDUSIND GENERAL INSURANCE CO.LTD.",
+    "AXIS REIT AND INVIT AIF",
+    "BAJAJ LIFE INSURANCE LTD.",
+    "BHARTI AXA LIFE INSURANCE CO.LTD.",
+    "EDELWEISS LIFE INSURANCE CO.LTD."
+   ],
+   "more": 7
   },
   "2786": {
    "slug": "anjali-labtech-ipo",
@@ -8003,7 +8190,7 @@
    "board": "SME",
    "key": "haritindustries",
    "url": "https://www.chittorgarh.com/ipo_subscription/harit-industries-ipo/2960/",
-   "t": 1797525944,
+   "t": 1797527756,
    "open": "2026-12-17",
    "close": "2026-12-21",
    "found": false
@@ -8015,7 +8202,7 @@
    "board": "SME",
    "key": "ecofuelsystems",
    "url": "https://www.chittorgarh.com/ipo_subscription/ecofuel-systems-india-ipo/2060/",
-   "t": 1797525944,
+   "t": 1797527756,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "found": false
@@ -8027,7 +8214,7 @@
    "board": "SME",
    "key": "neptuneholidays",
    "url": "https://www.chittorgarh.com/ipo_subscription/neptune-holidays-ipo/2044/",
-   "t": 1797525944,
+   "t": 1797527756,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "found": false
@@ -8039,7 +8226,7 @@
    "board": "Mainboard",
    "key": "translinetechnologies",
    "url": "https://www.chittorgarh.com/ipo_subscription/transline-technologies-ipo/2575/",
-   "t": 1797525944,
+   "t": 1797527756,
    "found": false
   },
   "2839": {
@@ -8049,7 +8236,7 @@
    "board": "Mainboard",
    "key": "krishnabuildspace",
    "url": "https://www.chittorgarh.com/ipo_subscription/krishna-buildspace-ipo/2839/",
-   "t": 1797525944,
+   "t": 1797527756,
    "found": false,
    "open": "2026-12-22",
    "close": "2026-12-24"
@@ -8061,7 +8248,7 @@
    "board": "Mainboard",
    "key": "supreetchemicals",
    "url": "https://www.chittorgarh.com/ipo_subscription/supreet-chemicals-ipo/2598/",
-   "t": 1797525944,
+   "t": 1797527756,
    "found": false,
    "open": "2026-12-22",
    "close": "2026-12-24"
@@ -8262,7 +8449,7 @@
    "board": "SME",
    "key": "rkfashionaccessories",
    "url": "https://www.chittorgarh.com/ipo_subscription/rkfashion-accessories-ipo/3138/",
-   "t": 1797525944,
+   "t": 1797527756,
    "found": false
   },
   "2969": {
@@ -8461,7 +8648,7 @@
    "board": "SME",
    "key": "ajwaprojects",
    "url": "https://www.chittorgarh.com/ipo_subscription/ajwa-projects-ipo/2761/",
-   "t": 1797525944,
+   "t": 1797527756,
    "found": false
   },
   "3233": {
@@ -8471,7 +8658,7 @@
    "board": "Mainboard",
    "key": "sagardefenceengineering",
    "url": "https://www.chittorgarh.com/ipo_subscription/sagar-defence-engineering-ipo/3233/",
-   "t": 1797525944,
+   "t": 1797527756,
    "found": false
   },
   "3263": {
