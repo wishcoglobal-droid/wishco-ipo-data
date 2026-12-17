@@ -1,8 +1,15 @@
 {
- "updated": "17 Dec 2026, 23:15 IST",
+ "updated": "18 Dec 2026, 00:44 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 14,
- "log": [],
+ "reads": 23,
+ "log": [
+  "Carver Roboweld: totals do not match ({'rows': 2, 'shares': 556800, 'cr': 4.45, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Wiscon Industries: totals do not match ({'rows': 2, 'shares': 1078200, 'cr': 22.0, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Vaibhav Vyapaar: totals do not match ({'rows': 2, 'shares': 1084000, 'cr': 5.85, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Core4 Engineers: totals do not match ({'rows': 2, 'shares': 1112400, 'cr': 10.35, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Shellz India: totals do not match ({'rows': 2, 'shares': 672000, 'cr': 12.03, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
+  "Ravita Engineering Services: totals do not match ({'rows': 2, 'shares': 892800, 'cr': 10.0, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})"
+ ],
  "ipos": {
   "3247": {
    "slug": "mahanadi-coalfields-ipo",
@@ -1779,102 +1786,6 @@
    "lock": [
     "3 Dec",
     "1 Feb"
-   ]
-  },
-  "2671": {
-   "slug": "bombay-coated-and-special-steels-ipo",
-   "id": "2671",
-   "name": "Bombay Coated & Special Steels",
-   "board": "Mainboard",
-   "key": "bombaycoatedspecialsteels",
-   "url": "https://www.chittorgarh.com/ipo_subscription/bombay-coated-and-special-steels-ipo/2671/",
-   "t": 1795404209,
-   "open": "2026-10-29",
-   "close": "2026-11-02",
-   "found": true,
-   "read": "23 Nov 2026, 08:53 IST",
-   "date": "28 Oct",
-   "bid": "2026-10-28",
-   "price": 82.0,
-   "lock30_shares": 3298750,
-   "lock90_shares": 3298750,
-   "ok": true,
-   "check": {
-    "rows": 6,
-    "shares": 6597500,
-    "cr": 54.08,
-    "total_shares": 6597500,
-    "total_cr": 54.1,
-    "shares_match": true,
-    "cr_match": true,
-    "rows_off": []
-   },
-   "n": 6,
-   "amt": 54.1,
-   "mf": 0.0,
-   "ins": 0.0,
-   "schemes": "No mutual fund",
-   "tier": 0,
-   "tierWhy": "No large mutual fund, insurer or global fund",
-   "flags": 6,
-   "flagWhy": "6 small funds (Imap India, Aarth AIF, Ekamya Pragati, Amitsg Ventures, Religo Commodities, Rajasthan Global Group) got ₹54.08 cr (99.96%); they may sell early. The rest are known names.",
-   "weak_pct": 99.96,
-   "rows": [
-    [
-     "IMAP INDIA CAPITAL INVESTMENT TRUST-CATALYST NEW INDIA FUND",
-     "f",
-     20.0,
-     2439164,
-     "IMAP INDIA"
-    ],
-    [
-     "LRSD CAPITAL PVT.LTD.",
-     "f",
-     14.08,
-     1717352,
-     "RAJASTHAN GLOBAL GROUP"
-    ],
-    [
-     "AARTH AIF GROWTH FUND",
-     "f",
-     5.0,
-     610246,
-     "AARTH"
-    ],
-    [
-     "EKAMYA PRAGATI SCHEME 1",
-     "f",
-     5.0,
-     610246,
-     "EKAMYA"
-    ],
-    [
-     "AMITSG VENTURES FUND",
-     "f",
-     5.0,
-     610246,
-     "AMITSG VENTURES"
-    ],
-    [
-     "RELIGO COMMODITIES VENTURES TRUST-RELIGO COMMODITIES VENTURE FUND",
-     "f",
-     5.0,
-     610246,
-     "RELIGO"
-    ]
-   ],
-   "mfN": [],
-   "fo": [
-    "IMAP INDIA CAPITAL INVESTMENT TRUST-CATALYST NEW INDIA FUND",
-    "LRSD CAPITAL PVT.LTD.",
-    "AARTH AIF GROWTH FUND",
-    "EKAMYA PRAGATI SCHEME 1",
-    "AMITSG VENTURES FUND"
-   ],
-   "more": 1,
-   "lock": [
-    "2 Dec",
-    "31 Jan"
    ]
   },
   "2503": {
@@ -4399,7 +4310,7 @@
    "board": "SME",
    "key": "sobofilmsholdings",
    "url": "https://www.chittorgarh.com/ipo_subscription/sobo-films-holdings-ipo/2717/",
-   "t": 1797529545,
+   "t": 1797534859,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "found": false
@@ -5848,7 +5759,7 @@
    "board": "SME",
    "key": "govindahnutrition",
    "url": "https://www.chittorgarh.com/ipo_subscription/govindah-nutrition-ipo/2744/",
-   "t": 1797529545,
+   "t": 1797534859,
    "open": "2026-12-11",
    "close": "2026-12-15",
    "found": false
@@ -6189,7 +6100,7 @@
    "board": "SME",
    "key": "metatechventures",
    "url": "https://www.chittorgarh.com/ipo_subscription/meta-tech-ventures-ipo/3209/",
-   "t": 1797529545,
+   "t": 1797534859,
    "found": false,
    "open": "2026-12-15",
    "close": "2026-12-17"
@@ -6327,7 +6238,7 @@
    "board": "SME",
    "key": "dasrahealthcare",
    "url": "https://www.chittorgarh.com/ipo_subscription/dasra-healthcare-ipo/2185/",
-   "t": 1797529545,
+   "t": 1797534859,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "found": false
@@ -6595,7 +6506,7 @@
    "board": "SME",
    "key": "paptechcorp",
    "url": "https://www.chittorgarh.com/ipo_subscription/paptech-corp-ipo/3250/",
-   "t": 1797529545,
+   "t": 1797534859,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "found": false
@@ -7110,11 +7021,11 @@
    "board": "Mainboard",
    "key": "hotelpolotowers",
    "url": "https://www.chittorgarh.com/ipo_subscription/hotel-polo-towers-ipo/2649/",
-   "t": 1797512518,
+   "t": 1797534859,
    "found": true,
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "read": "17 Dec 2026, 18:32 IST",
+   "read": "18 Dec 2026, 00:44 IST",
    "date": "16 Dec",
    "bid": "2026-12-16",
    "price": 268.0,
@@ -7352,11 +7263,11 @@
    "board": "Mainboard",
    "key": "carlsberg",
    "url": "https://www.chittorgarh.com/ipo_subscription/carlsberg-india-ipo/3190/",
-   "t": 1797512518,
+   "t": 1797534859,
    "open": "2026-12-17",
    "close": "2026-12-21",
    "found": true,
-   "read": "17 Dec 2026, 18:32 IST",
+   "read": "18 Dec 2026, 00:44 IST",
    "date": "16 Dec",
    "bid": "2026-12-16",
    "price": 425.0,
@@ -8190,7 +8101,7 @@
    "board": "SME",
    "key": "haritindustries",
    "url": "https://www.chittorgarh.com/ipo_subscription/harit-industries-ipo/2960/",
-   "t": 1797529545,
+   "t": 1797534859,
    "open": "2026-12-17",
    "close": "2026-12-21",
    "found": false
@@ -8202,7 +8113,7 @@
    "board": "SME",
    "key": "ecofuelsystems",
    "url": "https://www.chittorgarh.com/ipo_subscription/ecofuel-systems-india-ipo/2060/",
-   "t": 1797529545,
+   "t": 1797534859,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "found": false
@@ -8214,7 +8125,7 @@
    "board": "SME",
    "key": "neptuneholidays",
    "url": "https://www.chittorgarh.com/ipo_subscription/neptune-holidays-ipo/2044/",
-   "t": 1797529545,
+   "t": 1797534859,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "found": false
@@ -8226,7 +8137,7 @@
    "board": "Mainboard",
    "key": "translinetechnologies",
    "url": "https://www.chittorgarh.com/ipo_subscription/transline-technologies-ipo/2575/",
-   "t": 1797529545,
+   "t": 1797534859,
    "found": false
   },
   "2839": {
@@ -8236,7 +8147,7 @@
    "board": "Mainboard",
    "key": "krishnabuildspace",
    "url": "https://www.chittorgarh.com/ipo_subscription/krishna-buildspace-ipo/2839/",
-   "t": 1797529545,
+   "t": 1797534859,
    "found": false,
    "open": "2026-12-22",
    "close": "2026-12-24"
@@ -8248,7 +8159,7 @@
    "board": "Mainboard",
    "key": "supreetchemicals",
    "url": "https://www.chittorgarh.com/ipo_subscription/supreet-chemicals-ipo/2598/",
-   "t": 1797529545,
+   "t": 1797534859,
    "found": false,
    "open": "2026-12-22",
    "close": "2026-12-24"
@@ -8260,9 +8171,9 @@
    "board": "SME",
    "key": "carverroboweld",
    "url": "https://www.chittorgarh.com/ipo_subscription/carver-roboweld-ipo/3239/",
-   "t": 1797512518,
+   "t": 1797534859,
    "found": true,
-   "read": "17 Dec 2026, 18:32 IST",
+   "read": "18 Dec 2026, 00:44 IST",
    "date": "27 Oct",
    "bid": "2026-10-27",
    "price": 80.0,
@@ -8323,9 +8234,9 @@
    "board": "SME",
    "key": "wisconindustries",
    "url": "https://www.chittorgarh.com/ipo_subscription/wiscon-industries-ipo/3202/",
-   "t": 1797512518,
+   "t": 1797534859,
    "found": true,
-   "read": "17 Dec 2026, 18:32 IST",
+   "read": "18 Dec 2026, 00:44 IST",
    "date": "26 Oct",
    "bid": "2026-10-26",
    "price": 204.0,
@@ -8386,9 +8297,9 @@
    "board": "SME",
    "key": "vaibhavvyapaar",
    "url": "https://www.chittorgarh.com/ipo_subscription/vaibhav-vyapaar-ipo/3180/",
-   "t": 1797512518,
+   "t": 1797534859,
    "found": true,
-   "read": "17 Dec 2026, 18:32 IST",
+   "read": "18 Dec 2026, 00:44 IST",
    "date": "12 Oct",
    "bid": "2026-10-12",
    "price": 54.0,
@@ -8449,7 +8360,7 @@
    "board": "SME",
    "key": "rkfashionaccessories",
    "url": "https://www.chittorgarh.com/ipo_subscription/rkfashion-accessories-ipo/3138/",
-   "t": 1797529545,
+   "t": 1797534859,
    "found": false
   },
   "2969": {
@@ -8459,9 +8370,9 @@
    "board": "SME",
    "key": "core4engineers",
    "url": "https://www.chittorgarh.com/ipo_subscription/core4-engineers-ipo/2969/",
-   "t": 1797512518,
+   "t": 1797534859,
    "found": true,
-   "read": "17 Dec 2026, 18:32 IST",
+   "read": "18 Dec 2026, 00:44 IST",
    "date": "22 Oct",
    "bid": "2026-10-22",
    "price": 93.0,
@@ -8522,9 +8433,9 @@
    "board": "SME",
    "key": "shellz",
    "url": "https://www.chittorgarh.com/ipo_subscription/shellz-india-ipo/2966/",
-   "t": 1797512518,
+   "t": 1797534859,
    "found": true,
-   "read": "17 Dec 2026, 18:32 IST",
+   "read": "18 Dec 2026, 00:44 IST",
    "date": "14 Oct",
    "bid": "2026-10-14",
    "price": 179.0,
@@ -8585,9 +8496,9 @@
    "board": "SME",
    "key": "ravitaengineeringservices",
    "url": "https://www.chittorgarh.com/ipo_subscription/ravita-engineering-services-ipo/2959/",
-   "t": 1797512518,
+   "t": 1797534859,
    "found": true,
-   "read": "17 Dec 2026, 18:32 IST",
+   "read": "18 Dec 2026, 00:44 IST",
    "date": "13 Oct",
    "bid": "2026-10-13",
    "price": 112.0,
@@ -8648,7 +8559,7 @@
    "board": "SME",
    "key": "ajwaprojects",
    "url": "https://www.chittorgarh.com/ipo_subscription/ajwa-projects-ipo/2761/",
-   "t": 1797529545,
+   "t": 1797534859,
    "found": false
   },
   "3233": {
@@ -8658,7 +8569,7 @@
    "board": "Mainboard",
    "key": "sagardefenceengineering",
    "url": "https://www.chittorgarh.com/ipo_subscription/sagar-defence-engineering-ipo/3233/",
-   "t": 1797529545,
+   "t": 1797534859,
    "found": false
   },
   "3263": {
@@ -8668,7 +8579,7 @@
    "board": "SME",
    "key": "maharajapolyfab",
    "url": "https://www.chittorgarh.com/ipo_subscription/maharaja-polyfab-ipo/3263/",
-   "t": 1797528645,
+   "t": 1797534859,
    "found": false
   }
  }
