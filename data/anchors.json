@@ -1,7 +1,7 @@
 {
- "updated": "17 Dec 2026, 21:00 IST",
+ "updated": "17 Dec 2026, 21:15 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 16,
+ "reads": 17,
  "log": [],
  "ipos": {
   "3247": {
@@ -4399,7 +4399,7 @@
    "board": "SME",
    "key": "sobofilmsholdings",
    "url": "https://www.chittorgarh.com/ipo_subscription/sobo-films-holdings-ipo/2717/",
-   "t": 1797520557,
+   "t": 1797522331,
    "open": "2026-12-09",
    "close": "2026-12-11",
    "found": false
@@ -5848,7 +5848,7 @@
    "board": "SME",
    "key": "govindahnutrition",
    "url": "https://www.chittorgarh.com/ipo_subscription/govindah-nutrition-ipo/2744/",
-   "t": 1797520557,
+   "t": 1797522331,
    "open": "2026-12-11",
    "close": "2026-12-15",
    "found": false
@@ -6189,7 +6189,7 @@
    "board": "SME",
    "key": "metatechventures",
    "url": "https://www.chittorgarh.com/ipo_subscription/meta-tech-ventures-ipo/3209/",
-   "t": 1797520557,
+   "t": 1797522331,
    "found": false,
    "open": "2026-12-15",
    "close": "2026-12-17"
@@ -6327,7 +6327,7 @@
    "board": "SME",
    "key": "dasrahealthcare",
    "url": "https://www.chittorgarh.com/ipo_subscription/dasra-healthcare-ipo/2185/",
-   "t": 1797520557,
+   "t": 1797522331,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "found": false
@@ -6595,7 +6595,7 @@
    "board": "SME",
    "key": "paptechcorp",
    "url": "https://www.chittorgarh.com/ipo_subscription/paptech-corp-ipo/3250/",
-   "t": 1797520557,
+   "t": 1797522331,
    "open": "2026-12-15",
    "close": "2026-12-17",
    "found": false
@@ -6607,7 +6607,7 @@
    "board": "Mainboard",
    "key": "ndrinvittrust",
    "url": "https://www.chittorgarh.com/ipo_subscription/ndr-invit-trust-invit/3236/",
-   "t": 1797520557,
+   "t": 1797522331,
    "found": false,
    "open": "2026-12-18",
    "close": "2026-12-22"
@@ -6619,7 +6619,7 @@
    "board": "Mainboard",
    "key": "anjalilabtech",
    "url": "https://www.chittorgarh.com/ipo_subscription/anjali-labtech-ipo/2786/",
-   "t": 1797520557,
+   "t": 1797522331,
    "open": "2026-12-18",
    "close": "2026-12-22",
    "found": false
@@ -7622,10 +7622,87 @@
    "board": "SME",
    "key": "aparadvertisers",
    "url": "https://www.chittorgarh.com/ipo_subscription/apar-advertisers-ipo/3196/",
-   "t": 1797520557,
+   "t": 1797522331,
    "open": "2026-12-18",
    "close": "2026-12-22",
-   "found": false
+   "found": true,
+   "read": "17 Dec 2026, 21:15 IST",
+   "date": "17 Dec",
+   "bid": "2026-12-17",
+   "price": 75.0,
+   "lock30_shares": null,
+   "lock90_shares": null,
+   "ok": true,
+   "check": {
+    "rows": 5,
+    "shares": 710400,
+    "cr": 5.34,
+    "total_shares": 710400,
+    "total_cr": 5.33,
+    "shares_match": true,
+    "cr_match": true,
+    "rows_off": []
+   },
+   "n": 5,
+   "amt": 5.33,
+   "mf": 0.0,
+   "ins": 0.0,
+   "schemes": "No mutual fund",
+   "tier": 0,
+   "tierWhy": "No large mutual fund, insurer or global fund",
+   "flags": 6,
+   "flagWhy": "5 small funds (Vikasa India, India Max Investment, Tgisme, Venus Investments, Rajasthan Global Group) got ₹5.34 cr (100.19%); they may sell early. The rest are known names.",
+   "weak_pct": 100.19,
+   "rows": [
+    [
+     "VIKASA INDIA EIF I FUND-INCUBE GLOBAL OPPORTUNITIES",
+     "f",
+     1.3,
+     172800,
+     "VIKASA"
+    ],
+    [
+     "INDIA MAX INVESTMENT FUND LTD.",
+     "f",
+     1.01,
+     134400,
+     "INDIA MAX INVESTMENT FUND"
+    ],
+    [
+     "TGISME FUND",
+     "f",
+     1.01,
+     134400,
+     "TGISME"
+    ],
+    [
+     "VENUS INVESTMENTS VCC-VENUS STELLAR FUND",
+     "f",
+     1.01,
+     134400,
+     "VENUS INVESTMENTS"
+    ],
+    [
+     "LRSD CAPITAL PVT.LTD.",
+     "f",
+     1.01,
+     134400,
+     "RAJASTHAN GLOBAL GROUP"
+    ]
+   ],
+   "mfN": [],
+   "fo": [
+    "VIKASA INDIA EIF I FUND-INCUBE GLOBAL OPPORTUNITIES",
+    "INDIA MAX INVESTMENT FUND LTD.",
+    "TGISME FUND",
+    "VENUS INVESTMENTS VCC-VENUS STELLAR FUND",
+    "LRSD CAPITAL PVT.LTD."
+   ],
+   "more": 0,
+   "lock": [
+    "22 Jan",
+    "23 Mar"
+   ]
   },
   "2960": {
    "slug": "harit-industries-ipo",
@@ -7634,7 +7711,7 @@
    "board": "SME",
    "key": "haritindustries",
    "url": "https://www.chittorgarh.com/ipo_subscription/harit-industries-ipo/2960/",
-   "t": 1797520557,
+   "t": 1797522331,
    "open": "2026-12-17",
    "close": "2026-12-21",
    "found": false
@@ -7646,7 +7723,7 @@
    "board": "SME",
    "key": "ecofuelsystems",
    "url": "https://www.chittorgarh.com/ipo_subscription/ecofuel-systems-india-ipo/2060/",
-   "t": 1797520557,
+   "t": 1797522331,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "found": false
@@ -7658,7 +7735,7 @@
    "board": "SME",
    "key": "neptuneholidays",
    "url": "https://www.chittorgarh.com/ipo_subscription/neptune-holidays-ipo/2044/",
-   "t": 1797520557,
+   "t": 1797522331,
    "open": "2026-12-21",
    "close": "2026-12-23",
    "found": false
@@ -7670,7 +7747,7 @@
    "board": "Mainboard",
    "key": "translinetechnologies",
    "url": "https://www.chittorgarh.com/ipo_subscription/transline-technologies-ipo/2575/",
-   "t": 1797520557,
+   "t": 1797522331,
    "found": false
   },
   "2839": {
@@ -7680,7 +7757,7 @@
    "board": "Mainboard",
    "key": "krishnabuildspace",
    "url": "https://www.chittorgarh.com/ipo_subscription/krishna-buildspace-ipo/2839/",
-   "t": 1797520557,
+   "t": 1797522331,
    "found": false,
    "open": "2026-12-22",
    "close": "2026-12-24"
@@ -7692,7 +7769,7 @@
    "board": "Mainboard",
    "key": "supreetchemicals",
    "url": "https://www.chittorgarh.com/ipo_subscription/supreet-chemicals-ipo/2598/",
-   "t": 1797520557,
+   "t": 1797522331,
    "found": false,
    "open": "2026-12-22",
    "close": "2026-12-24"
@@ -7893,7 +7970,7 @@
    "board": "SME",
    "key": "rkfashionaccessories",
    "url": "https://www.chittorgarh.com/ipo_subscription/rkfashion-accessories-ipo/3138/",
-   "t": 1797520557,
+   "t": 1797522331,
    "found": false
   },
   "2969": {
@@ -8092,7 +8169,7 @@
    "board": "SME",
    "key": "ajwaprojects",
    "url": "https://www.chittorgarh.com/ipo_subscription/ajwa-projects-ipo/2761/",
-   "t": 1797520557,
+   "t": 1797522331,
    "found": false
   },
   "3233": {
@@ -8102,7 +8179,7 @@
    "board": "Mainboard",
    "key": "sagardefenceengineering",
    "url": "https://www.chittorgarh.com/ipo_subscription/sagar-defence-engineering-ipo/3233/",
-   "t": 1797520557,
+   "t": 1797522331,
    "found": false
   },
   "3263": {
