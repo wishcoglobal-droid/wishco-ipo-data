@@ -1,8 +1,10 @@
 {
- "updated": "17 Dec 2026, 14:15 IST",
+ "updated": "17 Dec 2026, 14:21 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 0,
- "log": [],
+ "reads": 1,
+ "log": [
+  "Maharaja Polyfab: The read operation timed out"
+ ],
  "ipos": {
   "3247": {
    "slug": "mahanadi-coalfields-ipo",
