@@ -357,7 +357,8 @@
   "anjalilabtech|eve": "2026-12-17T20:01:14.208287+05:30",
   "aparadvertisers|eve": "2026-12-17T20:01:14.208287+05:30",
   "sagardefenceengineering|gmp|121720": "2026-12-17T20:46:48.692147+05:30",
-  "supreetchemicals|gmp|121720": "2026-12-17T20:46:48.692147+05:30"
+  "supreetchemicals|gmp|121720": "2026-12-17T20:46:48.692147+05:30",
+  "sagardefenceengineering|gmp|121808": "2026-12-18T08:04:44.562651+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -571,9 +572,9 @@
    "t": "2026-12-16T13:38:58.184648+05:30"
   },
   "sagardefenceengineering": {
-   "g": 23.0,
+   "g": 26.5,
    "neg": false,
-   "t": "2026-12-17T20:46:48.692147+05:30"
+   "t": "2026-12-18T08:04:44.562651+05:30"
   },
   "krishnabuildspace": {
    "g": 0.0,
