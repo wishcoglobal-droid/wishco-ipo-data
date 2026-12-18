@@ -383,7 +383,8 @@
   "anjalilabtech|anchor": "2026-12-18T19:06:21.253516+05:30",
   "aparadvertisers|anchor": "2026-12-18T19:06:21.253516+05:30",
   "ecofuelsystems|eve": "2026-12-18T20:12:37.043965+05:30",
-  "neptuneholidays|eve": "2026-12-18T20:12:37.043965+05:30"
+  "neptuneholidays|eve": "2026-12-18T20:12:37.043965+05:30",
+  "sagardefenceengineering|gmp|121820": "2026-12-18T20:42:25.400865+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -597,9 +598,9 @@
    "t": "2026-12-18T20:12:37.043965+05:30"
   },
   "sagardefenceengineering": {
-   "g": 8.5,
+   "g": 6.5,
    "neg": false,
-   "t": "2026-12-18T18:50:48.139927+05:30"
+   "t": "2026-12-18T20:42:25.400865+05:30"
   },
   "krishnabuildspace": {
    "g": 7.0,
