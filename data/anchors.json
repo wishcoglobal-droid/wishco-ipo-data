@@ -1,7 +1,7 @@
 {
- "updated": "18 Dec 2026, 18:35 IST",
+ "updated": "18 Dec 2026, 18:44 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 15,
+ "reads": 2,
  "log": [],
  "ipos": {
   "3247": {
@@ -6511,13 +6511,13 @@
    "board": "Mainboard",
    "key": "ndrinvittrust",
    "url": "https://www.chittorgarh.com/ipo_subscription/ndr-invit-trust-invit/3236/",
-   "t": 1797577714,
+   "t": 1797599695,
    "found": true,
    "open": "2026-12-18",
    "close": "2026-12-22",
-   "read": "18 Dec 2026, 12:38 IST",
-   "date": "NA",
-   "bid": "",
+   "read": "18 Dec 2026, 18:44 IST",
+   "date": "17 Dec",
+   "bid": "2026-12-17",
    "price": 145.0,
    "lock30_shares": 11637867,
    "lock90_shares": null,
@@ -6710,11 +6710,11 @@
    "board": "Mainboard",
    "key": "anjalilabtech",
    "url": "https://www.chittorgarh.com/ipo_subscription/anjali-labtech-ipo/2786/",
-   "t": 1797577714,
+   "t": 1797599695,
    "open": "2026-12-18",
    "close": "2026-12-22",
    "found": true,
-   "read": "18 Dec 2026, 12:38 IST",
+   "read": "18 Dec 2026, 18:44 IST",
    "date": "17 Dec",
    "bid": "2026-12-17",
    "price": 539.0,
@@ -6792,7 +6792,7 @@
      "KOTAK MAHINDRA MUTUAL FUND"
     ],
     [
-     "INFINITY HYBRID LONG-SHORT FUND",
+     "INFINITY EQUITY LONG-SHORT FUND",
      "m",
      15.0,
      278289,
@@ -6995,7 +6995,7 @@
     "MIRAE ASSET GREAT CONSUMER FUND",
     "NIPPON INDIA CONSUMPTION FUND",
     "KOTAK MULTI ASSET ALLOCATION FUND",
-    "INFINITY HYBRID LONG-SHORT FUND",
+    "INFINITY EQUITY LONG-SHORT FUND",
     "SBI RESURGENT INDIA OPPORTUNITIES FUND"
    ],
    "fo": [
