@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-18",
+ "ipos": {
+  "Oravel Stays Ltd. (OYO)": {
+   "board": "Mainboard",
+   "price": 13.0,
+   "est": 13.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Govindah Nutrition Ltd": {
+   "board": "SME",
+   "price": 178.0,
+   "est": 179.0,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  },
+  "Atomberg Technologies Ltd": {
+   "board": "Mainboard",
+   "price": 127.0,
+   "est": 176.5,
+   "pre": [],
+   "live": [],
+   "sent": [
+    "today",
+    "pre920",
+    "pre938"
+   ],
+   "peak_q": 0,
+   "sym": null
+  }
+ }
+}
