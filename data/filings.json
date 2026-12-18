@@ -1,12 +1,21 @@
 {
- "updated": "19 Dec 2026, 03:37 IST",
+ "updated": "19 Dec 2026, 04:11 IST",
  "src": "nseindia.com RSS",
- "feed_items": {},
- "log": [
-  "NSE announcements: HTTP Error 403: Forbidden",
-  "NSE offer documents: HTTP Error 403: Forbidden"
- ],
+ "feed_items": {
+  "NSE announcements": 5,
+  "NSE offer documents": 17
+ },
+ "log": [],
  "items": [
+  {
+   "at": "2026-12-18 00:00",
+   "company": "Battery Smart Limited",
+   "text": "Battery Smart Limited has filled DP_DRHP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/AD_IPO_8165_19122026022318.zip",
+   "kind": "DRHP",
+   "src": "NSE offer documents",
+   "watch": false
+  },
   {
    "at": "2026-12-17 00:00",
    "company": "Atomberg Technologies Limited",
