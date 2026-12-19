@@ -1,8 +1,8 @@
 {
- "updated": "19 Dec 2026, 11:42 IST",
+ "updated": "19 Dec 2026, 11:57 IST",
  "src": "nseindia.com RSS",
  "feed_items": {
-  "NSE announcements": 237,
+  "NSE announcements": 251,
   "NSE offer documents": 17
  },
  "log": [],
@@ -12,6 +12,15 @@
    "company": "Battery Smart Limited",
    "text": "Battery Smart Limited has filled DP_DRHP for its IPO",
    "url": "https://nsearchives.nseindia.com/corporate/AD_IPO_8165_19122026022318.zip",
+   "kind": "DRHP",
+   "src": "NSE offer documents",
+   "watch": false
+  },
+  {
+   "at": "2026-12-18 00:00",
+   "company": "Saffron Speciality Papers Limited",
+   "text": "Saffron Speciality Papers Limited has filled DP_DRHP for its IPO",
+   "url": "https://nsearchives.nseindia.com/corporate/AD_IPO_8166_19122026070028.zip",
    "kind": "DRHP",
    "src": "NSE offer documents",
    "watch": false
