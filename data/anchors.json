@@ -1,15 +1,8 @@
 {
- "updated": "19 Dec 2026, 09:48 IST",
+ "updated": "19 Dec 2026, 10:03 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 24,
- "log": [
-  "Carver Roboweld: totals do not match ({'rows': 2, 'shares': 556800, 'cr': 4.45, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "Wiscon Industries: totals do not match ({'rows': 2, 'shares': 1078200, 'cr': 22.0, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "Vaibhav Vyapaar: totals do not match ({'rows': 2, 'shares': 1084000, 'cr': 5.85, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "Core4 Engineers: totals do not match ({'rows': 2, 'shares': 1112400, 'cr': 10.35, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "Shellz India: totals do not match ({'rows': 2, 'shares': 672000, 'cr': 12.03, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "Ravita Engineering Services: totals do not match ({'rows': 2, 'shares': 892800, 'cr': 10.0, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})"
- ],
+ "reads": 0,
+ "log": [],
  "ipos": {
   "3247": {
    "slug": "mahanadi-coalfields-ipo",
