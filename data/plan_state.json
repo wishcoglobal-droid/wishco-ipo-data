@@ -391,7 +391,8 @@
   "sagardefenceengineering|gmp|121910": "2026-12-19T10:48:37.771833+05:30",
   "sagardefenceengineering|gmp|121911": "2026-12-19T11:58:22.911249+05:30",
   "sagardefenceengineering|gmp|121912": "2026-12-19T12:58:50.773656+05:30",
-  "haritindustries|gmp|121913": "2026-12-19T13:43:48.356091+05:30"
+  "haritindustries|gmp|121913": "2026-12-19T13:43:48.356091+05:30",
+  "sagardefenceengineering|gmp|121913": "2026-12-19T13:58:54.524761+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -605,9 +606,9 @@
    "t": "2026-12-18T20:12:37.043965+05:30"
   },
   "sagardefenceengineering": {
-   "g": 7.0,
+   "g": 5.5,
    "neg": false,
-   "t": "2026-12-19T12:58:50.773656+05:30"
+   "t": "2026-12-19T13:58:54.524761+05:30"
   },
   "krishnabuildspace": {
    "g": 7.0,
