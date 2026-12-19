@@ -1,13 +1,8 @@
 {
- "updated": "19 Dec 2026, 22:29 IST",
+ "updated": "19 Dec 2026, 22:44 IST",
  "src": "chittorgarh.com anchor allocation tables",
- "reads": 18,
- "log": [
-  "Johnsoncab Electricals: totals do not match ({'rows': 2, 'shares': 388800, 'cr': 7.78, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "HGS (India): totals do not match ({'rows': 2, 'shares': 271200, 'cr': 3.25, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "Vectras Enprocon: totals do not match ({'rows': 2, 'shares': 526800, 'cr': 5.53, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})",
-  "Maxwell Engineering Solutions: totals do not match ({'rows': 2, 'shares': 273600, 'cr': 4.32, 'total_shares': None, 'total_cr': None, 'shares_match': False, 'cr_match': False, 'rows_off': []})"
- ],
+ "reads": 0,
+ "log": [],
  "ipos": {
   "3247": {
    "slug": "mahanadi-coalfields-ipo",
