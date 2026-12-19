@@ -1,7 +1,7 @@
 {
- "updated": "19 Dec 2026, 14:58 IST",
- "updated_iso": "2026-12-19T14:58+05:30",
- "ipo_list_updated": "19 Dec 2026, 14:58 IST",
+ "updated": "19 Dec 2026, 15:13 IST",
+ "updated_iso": "2026-12-19T15:13+05:30",
+ "ipo_list_updated": "19 Dec 2026, 15:13 IST",
  "forms": 28,
  "rate": 9.0,
  "plan": "b",
@@ -19,10 +19,10 @@
    "gmp": 24.0,
    "gp": 2.93040293040293,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 14:58 IST",
+   "gmp_t": "19 Dec 2026, 15:13 IST",
    "gmp2": 24.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 2:24 PM IST",
+   "gmp2_t": "19 Dec 2026, 3:00 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -85,7 +85,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T13:58+05:30",
+    "t": "2026-12-19T14:13+05:30",
     "gmp": 24.0,
     "net": {
      "r": 1948.4424069667327,
@@ -113,10 +113,10 @@
    "gmp": 91.0,
    "gp": 21.41176470588235,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 14:58 IST",
+   "gmp_t": "19 Dec 2026, 15:13 IST",
    "gmp2": 91.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 2:24 PM IST",
+   "gmp2_t": "19 Dec 2026, 3:00 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -179,7 +179,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T13:58+05:30",
+    "t": "2026-12-19T14:13+05:30",
     "gmp": 91.0,
     "net": {
      "r": 17464.640533073998,
@@ -207,10 +207,10 @@
    "gmp": 3.0,
    "gp": 2.5,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 14:58 IST",
+   "gmp_t": "19 Dec 2026, 15:13 IST",
    "gmp2": 3.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 2:24 PM IST",
+   "gmp2_t": "19 Dec 2026, 3:00 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -273,7 +273,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T13:58+05:30",
+    "t": "2026-12-19T14:13+05:30",
     "gmp": 3.0,
     "net": {
      "r": 49605.71021151539,
@@ -301,10 +301,10 @@
    "gmp": 0.0,
    "gp": 0.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 14:58 IST",
+   "gmp_t": "19 Dec 2026, 15:13 IST",
    "gmp2": 0.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 2:24 PM IST",
+   "gmp2_t": "19 Dec 2026, 3:00 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -367,7 +367,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T13:58+05:30",
+    "t": "2026-12-19T14:13+05:30",
     "gmp": 0.0,
     "net": {
      "r": -1941.5774960898632,
@@ -395,10 +395,10 @@
    "gmp": 5.5,
    "gp": 3.594771241830065,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 14:58 IST",
+   "gmp_t": "19 Dec 2026, 15:13 IST",
    "gmp2": 5.5,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 2:24 PM IST",
+   "gmp2_t": "19 Dec 2026, 3:00 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -461,7 +461,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T13:58+05:30",
+    "t": "2026-12-19T14:13+05:30",
     "gmp": 5.5,
     "net": {
      "r": 1578.0970941966,
@@ -489,10 +489,10 @@
    "gmp": 275.0,
    "gp": 51.02040816326531,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 14:58 IST",
+   "gmp_t": "19 Dec 2026, 15:13 IST",
    "gmp2": 275.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 2:24 PM IST",
+   "gmp2_t": "19 Dec 2026, 3:00 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -555,7 +555,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T13:58+05:30",
+    "t": "2026-12-19T14:13+05:30",
     "gmp": 275.0,
     "net": {
      "r": 8184.714468967078,
@@ -583,10 +583,10 @@
    "gmp": 2.5,
    "gp": 3.3333333333333335,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 14:58 IST",
+   "gmp_t": "19 Dec 2026, 15:13 IST",
    "gmp2": 2.5,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 2:24 PM IST",
+   "gmp2_t": "19 Dec 2026, 3:00 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -649,7 +649,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T13:58+05:30",
+    "t": "2026-12-19T14:13+05:30",
     "gmp": 2.5,
     "net": {
      "r": 45191.00827487941,
