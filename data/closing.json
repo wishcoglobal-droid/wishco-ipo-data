@@ -1,7 +1,7 @@
 {
- "updated": "19 Dec 2026, 18:59 IST",
- "updated_iso": "2026-12-19T18:59+05:30",
- "ipo_list_updated": "19 Dec 2026, 18:59 IST",
+ "updated": "19 Dec 2026, 19:14 IST",
+ "updated_iso": "2026-12-19T19:14+05:30",
+ "ipo_list_updated": "19 Dec 2026, 19:14 IST",
  "forms": 28,
  "rate": 9.0,
  "plan": "b",
@@ -19,10 +19,10 @@
    "gmp": 27.0,
    "gp": 3.296703296703297,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 18:59 IST",
-   "gmp2": 25.0,
+   "gmp_t": "19 Dec 2026, 19:14 IST",
+   "gmp2": 27.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 6:36 PM IST",
+   "gmp2_t": "19 Dec 2026, 7:12 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -85,7 +85,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T17:58+05:30",
+    "t": "2026-12-19T18:13+05:30",
     "gmp": 25.0,
     "net": {
      "r": 1920.4291553873572,
@@ -113,10 +113,10 @@
    "gmp": 90.0,
    "gp": 21.176470588235293,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 18:59 IST",
+   "gmp_t": "19 Dec 2026, 19:14 IST",
    "gmp2": 90.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 6:36 PM IST",
+   "gmp2_t": "19 Dec 2026, 7:12 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -179,7 +179,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T17:58+05:30",
+    "t": "2026-12-19T18:13+05:30",
     "gmp": 90.0,
     "net": {
      "r": 17387.87158985254,
@@ -207,10 +207,10 @@
    "gmp": 3.0,
    "gp": 2.5,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 18:59 IST",
+   "gmp_t": "19 Dec 2026, 19:14 IST",
    "gmp2": 3.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 6:36 PM IST",
+   "gmp2_t": "19 Dec 2026, 7:12 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -273,7 +273,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T17:58+05:30",
+    "t": "2026-12-19T18:13+05:30",
     "gmp": 3.0,
     "net": {
      "r": 49605.71021151539,
@@ -301,10 +301,10 @@
    "gmp": 0.0,
    "gp": 0.0,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 18:59 IST",
+   "gmp_t": "19 Dec 2026, 19:14 IST",
    "gmp2": 0.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 6:36 PM IST",
+   "gmp2_t": "19 Dec 2026, 7:12 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -367,7 +367,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T17:58+05:30",
+    "t": "2026-12-19T18:13+05:30",
     "gmp": 0.0,
     "net": {
      "r": -1941.5774960898632,
@@ -395,10 +395,10 @@
    "gmp": 5.5,
    "gp": 3.594771241830065,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 18:59 IST",
+   "gmp_t": "19 Dec 2026, 19:14 IST",
    "gmp2": 5.5,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 6:36 PM IST",
+   "gmp2_t": "19 Dec 2026, 7:12 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -461,7 +461,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T17:58+05:30",
+    "t": "2026-12-19T18:13+05:30",
     "gmp": 5.5,
     "net": {
      "r": 1578.0970941966,
@@ -489,10 +489,10 @@
    "gmp": 266.0,
    "gp": 49.35064935064935,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 18:59 IST",
+   "gmp_t": "19 Dec 2026, 19:14 IST",
    "gmp2": 266.0,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 6:36 PM IST",
+   "gmp2_t": "19 Dec 2026, 7:12 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -555,7 +555,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T17:58+05:30",
+    "t": "2026-12-19T18:13+05:30",
     "gmp": 266.0,
     "net": {
      "r": 8317.261702629605,
@@ -583,10 +583,10 @@
    "gmp": 2.5,
    "gp": 3.3333333333333335,
    "gmp_src": "IPO Premium",
-   "gmp_t": "19 Dec 2026, 18:59 IST",
+   "gmp_t": "19 Dec 2026, 19:14 IST",
    "gmp2": 2.5,
    "gmp2_src": "IPO Guru",
-   "gmp2_t": "19 Dec 2026, 6:36 PM IST",
+   "gmp2_t": "19 Dec 2026, 7:12 PM IST",
    "x": null,
    "qib_x": null,
    "qib_bid": null,
@@ -649,7 +649,7 @@
     }
    },
    "prev": {
-    "t": "2026-12-19T17:58+05:30",
+    "t": "2026-12-19T18:13+05:30",
     "gmp": 2.5,
     "net": {
      "r": 45191.00827487941,
