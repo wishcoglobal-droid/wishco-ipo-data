@@ -1,11 +1,11 @@
 {
- "updated": "19 Dec 2026, 22:45 IST",
+ "updated": "19 Dec 2026, 22:58 IST",
  "src": "nseindia.com RSS",
- "feed_items": {
-  "NSE announcements": 589,
-  "NSE offer documents": 17
- },
- "log": [],
+ "feed_items": {},
+ "log": [
+  "NSE announcements: HTTP Error 403: Forbidden",
+  "NSE offer documents: HTTP Error 403: Forbidden"
+ ],
  "items": [
   {
    "at": "2026-12-18 00:00",
