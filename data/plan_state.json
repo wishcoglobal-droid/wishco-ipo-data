@@ -392,7 +392,8 @@
   "sagardefenceengineering|gmp|121911": "2026-12-19T11:58:22.911249+05:30",
   "sagardefenceengineering|gmp|121912": "2026-12-19T12:58:50.773656+05:30",
   "haritindustries|gmp|121913": "2026-12-19T13:43:48.356091+05:30",
-  "sagardefenceengineering|gmp|121913": "2026-12-19T13:58:54.524761+05:30"
+  "sagardefenceengineering|gmp|121913": "2026-12-19T13:58:54.524761+05:30",
+  "supreetchemicals|gmp|121916": "2026-12-19T16:43:39.674745+05:30"
  },
  "gmp": {
   "matangirubber": {
@@ -616,9 +617,9 @@
    "t": "2026-12-18T17:50:39.581978+05:30"
   },
   "supreetchemicals": {
-   "g": 7.0,
+   "g": 10.0,
    "neg": true,
-   "t": "2026-12-18T17:50:39.581978+05:30"
+   "t": "2026-12-19T16:43:39.674745+05:30"
   },
   "maharajapolyfab": {
    "g": 0.0,
